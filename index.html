@@ -2,129 +2,517 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>João Manoel — Páginas profissionais para clínicas e negócios locais</title>
-<meta name="description" content="Páginas profissionais rápidas, com agendamento no WhatsApp e perfil do Google otimizado, para clínicas e negócios de João Pessoa.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Manoel — Páginas profissionais para clínicas e negócios locais · João Pessoa</title>
+<meta name="description" content="Páginas profissionais para clínicas e negócios locais de João Pessoa: design com a identidade do seu negócio, agendamento direto no WhatsApp e Google otimizado. Veja o modelo grátis antes de decidir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1220;--card:#121c30;--text:#eef2f8;--muted:#a7b3c7;--accent:#25d366;--accent2:#4f8cff;--line:#22314f}
+:root{
+  --ink:#1c1a17;            /* deep charcoal */
+  --ink-2:#26231f;
+  --paper:#f6f2ea;          /* warm off-white */
+  --paper-2:#efe8da;
+  --gold:#b08d57;           /* muted gold */
+  --gold-2:#9c7a47;
+  --muted:#6e675c;
+  --line:rgba(28,26,23,.14);
+  --line-light:rgba(246,242,234,.18);
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
-header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;letter-spacing:.2px}
-.logo span{color:var(--accent)}
-nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
-.hero{padding:64px 0 48px}
-.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 13px;color:var(--muted);font-size:.85rem;margin-bottom:18px}
-h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.12;max-width:760px}
-h1 em{color:var(--accent);font-style:normal}
-.sub{color:var(--muted);font-size:1.12rem;max-width:640px;margin:18px 0 28px}
-.btn{display:inline-block;background:var(--accent);color:#06280f;font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);margin-left:10px}
-section{padding:44px 0}
-h2{font-size:1.7rem;margin-bottom:8px}
-.lead{color:var(--muted);max-width:640px;margin-bottom:26px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.card h3{margin-bottom:8px;font-size:1.08rem}
-.card p{color:var(--muted);font-size:.96rem}
-.tag{display:inline-block;font-size:.75rem;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:12px}
-.demo{border-radius:12px;padding:18px;margin-bottom:14px;color:#0b1220}
-.demo h4{font-size:1.05rem}
-.demo p{color:#33415c;font-size:.9rem}
-.d1{background:linear-gradient(135deg,#e8f6ee,#d3ecff)}
-.d2{background:linear-gradient(135deg,#fdf0e4,#ffe3ec)}
-.d3{background:linear-gradient(135deg,#ece7ff,#d9f2f0)}
-.price{font-size:2rem;font-weight:800}
-.price small{font-size:.95rem;color:var(--muted);font-weight:400}
-ul{list-style:none}
-li{padding:7px 0 7px 26px;position:relative;color:var(--muted)}
-li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
-.steps{counter-reset:s}
-.step{display:flex;gap:16px;margin-bottom:20px}
-.step b{counter-increment:s;background:var(--card);border:1px solid var(--line);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none}
-.step b::before{content:counter(s)}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'Fraunces',Georgia,serif}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+::selection{background:var(--gold);color:#fff}
+
+/* ---------- nav ---------- */
+nav{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .4s ease,box-shadow .4s ease,color .4s ease;color:var(--paper)}
+nav.scrolled{background:rgba(246,242,234,.92);backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font-family:'Fraunces',serif;font-size:1.35rem;font-weight:500;letter-spacing:.06em;text-decoration:none}
+.logo i{font-style:italic;color:var(--gold)}
+.nav-links{display:flex;gap:36px;align-items:center;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.85;transition:opacity .25s}
+.nav-links a:hover{opacity:1}
+.nav-cta{border:1px solid currentColor;padding:10px 20px;border-radius:999px;transition:background .3s,color .3s,border-color .3s}
+.nav-cta:hover{background:var(--gold);border-color:var(--gold);color:#fff!important;opacity:1}
+@media(max-width:860px){.nav-links a:not(.nav-cta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--paper);overflow:hidden;background:var(--ink)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:saturate(.68) contrast(1.06)}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(100deg,rgba(22,20,17,.95) 0%,rgba(22,20,17,.8) 44%,rgba(22,20,17,.22) 80%),
+  linear-gradient(to top,rgba(22,20,17,.92),transparent 46%)}
+.hero-in{position:relative;z-index:2;width:100%;padding:160px 0 72px}
+.hero .eyebrow{display:flex;align-items:center;gap:16px}
+.hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--gold)}
+h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.9rem,7.4vw,6.4rem);line-height:1.02;letter-spacing:-.01em;margin:26px 0 28px;max-width:13ch}
+h1 em{font-style:italic;font-weight:400;color:#d8c49a}
+.hero p.lead{max-width:560px;font-size:1.14rem;color:rgba(246,242,234,.84);margin-bottom:42px}
+.hero-actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#fff;text-decoration:none;font-weight:800;font-size:.92rem;letter-spacing:.05em;padding:17px 32px;border-radius:999px;transition:transform .3s ease,background .3s ease,box-shadow .3s ease}
+.btn:hover{transform:translateY(-2px);background:var(--gold-2);box-shadow:0 14px 34px rgba(176,141,87,.35)}
+.btn .arr{transition:transform .3s ease}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-ghost{background:transparent;border:1px solid rgba(246,242,234,.42);color:var(--paper)}
+.btn-ghost:hover{background:rgba(246,242,234,.1);box-shadow:none}
+.hero-meta{margin-top:68px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;gap:clamp(28px,6vw,88px);flex-wrap:wrap}
+.hero-meta div b{display:block;font-family:'Fraunces',serif;font-weight:400;font-size:1.55rem;color:var(--paper)}
+.hero-meta div span{font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(246,242,234,.58)}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--ink);color:#d8c49a;overflow:hidden;padding:20px 0;border-top:1px solid var(--line-light)}
+.marquee-track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee span{font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;padding:0 28px;white-space:nowrap}
+.marquee span::after{content:"·";margin-left:56px;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(84px,11vw,150px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,80px);margin-bottom:clamp(48px,6vw,80px);align-items:start}
+.sec-head h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.12;letter-spacing:-.01em}
+.sec-head h2 em{font-style:italic;color:var(--gold-2)}
+.sec-num{font-family:'Fraunces',serif;font-size:1rem;color:var(--gold);letter-spacing:.2em}
+.sec-lead{color:var(--muted);font-size:1.08rem;max-width:620px;margin-top:20px}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr}}
+
+/* para quem */
+.audience{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.aud{padding:44px 36px 44px 0;border-bottom:1px solid var(--line);position:relative}
+.aud + .aud{padding-left:36px;border-left:1px solid var(--line)}
+.aud .n{font-family:'Fraunces',serif;font-size:1rem;color:var(--gold);letter-spacing:.2em}
+.aud h3{font-family:'Fraunces',serif;font-weight:400;font-size:1.7rem;margin:18px 0 12px;line-height:1.2}
+.aud p{color:var(--muted);font-size:.98rem}
+.aud ul{list-style:none;margin-top:20px}
+.aud li{padding:8px 0 8px 24px;position:relative;color:var(--ink);font-size:.95rem;font-weight:600}
+.aud li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+@media(max-width:860px){.audience{grid-template-columns:1fr}.aud + .aud{padding-left:0;border-left:none}}
+
+/* exemplos */
+.examples{background:var(--ink);color:var(--paper)}
+.examples .sec-lead{color:rgba(246,242,234,.66)}
+.examples .sec-head h2 em{color:#d8c49a}
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,36px)}
+.ex-card{text-decoration:none;display:block;group:1}
+.ex-photo{overflow:hidden;position:relative;aspect-ratio:4/5;background:var(--ink-2)}
+.ex-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.78);transition:transform .8s cubic-bezier(.2,.6,.2,1),filter .8s}
+.ex-card:hover .ex-photo img{transform:scale(1.06);filter:saturate(1)}
+.ex-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(22,20,17,.55),transparent 45%)}
+.ex-tag{position:absolute;left:20px;bottom:18px;z-index:2;font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#fff}
+.ex-body{padding:24px 4px 0;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.ex-body h3{font-family:'Fraunces',serif;font-weight:400;font-size:1.55rem;line-height:1.2}
+.ex-body p{color:rgba(246,242,234,.62);font-size:.94rem;margin-top:8px;max-width:32ch}
+.ex-arrow{flex:none;width:46px;height:46px;border:1px solid var(--line-light);border-radius:50%;display:grid;place-items:center;font-size:1.05rem;transition:background .3s,color .3s,transform .3s}
+.ex-card:hover .ex-arrow{background:var(--gold);border-color:var(--gold);color:#fff;transform:rotate(-45deg)}
+@media(max-width:860px){.ex-grid{grid-template-columns:1fr}.ex-photo{aspect-ratio:16/10}}
+
+/* como funciona */
+.how-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,96px);align-items:start}
+.how-photo{position:relative;position:sticky;top:110px}
+.how-photo img{width:100%;height:600px;object-fit:cover;filter:saturate(.8)}
+.how-photo::before{content:"";position:absolute;inset:-22px auto auto -22px;width:55%;height:55%;border-top:1px solid var(--gold);border-left:1px solid var(--gold);z-index:2;pointer-events:none}
+.how-photo figcaption{margin-top:18px;font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;color:var(--muted)}
+.steps{border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:88px 1fr;gap:24px;padding:38px 0;border-bottom:1px solid var(--line)}
+.step .n{font-family:'Fraunces',serif;font-size:2.6rem;font-weight:300;color:transparent;-webkit-text-stroke:1px var(--gold);line-height:1}
+.step h3{font-family:'Fraunces',serif;font-weight:400;font-size:1.6rem;margin-bottom:10px}
 .step p{color:var(--muted)}
-.cta{background:linear-gradient(135deg,#10281a,#0e1d33);border:1px solid var(--line);border-radius:20px;padding:36px;text-align:center}
-footer{padding:34px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-@media(max-width:640px){nav{display:none}.btn.ghost{margin:10px 0 0}}
+.step .free{display:inline-block;margin-top:14px;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);border:1px solid var(--gold);border-radius:999px;padding:5px 14px}
+@media(max-width:860px){.how-grid{grid-template-columns:1fr}.how-photo{position:static}.how-photo img{height:380px}}
+
+/* incluído */
+.included{background:var(--paper-2)}
+.inc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px)}
+.inc{border-top:2px solid var(--ink);padding-top:24px}
+.inc h3{font-family:'Fraunces',serif;font-weight:400;font-size:1.4rem;margin-bottom:10px}
+.inc p{color:var(--muted);font-size:.97rem}
+@media(max-width:860px){.inc-grid{grid-template-columns:1fr}}
+
+/* preços */
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
+.plan{padding:clamp(36px,5vw,60px)}
+.plan + .plan{border-left:1px solid var(--line);background:var(--ink);color:var(--paper)}
+.plan .tag{font-size:.72rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.plan .from{margin-top:30px;font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.plan .price{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(3.2rem,6vw,4.8rem);line-height:1;margin:6px 0 8px}
+.plan .price small{font-size:1.2rem}
+.plan .when{font-family:'Fraunces',serif;font-style:italic;font-size:1.1rem;color:var(--gold-2)}
+.plan + .plan .when{color:#d8c49a}
+.plan ul{list-style:none;margin:34px 0 40px;border-top:1px solid var(--line)}
+.plan + .plan ul{border-top-color:var(--line-light)}
+.plan li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:.97rem}
+.plan + .plan li{border-bottom-color:var(--line-light)}
+.plan li span:last-child{color:var(--gold);font-weight:800}
+.plan .btn{width:100%;justify-content:center}
+.plan .btn-outline{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.plan .btn-outline:hover{background:var(--ink);color:var(--paper);box-shadow:none}
+.pay-note{margin-top:28px;color:var(--muted);font-size:.98rem;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.pay-note b{color:var(--ink)}
+@media(max-width:860px){.pricing{grid-template-columns:1fr}.plan + .plan{border-left:none;border-top:1px solid var(--line)}}
+
+/* faq */
+.faq{max-width:880px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:28px 0;font-family:'Fraunces',serif;font-size:clamp(1.2rem,2.4vw,1.55rem);font-weight:400}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{flex:none;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:'Manrope',sans-serif;font-size:1.2rem;color:var(--gold-2);transition:transform .35s ease,background .35s,color .35s}
+.faq details[open] summary .plus{transform:rotate(45deg);background:var(--gold);border-color:var(--gold);color:#fff}
+.faq .a{padding:0 60px 30px 0;color:var(--muted);max-width:68ch}
+.faq .a b{color:var(--ink)}
+
+/* cta final */
+.final{position:relative;color:var(--paper);overflow:hidden;background:var(--ink);text-align:center}
+.final-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.6) brightness(.5)}
+.final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(22,20,17,.35),rgba(22,20,17,.88) 78%)}
+.final-in{position:relative;z-index:2}
+.final h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.4rem,5.6vw,4.4rem);line-height:1.08;max-width:16ch;margin:22px auto 24px}
+.final h2 em{font-style:italic;color:#d8c49a}
+.final p{color:rgba(246,242,234,.8);max-width:540px;margin:0 auto 42px;font-size:1.08rem}
+
+/* footer */
+footer{background:var(--ink);color:rgba(246,242,234,.66);padding:56px 0 44px;border-top:1px solid var(--line-light);font-size:.94rem}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+.foot .logo{color:var(--paper)}
+.foot a{text-decoration:none}
+.foot a:hover{color:#d8c49a}
+.foot-col{display:grid;gap:8px}
+.foot-col b{color:var(--paper);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:6px}
+.foot-base{margin-top:48px;padding-top:24px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.86rem}
+
+/* whatsapp flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 32px rgba(0,0,0,.28);transition:transform .3s ease}
+.wa-float:hover{transform:translateY(-3px) scale(1.04)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="logo">joão<span>manoel</span>.dev</div>
-  <nav><a href="#modelos">Modelos</a><a href="#servicos">Serviços</a><a href="#preco">Preço</a><a href="#contato">Contato</a></nav>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">João <i>Manoel</i></a>
+    <div class="nav-links">
+      <a href="#para-quem">Para quem</a>
+      <a href="#exemplos">Exemplos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#precos">Preços</a>
+      <a class="nav-cta" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Modelo grátis</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2000&auto=format&fit=crop" alt="Negócio local acolhedor em João Pessoa">
+  <div class="wrap hero-in">
+    <p class="eyebrow">João Pessoa · PB</p>
+    <h1>Seu cliente pesquisa no Google. <em>Quem aparece?</em></h1>
+    <p class="lead">Crio páginas profissionais para clínicas e negócios locais — com a identidade do seu negócio, agendamento direto no WhatsApp e Google otimizado. E você vê o modelo pronto, com a sua cara, <strong>antes de decidir qualquer coisa</strong>.</p>
+    <div class="hero-actions">
+      <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Pedir meu modelo grátis <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="#exemplos">Ver exemplos</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>5–7 dias</b><span>da aprovação ao ar</span></div>
+      <div><b>50 / 50</b><span>Pix na entrada e no ar</span></div>
+      <div><b>Sem mensalidade</b><span>a página é sua</span></div>
+    </div>
+  </div>
 </header>
 
-<div class="hero">
-  <span class="badge">João Pessoa · PB</span>
-  <h1>Seu paciente pesquisa no Google. <em>Ele encontra você</em> — ou o concorrente?</h1>
-  <p class="sub">Crio páginas profissionais para clínicas e negócios locais: rápidas, bonitas no celular, com agendamento direto no WhatsApp e perfil do Google otimizado pra você aparecer na busca do bairro.</p>
-  <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Pedir um modelo grátis</a>
-  <a class="btn ghost" href="#modelos">Ver modelos</a>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Clínicas</span><span>Consultórios</span><span>Academias</span><span>Barbearias</span><span>Restaurantes</span><span>Escolas</span><span>Lojas</span><span>Studios</span>
+    <span>Clínicas</span><span>Consultórios</span><span>Academias</span><span>Barbearias</span><span>Restaurantes</span><span>Escolas</span><span>Lojas</span><span>Studios</span>
+  </div>
 </div>
 
-<section id="modelos">
-  <h2>Modelos por segmento</h2>
-  <p class="lead">Conceitos de página única pensados pra converter busca em agendamento. O seu é feito com a identidade do seu negócio — e você vê o modelo antes de decidir.</p>
-  <div class="grid">
-    <div class="card"><span class="tag">Clínicas e saúde</span>
-      <a href="exemplos/clinica-odontologia.html" style="text-decoration:none"><div class="demo d1"><h4>Clínica Exemplo</h4><p>Tratamentos · Equipe · Credenciais · Agendamento no WhatsApp</p></div></a>
-      <h3>Página para clínicas</h3><p>Tratamentos, credenciais (CRM/CRO/CRP), estrutura, localização e botão de agendamento. Dentro das regras de publicidade dos conselhos.</p></div>
-    <div class="card"><span class="tag">Academias e studios</span>
-      <a href="exemplos/academia.html" style="text-decoration:none"><div class="demo d2"><h4>Studio Exemplo</h4><p>Planos · Horários · Aula experimental · Matrícula no WhatsApp</p></div></a>
-      <h3>Página para academias</h3><p>Planos e horários fora do post que some do feed, com matrícula e aula experimental direto no WhatsApp.</p></div>
-    <div class="card"><span class="tag">Negócios locais</span>
-      <a href="exemplos/restaurante.html" style="text-decoration:none"><div class="demo d3"><h4>Loja Exemplo</h4><p>Catálogo · Preços · Localização · Pedido no WhatsApp</p></div></a>
-      <h3>Página para comércio</h3><p>Catálogo, preços e localização pra quem pesquisa antes de sair de casa — sem depender só do Instagram.</p></div>
+<section id="para-quem">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">( 01 )</p><p class="eyebrow" style="margin-top:14px">Para quem</p></div>
+      <div>
+        <h2>Feito pra quem vive de <em>cliente que pesquisa</em> antes de chamar.</h2>
+        <p class="sec-lead">Instagram é vitrine pra quem já te conhece. O Google é onde chega quem ainda não conhece — e está pronto pra agendar, matricular ou comprar. É esse cliente que a página captura.</p>
+      </div>
+    </div>
+    <div class="audience">
+      <article class="aud reveal">
+        <p class="n">i.</p>
+        <h3>Clínicas e consultórios</h3>
+        <p>Paciente particular não escolhe pelo post bonito — escolhe por credencial, estrutura e facilidade de agendar.</p>
+        <ul>
+          <li>Tratamentos e especialidades</li>
+          <li>Credenciais CRM · CRO · CRP</li>
+          <li>Copy dentro das regras do conselho</li>
+          <li>Agendamento em um toque</li>
+        </ul>
+      </article>
+      <article class="aud reveal">
+        <p class="n">ii.</p>
+        <h3>Academias e studios</h3>
+        <p>Plano e horário presos em post que some do feed não matriculam ninguém. Página própria, sim.</p>
+        <ul>
+          <li>Planos e horários sempre visíveis</li>
+          <li>Aula experimental pelo WhatsApp</li>
+          <li>Unidades e localização no mapa</li>
+          <li>Matrícula sem depender do Direct</li>
+        </ul>
+      </article>
+      <article class="aud reveal">
+        <p class="n">iii.</p>
+        <h3>Comércio e serviços</h3>
+        <p>Quem pesquisa preço, catálogo e endereço antes de sair de casa decide em segundos — a favor de quem aparece.</p>
+        <ul>
+          <li>Catálogo e preços organizados</li>
+          <li>Pedido e orçamento no WhatsApp</li>
+          <li>Google e mapa do bairro otimizados</li>
+          <li>Identidade visual do seu negócio</li>
+        </ul>
+      </article>
+    </div>
   </div>
 </section>
 
-<section id="servicos">
-  <h2>O que está incluído</h2>
-  <div class="grid">
-    <div class="card"><h3>Página única profissional</h3><p>Design com a identidade do negócio, rápido e perfeito no celular, onde a maioria dos clientes pesquisa.</p></div>
-    <div class="card"><h3>Botão de WhatsApp</h3><p>Agendamento, matrícula ou orçamento em um toque, com mensagem já preenchida.</p></div>
-    <div class="card"><h3>Google otimizado</h3><p>Perfil da empresa criado ou ajustado pra você aparecer na busca e no mapa do bairro.</p></div>
-    <div class="card"><h3>Textos que vendem</h3><p>Copy escrita pra transformar visitante em conversa — sem promessa vazia.</p></div>
-    <div class="card"><h3>Sem mensalidade</h3><p>A página é sua. Nada de aluguel mensal pra manter no ar comigo.</p></div>
-    <div class="card"><h3>Suporte direto</h3><p>Você fala comigo, o programador — sem robô, sem ticket, sem enrolação.</p></div>
+<section class="examples" id="exemplos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">( 02 )</p><p class="eyebrow" style="margin-top:14px">Exemplos</p></div>
+      <div>
+        <h2>Veja o nível. <em>Depois imagine</em> com a sua marca.</h2>
+        <p class="sec-lead">Conceitos clicáveis por segmento. O seu modelo é montado com suas cores, seu slogan e seus serviços — e você aprova vendo, não imaginando.</p>
+      </div>
+    </div>
+    <div class="ex-grid">
+      <a class="ex-card reveal" href="exemplos/clinica-odontologia.html">
+        <div class="ex-photo">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200&auto=format&fit=crop" alt="Clínica odontológica moderna" loading="lazy">
+          <span class="ex-tag">Clínicas e saúde</span>
+        </div>
+        <div class="ex-body">
+          <div><h3>Página para clínicas</h3><p>Tratamentos, equipe, credenciais e agendamento no WhatsApp.</p></div>
+          <span class="ex-arrow">→</span>
+        </div>
+      </a>
+      <a class="ex-card reveal" href="exemplos/academia.html">
+        <div class="ex-photo">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop" alt="Academia com equipamentos modernos" loading="lazy">
+          <span class="ex-tag">Academias e studios</span>
+        </div>
+        <div class="ex-body">
+          <div><h3>Página para academias</h3><p>Planos, horários e aula experimental direto no WhatsApp.</p></div>
+          <span class="ex-arrow">→</span>
+        </div>
+      </a>
+      <a class="ex-card reveal" href="exemplos/restaurante.html">
+        <div class="ex-photo">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Restaurante aconchegante" loading="lazy">
+          <span class="ex-tag">Negócios locais</span>
+        </div>
+        <div class="ex-body">
+          <div><h3>Página para comércio</h3><p>Catálogo, preços, localização e pedido no WhatsApp.</p></div>
+          <span class="ex-arrow">→</span>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
-<section>
-  <h2>Como funciona</h2>
-  <p class="lead">Simples e sem risco pra você.</p>
-  <div class="steps">
-    <div class="step"><b></b><div><strong>Você pede o modelo</strong><p>Me chama no WhatsApp e eu monto um modelo rápido com a cara do seu negócio. Grátis e sem compromisso.</p></div></div>
-    <div class="step"><b></b><div><strong>Aprovou, a gente fecha</strong><p>50% de entrada via Pix e eu construo a página completa com seus textos, fotos e informações.</p></div></div>
-    <div class="step"><b></b><div><strong>No ar em 5–7 dias</strong><p>Página publicada, Google otimizado e os outros 50% só quando estiver tudo funcionando.</p></div></div>
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">( 03 )</p><p class="eyebrow" style="margin-top:14px">Como funciona</p></div>
+      <div>
+        <h2>Você só paga depois de <em>ver a sua página</em> pronta.</h2>
+        <p class="sec-lead">Nada de tiro no escuro esperando o resultado ficar bom. O modelo vem primeiro — a decisão, depois.</p>
+      </div>
+    </div>
+    <div class="how-grid">
+      <figure class="how-photo reveal">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=1400&auto=format&fit=crop" alt="Página profissional sendo construída" loading="lazy">
+        <figcaption>“Primeiro você vê. Depois você decide.”</figcaption>
+      </figure>
+      <div class="steps">
+        <div class="step reveal">
+          <p class="n">01</p>
+          <div>
+            <h3>Peça o modelo</h3>
+            <p>Me chama no WhatsApp, me conta do seu negócio e eu monto um modelo rápido já com a sua identidade visual: cores, slogan, serviços e botão de agendamento.</p>
+            <span class="free">Grátis · sem compromisso</span>
+          </div>
+        </div>
+        <div class="step reveal">
+          <p class="n">02</p>
+          <div>
+            <h3>Aprovou? A gente fecha</h3>
+            <p>Você pede os ajustes que quiser no modelo. Com o visual aprovado, são 50% de entrada via Pix e eu construo a versão completa, com seus textos e fotos reais.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <p class="n">03</p>
+          <div>
+            <h3>No ar em 5–7 dias</h3>
+            <p>Página publicada, perfil do Google criado ou otimizado e botão de WhatsApp funcionando. Os outros 50% só quando estiver tudo no ar — e sem mensalidade pra manter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="preco">
-  <h2>Preço fechado</h2>
-  <div class="grid">
-    <div class="card"><span class="tag">Negócios locais</span><div class="price"><small style="font-size:.45em;font-weight:600;opacity:.75">a partir de</small><br>R$ 1.000</div>
-      <ul><li>Página única completa</li><li>Botão de WhatsApp</li><li>Perfil do Google otimizado</li><li>Pronta em 5 dias</li></ul></div>
-    <div class="card"><span class="tag">Clínicas e saúde</span><div class="price"><small style="font-size:.45em;font-weight:600;opacity:.75">a partir de</small><br>R$ 1.200</div>
-      <ul><li>Tudo do plano local</li><li>Seções de tratamentos e credenciais</li><li>Copy dentro das regras do conselho</li><li>Pronta em 7 dias</li></ul></div>
+<section class="included">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">( 04 )</p><p class="eyebrow" style="margin-top:14px">Incluído</p></div>
+      <div><h2>Tudo que a página precisa pra <em>virar conversa</em>.</h2></div>
+    </div>
+    <div class="inc-grid">
+      <article class="inc reveal"><h3>Design com a sua identidade</h3><p>Cores, tipografia e tom do seu negócio — não um template igual ao do concorrente. Rápida e perfeita no celular, onde o cliente pesquisa.</p></article>
+      <article class="inc reveal"><h3>Botão de WhatsApp</h3><p>Agendamento, matrícula ou orçamento em um toque, com a mensagem já preenchida pra facilitar a vida de quem chama.</p></article>
+      <article class="inc reveal"><h3>Google otimizado</h3><p>Perfil da empresa criado ou ajustado pra você aparecer na busca e no mapa quando alguém procurar pelo seu serviço no bairro.</p></article>
+      <article class="inc reveal"><h3>Textos que vendem</h3><p>Copy escrita pra transformar visitante em conversa — clara, direta e, na saúde, dentro das regras de publicidade dos conselhos.</p></article>
+      <article class="inc reveal"><h3>Sem mensalidade</h3><p>A página é sua. Nada de aluguel mensal pra manter no ar comigo, nada de refém de plataforma.</p></article>
+      <article class="inc reveal"><h3>Suporte direto comigo</h3><p>Você fala com o programador que fez a página — sem robô, sem ticket, sem enrolação. João Pessoa, atendimento local.</p></article>
+    </div>
   </div>
-  <p class="lead" style="margin-top:16px">Pagamento 50% no início via Pix e 50% com a página no ar. Sem mensalidade.</p>
 </section>
 
-<section id="contato">
-  <div class="cta">
-    <h2>Quer ver como ficaria a sua?</h2>
-    <p class="lead" style="margin:10px auto 24px">Peça o modelo grátis. Se não gostar, não paga nada.</p>
-    <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Chamar no WhatsApp</a>
+<section id="precos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">( 05 )</p><p class="eyebrow" style="margin-top:14px">Preços</p></div>
+      <div>
+        <h2>Preço fechado, <em>sem surpresa</em> no meio do caminho.</h2>
+        <p class="sec-lead">Um cliente novo que chega pelo Google costuma pagar a página inteira. O resto é lucro — e presença que continua trabalhando por você.</p>
+      </div>
+    </div>
+    <div class="pricing reveal">
+      <article class="plan">
+        <p class="tag">Negócios locais</p>
+        <p class="from">A partir de</p>
+        <p class="price"><small>R$</small> 1.000</p>
+        <p class="when">pronta em 5 dias</p>
+        <ul>
+          <li><span>Página única completa</span><span>✓</span></li>
+          <li><span>Design com a sua identidade</span><span>✓</span></li>
+          <li><span>Botão de WhatsApp</span><span>✓</span></li>
+          <li><span>Perfil do Google otimizado</span><span>✓</span></li>
+          <li><span>Sem mensalidade</span><span>✓</span></li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Tenho%20um%20neg%C3%B3cio%20local%20e%20quero%20um%20modelo%20de%20p%C3%A1gina.">Pedir modelo grátis <span class="arr">→</span></a>
+      </article>
+      <article class="plan">
+        <p class="tag">Clínicas e saúde</p>
+        <p class="from">A partir de</p>
+        <p class="price"><small>R$</small> 1.200</p>
+        <p class="when">pronta em 7 dias</p>
+        <ul>
+          <li><span>Tudo do plano local</span><span>✓</span></li>
+          <li><span>Seções de tratamentos e equipe</span><span>✓</span></li>
+          <li><span>Credenciais em destaque</span><span>✓</span></li>
+          <li><span>Copy dentro das regras do conselho</span><span>✓</span></li>
+          <li><span>Agendamento direto no WhatsApp</span><span>✓</span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Tenho%20uma%20cl%C3%ADnica%2Fconsult%C3%B3rio%20e%20quero%20um%20modelo%20de%20p%C3%A1gina.">Pedir modelo grátis <span class="arr">→</span></a>
+      </article>
+    </div>
+    <p class="pay-note reveal"><span><b>Pagamento:</b> 50% de entrada via Pix, 50% com a página no ar.</span><span>·</span><span>Modelo inicial grátis e sem compromisso.</span><span>·</span><span>Sem mensalidade.</span></p>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">( 06 )</p><p class="eyebrow" style="margin-top:14px">Perguntas</p></div>
+      <div><h2>O que todo mundo pergunta <em>antes de fechar</em>.</h2></div>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Já tenho Instagram. Preciso mesmo de página?<span class="plus">+</span></summary>
+        <p class="a">O Instagram fala com quem <b>já te segue</b>. Quem pesquisa no Google “dentista em Manaíra” ou “academia perto de mim” ainda não te conhece — e é esse cliente, pronto pra agendar, que encontra seu concorrente se você não tiver página e perfil no Google. Um complementa o outro: a página captura a busca, o Instagram mantém o relacionamento.</p>
+      </details>
+      <details>
+        <summary>Não é caro?<span class="plus">+</span></summary>
+        <p class="a">Pense no retorno: numa clínica, <b>um único paciente particular</b> costuma pagar a página inteira. Num negócio local, poucos clientes novos fazem o mesmo. E diferente de anúncio, a página não para de trabalhar quando o orçamento acaba — ela fica no ar, sua, <b>sem mensalidade</b>. Você ainda vê o modelo grátis antes de gastar um real.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo leva?<span class="plus">+</span></summary>
+        <p class="a"><b>5 dias</b> para negócios locais e <b>7 dias</b> para clínicas e saúde, contados da aprovação do modelo e da entrada. O modelo inicial, pra você ver como ficaria, sai antes disso — e é grátis.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar do modelo?<span class="plus">+</span></summary>
+        <p class="a">Você pede ajustes — cor, foto, texto, ordem das seções. O modelo existe justamente pra isso: <b>você só fecha quando estiver do seu gosto</b>. Se mesmo assim não quiser seguir, não paga nada e fica tudo bem.</p>
+      </details>
+      <details>
+        <summary>Tem custo mensal de manutenção?<span class="plus">+</span></summary>
+        <p class="a">Comigo, <b>não</b>. A página é sua e não cobro mensalidade pra manter no ar. Se um dia quiser atualizar textos, fotos ou serviços, é só chamar — combinamos o ajuste pontual, sem contrato de fidelidade.</p>
+      </details>
+      <details>
+        <summary>Funciona pra minha área da saúde?<span class="plus">+</span></summary>
+        <p class="a">Sim — e com cuidado redobrado. A copy segue as regras de publicidade dos conselhos (CFM, CRO, CFP, CFN): <b>nada de antes/depois, promessa de resultado ou sensacionalismo</b>. A página vende credencial, estrutura, localização e facilidade de agendar — que é o que o paciente particular realmente procura.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contato">
+  <img class="final-img" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=2000&auto=format&fit=crop" alt="" loading="lazy">
+  <div class="wrap final-in reveal">
+    <p class="eyebrow">Modelo grátis · sem compromisso</p>
+    <h2>Quer ver como ficaria <em>a sua?</em></h2>
+    <p>Me chama no WhatsApp, me conta do seu negócio e eu monto o modelo com a sua identidade. Se não gostar, não paga nada.</p>
+    <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Chamar no WhatsApp <span class="arr">→</span></a>
   </div>
 </section>
 
 <footer>
-  João Manoel — Programador, Ciência da Computação (UFPB) · João Pessoa/PB · <a href="mailto:joaomms1208@gmail.com" style="color:var(--muted)">joaomms1208@gmail.com</a>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#">João <i>Manoel</i></a>
+        <p style="margin-top:14px;max-width:34ch">Programador em João Pessoa, criando páginas profissionais para clínicas e negócios locais.</p>
+      </div>
+      <div class="foot-col">
+        <b>Navegação</b>
+        <a href="#para-quem">Para quem</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#precos">Preços</a>
+      </div>
+      <div class="foot-col">
+        <b>Contato</b>
+        <a href="https://wa.me/5583998008263">WhatsApp · +55 83 99800-8263</a>
+        <a href="mailto:joaomms1208@gmail.com">joaomms1208@gmail.com</a>
+        <span>João Pessoa · PB</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© João Manoel — Ciência da Computação (UFPB)</span>
+      <span>Páginas que transformam busca em conversa.</span>
+    </div>
+  </div>
 </footer>
-</div>
+
+<a class="wa-float" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio." aria-label="Chamar João Manoel no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.9 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3a9.7 9.7 0 0 1-1.5-5.1C7.5 10.5 11.3 6.7 16 6.7s8.5 3.8 8.5 8.5-3.8 9.6-8.5 9.6zm4.7-7.1c-.3-.1-1.5-.8-1.8-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1a7.9 7.9 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a13.6 13.6 0 0 0 5.3 4.7c2 .9 2.4.9 3.2.8.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>40);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
