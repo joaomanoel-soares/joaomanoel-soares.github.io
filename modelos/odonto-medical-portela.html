@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odonto Medical Portela — Implantes e estética dental · Mangabeira, João Pessoa</title>
+<meta name="description" content="Odonto Medical Portela, na Mangabeira, João Pessoa: implantes, facetas, odontopediatria e laboratório próprio. Agende sua avaliação pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0b3d4a; --teal-2:#072c36; --teal-soft:#e3ecea;
+  --gold:#b08d57; --gold-soft:#d8c39a;
+  --ivory:#f8f4ec; --paper:#fbf8f1;
+  --ink:#16282e; --muted:#5c6f74;
+  --line:rgba(22,40,46,.14); --line-light:rgba(248,244,236,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,box-shadow .4s,color .4s;color:var(--ivory)}
+nav.scrolled{background:rgba(251,248,241,.92);backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.logo i{font-style:italic;text-transform:none;letter-spacing:0;color:var(--gold)}
+.nav-links{display:flex;gap:36px;align-items:center;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.88;transition:opacity .25s}
+.nav-links a:hover{opacity:1}
+.nav-cta{border:1px solid currentColor;padding:10px 20px;border-radius:999px;transition:background .3s,color .3s,border-color .3s}
+.nav-cta:hover{background:var(--gold);border-color:var(--gold);color:#fff!important;opacity:1}
+@media(max-width:860px){.nav-links a:not(.nav-cta){display:none}.logo{font-size:1.2rem}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);overflow:hidden;background:var(--teal-2)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:saturate(.82) contrast(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,44,54,.95) 0%,rgba(7,44,54,.78) 44%,rgba(7,44,54,.18) 80%),linear-gradient(to top,rgba(7,44,54,.92),transparent 48%)}
+.hero-in{position:relative;z-index:2;width:100%;padding:150px 0 72px}
+.hero .eyebrow{display:flex;align-items:center;gap:16px}
+.hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--gold)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(3rem,7.4vw,6.6rem);line-height:1.02;margin:26px 0 28px;max-width:12ch}
+h1 em{font-style:italic;color:var(--gold-soft)}
+.hero p.lead{max-width:540px;font-size:1.13rem;color:rgba(248,244,236,.84);margin-bottom:40px}
+.hero-actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;letter-spacing:.05em;padding:17px 32px;border-radius:999px;transition:transform .3s,background .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);background:#9c7a47;box-shadow:0 14px 34px rgba(176,141,87,.35)}
+.btn .arr{transition:transform .3s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-ghost{background:transparent;border:1px solid rgba(248,244,236,.42);color:var(--ivory)}
+.btn-ghost:hover{background:rgba(248,244,236,.1);box-shadow:none}
+.hero-meta{margin-top:60px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;gap:clamp(28px,6vw,84px);flex-wrap:wrap}
+.hero-meta div b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.6rem}
+.hero-meta div span{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(248,244,236,.62)}
+.marquee{background:var(--teal);color:var(--gold-soft);overflow:hidden;padding:20px 0}
+.marquee-track{display:flex;width:max-content;animation:slide 36s linear infinite}
+.marquee span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;padding:0 28px;white-space:nowrap}
+.marquee span::after{content:"·";margin-left:56px;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:clamp(84px,11vw,150px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,80px);margin-bottom:clamp(48px,6vw,80px);align-items:start}
+.sec-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.3rem,4.8vw,3.9rem);line-height:1.1}
+.sec-head h2 em{font-style:italic;color:var(--gold)}
+.sec-num{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--gold);letter-spacing:.2em}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr}}
+.about-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,96px);align-items:center}
+.about-photo{position:relative}
+.about-photo img{width:100%;height:620px;object-fit:cover;filter:saturate(.85)}
+.about-photo::before{content:"";position:absolute;inset:-22px auto auto -22px;width:120px;height:120px;border-top:1px solid var(--gold);border-left:1px solid var(--gold)}
+.about-photo figcaption{margin-top:16px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.about-txt p{font-size:1.13rem;color:#3c4e54;margin-bottom:24px;max-width:56ch}
+.about-txt p strong{color:var(--ink)}
+.pull{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.7rem,2.8vw,2.3rem);line-height:1.32;border-left:2px solid var(--gold);padding-left:28px;margin:40px 0}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.about-photo img{height:440px}}
+.treat{background:var(--teal);color:var(--ivory)}
+.treat .sec-head h2 em{color:var(--gold-soft)}
+.treat-row{display:grid;grid-template-columns:110px 1fr 1.2fr 64px;gap:clamp(20px,4vw,56px);align-items:center;padding:44px 0;border-top:1px solid var(--line-light);transition:background .35s,padding .35s}
+.treat-row:last-child{border-bottom:1px solid var(--line-light)}
+.treat-row:hover{background:rgba(248,244,236,.03);padding-left:18px}
+.treat-num{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.6rem,4.2vw,3.9rem);color:transparent;-webkit-text-stroke:1px var(--gold);line-height:1}
+.treat-row h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.15}
+.treat-row p{color:rgba(248,244,236,.74);max-width:52ch}
+.treat-arrow{width:54px;height:54px;border:1px solid var(--line-light);border-radius:50%;display:grid;place-items:center;font-size:1.1rem;transition:background .3s,color .3s,transform .3s;text-decoration:none}
+.treat-row:hover .treat-arrow{background:var(--gold);color:#fff;transform:rotate(-38deg)}
+@media(max-width:860px){.treat-row{grid-template-columns:64px 1fr}.treat-row p{grid-column:2}.treat-arrow{display:none}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.step{padding:40px 30px 8px;border-right:1px solid var(--line)}
+.step:first-child{padding-left:0}
+.step:last-child{border-right:none}
+.step b{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:3.6rem;color:#b9cdc9;line-height:1;display:block;margin-bottom:22px}
+.step h3{font-size:1.02rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.step p{color:var(--muted);font-size:.98rem}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step{border-right:none;padding-left:0}}
+@media(max-width:540px){.steps{grid-template-columns:1fr}}
+.band{display:grid;grid-template-columns:1.15fr 1fr;min-height:560px}
+.band-img{position:relative;overflow:hidden}
+.band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.band-txt{background:var(--teal-soft);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,7vw,96px)}
+.band-txt h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.12;margin:20px 0 24px}
+.band-txt h2 em{font-style:italic;color:var(--gold)}
+.band-txt p{color:#3c4e54;max-width:48ch;margin-bottom:34px;font-size:1.06rem}
+.btn-dark{background:var(--teal)}
+.btn-dark:hover{background:var(--teal-2);box-shadow:0 14px 34px rgba(11,61,74,.32)}
+@media(max-width:860px){.band{grid-template-columns:1fr}.band-img{min-height:340px}}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,96px)}
+.contact-grid h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.6rem,5.2vw,4.5rem);line-height:1.06}
+.contact-grid h2 em{font-style:italic;color:var(--gold)}
+.info-row{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.info-row span{font-size:.76rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.info-row b{font-weight:600;text-align:right}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+footer{background:var(--teal-2);color:rgba(248,244,236,.68);padding:56px 0 40px;font-size:.9rem}
+.foot-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer .logo{color:var(--ivory)}
+.foot-note{max-width:440px}
+.foot-base{margin-top:44px;padding-top:24px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.82rem}
+.float{position:fixed;right:22px;bottom:22px;z-index:60;background:#1faa55;color:#fff;font-weight:700;font-size:.9rem;padding:15px 24px;border-radius:999px;text-decoration:none;box-shadow:0 16px 38px rgba(0,0,0,.28);display:inline-flex;gap:10px;align-items:center;transition:transform .3s}
+.float:hover{transform:translateY(-3px)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Odonto Medical <i>Portela</i></a>
+    <div class="nav-links">
+      <a href="#clinica">A clínica</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#processo">Avaliação</a>
+      <a class="nav-cta" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Medical%20Portela.">Agendar avaliação</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2000&auto=format&fit=crop" alt="Consultório odontológico moderno">
+  <div class="wrap hero-in">
+    <p class="eyebrow">Odonto Medical Portela · Mangabeira, João Pessoa</p>
+    <h1>Cuidado dental com <em>precisão</em> e acolhimento.</h1>
+    <p class="lead">Implantes, facetas e odontopediatria com laboratório próprio — avaliação individual e plano de tratamento explicado com clareza, para você decidir com informação.</p>
+    <div class="hero-actions">
+      <a class="btn" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Medical%20Portela.">Agendar avaliação <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="#tratamentos">Conhecer tratamentos</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>Implantes</b><span>Reabilitação oral</span></div>
+      <div><b>Facetas</b><span>Estética dental</span></div>
+      <div><b>Laboratório próprio</b><span>Próteses na clínica</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Implantes</span><span>Facetas</span><span>Odontopediatria</span><span>Laboratório próprio</span><span>Avaliação individual</span>
+  </div>
+</div>
+
+<section id="clinica">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">01</p><p class="eyebrow" style="margin-top:10px">A clínica</p></div>
+      <h2>Tecnologia e escuta, <em>no mesmo lugar</em>.</h2>
+    </div>
+    <div class="about-grid">
+      <figure class="about-photo reveal">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1400&auto=format&fit=crop" alt="Profissional de odontologia em atendimento">
+        <figcaption>Precisão · planejamento · acolhimento</figcaption>
+      </figure>
+      <div class="about-txt">
+        <p class="reveal">Na Odonto Medical Portela, na Mangabeira, cada tratamento começa com <strong>avaliação individual</strong>: exame clínico, conversa sobre o seu caso e um plano explicado etapa por etapa — antes de qualquer decisão.</p>
+        <p class="reveal d1">Com <strong>laboratório próprio</strong>, a clínica acompanha de perto a confecção das peças protéticas, o que facilita ajustes e o controle de qualidade ao longo do tratamento.</p>
+        <blockquote class="pull reveal d2">“Entender o seu caso vem antes de indicar qualquer tratamento.”</blockquote>
+        <p class="reveal d2">Indicação, etapas e cuidados são apresentados com linguagem clara, respeitando o seu tempo e as suas perguntas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="tratamentos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">02</p><p class="eyebrow" style="margin-top:10px">Tratamentos</p></div>
+      <h2>Quatro frentes, <em>um plano</em> para o seu caso.</h2>
+    </div>
+    <div class="treat-row reveal">
+      <div class="treat-num">01</div>
+      <h3>Implantes</h3>
+      <p>Reabilitação de dentes ausentes com planejamento individual. A indicação e as etapas são definidas após avaliação clínica do seu caso.</p>
+      <a class="treat-arrow" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20implantes%20na%20Odonto%20Medical%20Portela." aria-label="Perguntar sobre implantes no WhatsApp">→</a>
+    </div>
+    <div class="treat-row reveal d1">
+      <div class="treat-num">02</div>
+      <h3>Facetas</h3>
+      <p>Estética dental com planejamento do sorriso e análise individual de forma e proporção, sempre após avaliação da saúde bucal.</p>
+      <a class="treat-arrow" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20facetas%20na%20Odonto%20Medical%20Portela." aria-label="Perguntar sobre facetas no WhatsApp">→</a>
+    </div>
+    <div class="treat-row reveal d2">
+      <div class="treat-num">03</div>
+      <h3>Odontopediatria</h3>
+      <p>Atendimento odontológico para crianças, com abordagem acolhedora e orientação aos responsáveis sobre prevenção e cuidados.</p>
+      <a class="treat-arrow" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20agendar%20odontopediatria%20na%20Odonto%20Medical%20Portela." aria-label="Agendar odontopediatria no WhatsApp">→</a>
+    </div>
+    <div class="treat-row reveal d3">
+      <div class="treat-num">04</div>
+      <h3>Laboratório próprio</h3>
+      <p>Confecção de peças protéticas dentro da própria clínica, com acompanhamento próximo de ajustes e acabamento.</p>
+      <a class="treat-arrow" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20laborat%C3%B3rio%20pr%C3%B3prio%20da%20Odonto%20Medical%20Portela." aria-label="Perguntar sobre o laboratório próprio no WhatsApp">→</a>
+    </div>
+  </div>
+</section>
+
+<section id="processo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">03</p><p class="eyebrow" style="margin-top:10px">Como funciona</p></div>
+      <h2>Da avaliação ao <em>acompanhamento</em>, sem pressa.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>1</b><h3>Agendamento</h3><p>Chame no WhatsApp e escolha o melhor horário para a sua avaliação.</p></div>
+      <div class="step reveal d1"><b>2</b><h3>Avaliação</h3><p>Exame clínico e conversa sobre o seu caso, suas dúvidas e expectativas.</p></div>
+      <div class="step reveal d2"><b>3</b><h3>Plano de tratamento</h3><p>Indicações, etapas e cuidados explicados com clareza para você decidir.</p></div>
+      <div class="step reveal d3"><b>4</b><h3>Acompanhamento</h3><p>Retornos e orientação ao longo do tratamento e da manutenção.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="band-img">
+    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1600&auto=format&fit=crop" alt="Atendimento odontológico detalhado">
+  </div>
+  <div class="band-txt reveal">
+    <p class="eyebrow">Laboratório próprio</p>
+    <h2>Prótese acompanhada <em>de perto</em>, dentro da clínica.</h2>
+    <p>Ter o laboratório na própria clínica permite acompanhar a confecção das peças e realizar ajustes com mais agilidade ao longo do seu tratamento.</p>
+    <div><a class="btn btn-dark" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Medical%20Portela.">Falar com a clínica <span class="arr">→</span></a></div>
+  </div>
+</div>
+
+<section id="contato">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:22px">Agende sua avaliação</p>
+      <h2>Comece entendendo <em>o seu caso</em>.</h2>
+      <p style="color:var(--muted);margin:26px 0 38px;max-width:48ch;font-size:1.08rem">Chame no WhatsApp, conte brevemente o que você procura e agende a avaliação individual. A indicação de tratamento é definida após o exame clínico.</p>
+      <a class="btn" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Medical%20Portela.">Agendar no WhatsApp <span class="arr">→</span></a>
+    </div>
+    <div class="reveal d1">
+      <div class="info-row"><span>Clínica</span><b>Odonto Medical Portela</b></div>
+      <div class="info-row"><span>Bairro</span><b>Mangabeira · João Pessoa/PB</b></div>
+      <div class="info-row"><span>WhatsApp</span><b>(83) 99687-4090</b></div>
+      <div class="info-row"><span>Instagram</span><b>@odontomedicalportela_</b></div>
+      <div class="info-row"><span>Atendimento</span><b>Com agendamento</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="logo" href="#">Odonto Medical <i>Portela</i></a>
+      <p class="foot-note">Implantes, facetas, odontopediatria e laboratório próprio na Mangabeira, em João Pessoa — avaliação individual e plano de tratamento explicado com clareza.</p>
+    </div>
+    <div class="foot-base">
+      <span>Odonto Medical Portela · Mangabeira · João Pessoa/PB · @odontomedicalportela_</span>
+      <span>Modelo demonstrativo criado por <a href="https://joaomanoel-soares.github.io/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">João Manoel</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5583996874090?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Medical%20Portela.">WhatsApp · Agendar avaliação</a>
+
+<script>
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>window.innerHeight*.72);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const track=document.getElementById('marquee');
+track.innerHTML+=track.innerHTML;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
