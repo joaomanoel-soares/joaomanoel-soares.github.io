@@ -29,7 +29,7 @@
   "url": "https://joaomanoel-soares.github.io/",
   "email": "joaomms1208@gmail.com",
   "telephone": "+55 83 99800-8263",
-  "priceRange": "R$ 1.000–R$ 1.200",
+  "priceRange": "R$ 700–R$ 1.200",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "João Pessoa",
@@ -217,6 +217,15 @@ section{padding:clamp(84px,11vw,150px) 0}
 .plan .btn{width:100%;justify-content:center}
 .plan .btn-outline{background:transparent;border:1px solid var(--ink);color:var(--ink)}
 .plan .btn-outline:hover{background:var(--ink);color:var(--paper);box-shadow:none}
+.essential{margin-top:18px;border:1px dashed var(--line);padding:clamp(24px,3.5vw,36px);display:grid;grid-template-columns:auto 1fr auto;gap:clamp(20px,4vw,48px);align-items:center}
+.essential .tag{font-size:.72rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.essential .price{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2rem,3.5vw,2.7rem);line-height:1;margin-top:8px;white-space:nowrap}
+.essential .price small{font-size:1rem}
+.essential .from{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.essential p.desc{color:var(--muted);font-size:.97rem;max-width:62ch}
+.essential p.desc b{color:var(--ink)}
+.essential .btn{white-space:nowrap}
+@media(max-width:860px){.essential{grid-template-columns:1fr}}
 .pay-note{margin-top:28px;color:var(--muted);font-size:.98rem;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
 .pay-note b{color:var(--ink)}
 @media(max-width:860px){.pricing{grid-template-columns:1fr}.plan + .plan{border-left:none;border-top:1px solid var(--line)}}
@@ -469,7 +478,7 @@ footer{background:var(--ink);color:rgba(246,242,234,.66);padding:56px 0 44px;bor
         <p class="when">pronta em 5 dias</p>
         <ul>
           <li><span>Página única completa</span><span>✓</span></li>
-          <li><span>Design com a sua identidade</span><span>✓</span></li>
+          <li><span>Modelo personalizado + design editorial completo</span><span>✓</span></li>
           <li><span>Botão de WhatsApp</span><span>✓</span></li>
           <li><span>Perfil do Google otimizado</span><span>✓</span></li>
           <li><span>Sem mensalidade</span><span>✓</span></li>
@@ -491,6 +500,15 @@ footer{background:var(--ink);color:rgba(246,242,234,.66);padding:56px 0 44px;bor
         <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Tenho%20uma%20cl%C3%ADnica%2Fconsult%C3%B3rio%20e%20quero%20um%20modelo%20de%20p%C3%A1gina.">Pedir modelo grátis <span class="arr">→</span></a>
       </article>
     </div>
+    <article class="essential reveal">
+      <div>
+        <p class="tag">Essencial · pra quem está começando</p>
+        <p class="from" style="margin-top:14px">A partir de</p>
+        <p class="price"><small>R$</small> 700</p>
+      </div>
+      <p class="desc"><b>Página simples e direta, pronta em 3 dias:</b> uma página com identidade básica, botão de WhatsApp e endereço/mapa — sem seções elaboradas. Ideal pra sair do zero e aparecer no Google sem pesar no bolso. Os planos acima incluem modelo personalizado e design editorial completo.</p>
+      <a class="btn btn-outline" style="background:transparent;border:1px solid var(--ink);color:var(--ink)" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20saber%20do%20plano%20Essencial%20de%20p%C3%A1gina.">Quero o Essencial <span class="arr">→</span></a>
+    </article>
     <p class="pay-note reveal"><span><b>Pagamento:</b> 50% de entrada via Pix, 50% com a página no ar.</span><span>·</span><span>Modelo inicial grátis e sem compromisso.</span><span>·</span><span>Sem mensalidade.</span></p>
   </div>
 </section>
@@ -508,11 +526,11 @@ footer{background:var(--ink);color:rgba(246,242,234,.66);padding:56px 0 44px;bor
       </details>
       <details>
         <summary>Não é caro?<span class="plus">+</span></summary>
-        <p class="a">Pense no retorno: numa clínica, <b>um único paciente particular</b> costuma pagar a página inteira. Num negócio local, poucos clientes novos fazem o mesmo. E diferente de anúncio, a página não para de trabalhar quando o orçamento acaba — ela fica no ar, sua, <b>sem mensalidade</b>. Você ainda vê o modelo grátis antes de gastar um real.</p>
+        <p class="a">Pense no retorno: numa clínica, <b>um único paciente particular</b> costuma pagar a página inteira. Num negócio local, poucos clientes novos fazem o mesmo. E diferente de anúncio, a página não para de trabalhar quando o orçamento acaba — ela fica no ar, sua, <b>sem mensalidade</b>. Você ainda vê o modelo grátis antes de gastar um real. E se o orçamento estiver apertado, o plano <b>Essencial, a partir de R$ 700</b>, é a porta de entrada: página simples e direta, pronta em 3 dias.</p>
       </details>
       <details>
         <summary>Quanto tempo leva?<span class="plus">+</span></summary>
-        <p class="a"><b>5 dias</b> para negócios locais e <b>7 dias</b> para clínicas e saúde, contados da aprovação do modelo e da entrada. O modelo inicial, pra você ver como ficaria, sai antes disso — e é grátis.</p>
+        <p class="a"><b>3 dias</b> no plano Essencial, <b>5 dias</b> para negócios locais e <b>7 dias</b> para clínicas e saúde, contados da aprovação do modelo e da entrada. O modelo inicial, pra você ver como ficaria, sai antes disso — e é grátis.</p>
       </details>
       <details>
         <summary>E se eu não gostar do modelo?<span class="plus">+</span></summary>
