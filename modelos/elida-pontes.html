@@ -3,354 +3,265 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Élida Pontes Advocacia — Direito Previdenciário e Bancário · João Pessoa</title>
-<meta name="description" content="Advocacia previdenciária e bancária em João Pessoa: BPC/LOAS, salário-maternidade, aposentadoria e contratos bancários, com linguagem clara e acolhedora.">
+<title>Élida Pontes Advocacia — Benefícios do INSS e Direito Bancário · João Pessoa</title>
+<meta name="description" content="BPC/LOAS, salário-maternidade, direitos da pessoa com autismo, aposentadoria e questões bancárias, explicados em linguagem simples. Expedicionários, João Pessoa/PB.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --plum:#3d2233; --plum-2:#4d2c40; --plum-soft:#6b4259;
-  --rose:#c98a7d; --rose-soft:#e8c9bd;
-  --cream:#faf3e8; --cream-2:#f3e7d7; --paper:#fffaf2;
-  --muted:#7d6a72; --line:rgba(61,34,51,.14); --line-light:rgba(250,243,232,.2);
-}
+:root{--plum:#3d2233;--plum2:#552f47;--rose:#c98a7d;--rose-soft:#f0d9cd;--cream:#faf3e8;--paper:#fffaf2;--muted:#7d6a72;--line:rgba(61,34,51,.14);--green:#1faa55}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Manrope',system-ui,sans-serif;background:var(--cream);color:var(--plum);line-height:1.7;-webkit-font-smoothing:antialiased}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--cream);color:var(--plum);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:0}
 img{display:block;max-width:100%}
 a{color:inherit}
-.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
 
-nav{position:fixed;inset:0 0 auto 0;z-index:50;color:var(--plum);transition:background .4s ease,box-shadow .4s ease}
-nav.scrolled{background:rgba(250,243,232,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
-.logo{text-decoration:none;line-height:1.12}
-.logo b{font-family:'Fraunces',serif;font-weight:500;font-size:1.5rem;display:block}
+/* topo simples, pensado para o celular */
+.top{position:sticky;top:0;z-index:50;background:rgba(250,243,232,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{text-decoration:none;line-height:1.1}
+.logo b{font-family:'Fraunces',serif;font-weight:600;font-size:1.35rem;display:block}
 .logo b i{font-style:italic;color:var(--rose)}
-.logo span{font-size:.62rem;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
-.nav-links{display:flex;gap:36px;align-items:center;font-size:.82rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase}
-.nav-links a{text-decoration:none;opacity:.85;transition:opacity .25s}
-.nav-links a:hover{opacity:1}
-.nav-cta{background:var(--plum);color:var(--cream)!important;padding:12px 24px;border-radius:999px;transition:background .3s,transform .3s}
-.nav-cta:hover{background:var(--plum-2);transform:translateY(-1px)}
-@media(max-width:880px){.nav-links a:not(.nav-cta){display:none}}
+.logo span{font-size:.6rem;font-weight:800;letter-spacing:.36em;text-transform:uppercase;color:var(--muted)}
+.top-wa{display:inline-flex;align-items:center;gap:9px;background:var(--green);color:#fff;text-decoration:none;font-weight:800;font-size:.92rem;padding:14px 22px;border-radius:999px;min-height:52px}
+.top-wa:hover{background:#178a45}
+@media(max-width:560px){.top-wa{padding:14px 18px}.logo b{font-size:1.18rem}}
 
-.hero{position:relative;overflow:hidden;padding:168px 0 96px;background:
-  radial-gradient(760px 520px at 88% -8%,rgba(201,138,125,.34),transparent 62%),
-  radial-gradient(640px 520px at -12% 88%,rgba(107,66,89,.2),transparent 60%),
-  var(--cream)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,90px);align-items:center}
-.hero .eyebrow{display:flex;align-items:center;gap:16px}
-.hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--rose)}
-h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.9rem,6vw,5.2rem);line-height:1.05;letter-spacing:-.01em;margin:26px 0 28px}
-h1 em{font-style:italic;font-weight:400;color:var(--plum-soft)}
-.hero p.lead{max-width:540px;font-size:1.14rem;color:#5c4653;margin-bottom:42px}
-.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:12px;background:var(--plum);color:var(--cream);text-decoration:none;font-weight:700;font-size:.92rem;letter-spacing:.05em;padding:17px 32px;border-radius:999px;transition:transform .3s ease,background .3s ease,box-shadow .3s ease}
-.btn:hover{transform:translateY(-2px);background:var(--plum-2);box-shadow:0 16px 34px rgba(61,34,51,.3)}
-.btn .arr{transition:transform .3s ease}
-.btn:hover .arr{transform:translateX(4px)}
-.btn-ghost{background:transparent;border:1px solid rgba(61,34,51,.35);color:var(--plum)}
-.btn-ghost:hover{background:rgba(61,34,51,.06);box-shadow:none}
-.hero-points{margin-top:56px;display:flex;gap:clamp(24px,4vw,52px);flex-wrap:wrap}
-.hero-points div b{display:block;font-family:'Fraunces',serif;font-weight:400;font-size:1.4rem}
-.hero-points div span{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.hero-photo{position:relative;justify-self:end;width:min(480px,100%)}
-.hero-photo img{width:100%;height:620px;object-fit:cover;border-radius:999px 999px 28px 28px;filter:saturate(.86)}
-.hero-photo::before{content:"";position:absolute;inset:-18px;border:1px solid rgba(201,138,125,.55);border-radius:999px 999px 34px 34px;pointer-events:none}
-.hero-card{position:absolute;left:-64px;bottom:52px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 26px;box-shadow:0 24px 50px rgba(61,34,51,.18);max-width:280px}
-.hero-card b{font-family:'Fraunces',serif;font-weight:500;font-size:1.25rem;display:block;margin-bottom:6px}
-.hero-card p{font-size:.92rem;color:var(--muted);line-height:1.55}
-@media(max-width:960px){
-  .hero{padding-top:138px}
-  .hero-grid{grid-template-columns:1fr}
-  .hero-photo{justify-self:center}
-  .hero-photo img{height:480px}
-  .hero-card{left:12px;bottom:18px}
-}
+/* hero = pergunta + escolha do benefício */
+.hero{padding:clamp(40px,7vw,84px) 0 clamp(48px,7vw,88px);background:radial-gradient(720px 460px at 92% -10%,rgba(201,138,125,.32),transparent 62%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(34px,5vw,72px);align-items:start}
+h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2.5rem,5.4vw,4.3rem);line-height:1.08;margin:18px 0 20px}
+h1 em{font-style:italic;color:var(--plum2)}
+.lead{font-size:1.13rem;color:#5c4653;max-width:46ch;margin-bottom:28px}
+.hero-photo{border-radius:32px;overflow:hidden;box-shadow:0 28px 60px rgba(61,34,51,.2)}
+.hero-photo img{width:100%;height:340px;object-fit:cover;filter:saturate(.88)}
+.hero-facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero-facts span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.86rem;font-weight:700}
+.picker{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,3.4vw,40px);box-shadow:0 28px 60px rgba(61,34,51,.13)}
+.picker h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(1.6rem,2.6vw,2.1rem);line-height:1.2;margin:10px 0 8px}
+.picker>p{color:var(--muted);margin-bottom:24px}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.benefit{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--cream);border:1.5px solid var(--line);border-radius:22px;padding:22px;min-height:132px;transition:border-color .25s,transform .25s,background .25s}
+.benefit:hover,.benefit:focus-visible{border-color:var(--rose);background:#fff;transform:translateY(-3px)}
+.benefit .ico{width:44px;height:44px;border-radius:14px;background:var(--rose-soft);display:grid;place-items:center;color:var(--plum2);margin-bottom:6px}
+.benefit .ico svg{width:24px;height:24px}
+.benefit b{font-size:1.06rem;line-height:1.3}
+.benefit small{color:var(--muted);font-size:.92rem;line-height:1.5}
+.benefit .go{margin-top:auto;padding-top:10px;font-weight:800;font-size:.86rem;color:var(--plum2)}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr}.hero-photo img{height:280px}}
+@media(max-width:560px){.benefits{grid-template-columns:1fr}.benefit{min-height:0}}
 
-.marquee{background:var(--plum);color:var(--rose-soft);overflow:hidden;padding:20px 0}
-.marquee-track{display:flex;width:max-content;animation:slide 38s linear infinite}
-.marquee span{font-family:'Fraunces',serif;font-style:italic;font-size:1.18rem;padding:0 28px;white-space:nowrap}
-.marquee span::after{content:"·";margin-left:56px;color:var(--rose)}
-@keyframes slide{to{transform:translateX(-50%)}}
+/* faixa de acolhimento */
+.warm{background:var(--plum);color:var(--cream);padding:clamp(56px,8vw,92px) 0}
+.warm-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,84px);align-items:center}
+.warm h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;margin:16px 0 20px}
+.warm h2 em{font-style:italic;color:var(--rose-soft)}
+.warm p{color:rgba(250,243,232,.82);font-size:1.06rem;max-width:52ch;margin-bottom:18px}
+.warm img{width:100%;height:440px;object-fit:cover;border-radius:32px;filter:saturate(.86)}
+@media(max-width:860px){.warm-grid{grid-template-columns:1fr}.warm img{height:300px}}
 
-section{padding:clamp(84px,11vw,148px) 0}
-.sec-head{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,80px);margin-bottom:clamp(48px,6vw,80px);align-items:start}
-.sec-head h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.13;letter-spacing:-.01em}
-.sec-head h2 em{font-style:italic;color:var(--plum-soft)}
-.sec-num{font-family:'Fraunces',serif;font-size:1rem;color:var(--rose);letter-spacing:.2em}
-@media(max-width:760px){.sec-head{grid-template-columns:1fr}}
-
-.about-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,92px);align-items:center}
-.about-photo{position:relative}
-.about-photo img{width:100%;height:560px;object-fit:cover;border-radius:28px;filter:saturate(.85)}
-.about-photo figcaption{margin-top:16px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.about-txt p{font-size:1.13rem;color:#5c4653;margin-bottom:24px;max-width:56ch}
-.about-txt p strong{color:var(--plum)}
-.pull{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.36;color:var(--plum);border-left:2px solid var(--rose);padding-left:28px;margin:40px 0}
-@media(max-width:880px){.about-grid{grid-template-columns:1fr}.about-photo img{height:420px}}
-
-.areas{background:var(--plum);color:var(--cream)}
-.areas .sec-head h2 em{color:var(--rose-soft)}
-.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.area{background:rgba(250,243,232,.05);border:1px solid var(--line-light);border-radius:26px;padding:38px 34px;transition:background .35s ease,transform .35s ease}
-.area:hover{background:rgba(250,243,232,.09);transform:translateY(-4px)}
-.area .tag{font-size:.68rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--rose-soft)}
-.area h3{font-family:'Fraunces',serif;font-weight:400;font-size:1.72rem;line-height:1.2;margin:18px 0 14px}
-.area p{color:rgba(250,243,232,.76);font-size:.99rem;margin-bottom:24px}
-.area a.ask{display:inline-flex;gap:9px;align-items:center;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-soft);text-decoration:none}
-.area a.ask:hover{color:var(--cream)}
-@media(max-width:980px){.area-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.area-grid{grid-template-columns:1fr}}
-
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.step{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:38px 32px}
-.step b{font-family:'Fraunces',serif;font-weight:300;font-size:3.2rem;color:var(--rose);line-height:1;display:block;margin-bottom:22px}
-.step h3{font-size:1rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
-.step p{color:var(--muted);font-size:.98rem}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:540px){.steps{grid-template-columns:1fr}}
-
-.band{display:grid;grid-template-columns:1.1fr 1fr;min-height:560px}
-.band-img{position:relative;overflow:hidden}
-.band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
-.band-txt{background:var(--cream-2);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,7vw,96px)}
-.band-txt h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2rem,3.8vw,3.1rem);line-height:1.15;margin:20px 0 24px}
-.band-txt h2 em{font-style:italic;color:var(--plum-soft)}
-.band-txt p{color:#5c4653;max-width:50ch;margin-bottom:34px;font-size:1.06rem}
-@media(max-width:880px){.band{grid-template-columns:1fr}.band-img{min-height:340px}}
-
-.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(36px,6vw,90px);align-items:start}
-.faq-grid h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.1rem,4vw,3.2rem);line-height:1.13}
-.faq-grid h2 em{font-style:italic;color:var(--plum-soft)}
-details{border-bottom:1px solid var(--line);padding:8px 0}
-details:first-child{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:20px 0;font-family:'Fraunces',serif;font-size:1.32rem;font-weight:400}
+/* FAQ central */
+section{padding:clamp(64px,9vw,116px) 0}
+.faq-head{max-width:760px;margin:0 auto clamp(36px,5vw,56px);text-align:center}
+.faq-head h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2.2rem,4.6vw,3.5rem);line-height:1.12;margin:16px 0 16px}
+.faq-head h2 em{font-style:italic;color:var(--plum2)}
+.faq-head p{color:var(--muted);font-size:1.05rem}
+.faq{max-width:860px;margin:0 auto;display:grid;gap:14px}
+details{background:var(--paper);border:1.5px solid var(--line);border-radius:24px;overflow:hidden}
+details[open]{border-color:var(--rose)}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 28px;min-height:76px;font-weight:800;font-size:1.08rem;line-height:1.4}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:'Manrope',sans-serif;font-size:1.4rem;color:var(--rose);transition:transform .3s ease}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:#5c4653;padding:0 0 24px;max-width:62ch}
-@media(max-width:880px){.faq-grid{grid-template-columns:1fr}}
+summary .plus{flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:var(--rose-soft);display:grid;place-items:center;font-size:1.35rem;font-weight:600;transition:transform .3s}
+details[open] summary .plus{transform:rotate(45deg)}
+details .ans{padding:0 28px 28px;color:#5c4653;max-width:66ch}
+.faq-cta{text-align:center;margin-top:36px;color:var(--muted)}
+.faq-cta a{font-weight:800;color:var(--plum2);text-underline-offset:4px}
 
-.contact{background:var(--plum);color:var(--cream)}
-.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,96px)}
-.contact-grid h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.09}
-.contact-grid h2 em{font-style:italic;color:var(--rose-soft)}
-.btn-cream{background:var(--cream);color:var(--plum)}
-.btn-cream:hover{background:var(--paper);box-shadow:0 16px 34px rgba(0,0,0,.28)}
-.info-row{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line-light)}
-.info-row span{font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-soft);padding-top:4px}
-.info-row b{font-weight:600;text-align:right}
-@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+/* passos + documentos */
+.how{background:var(--paper);border-block:1px solid var(--line)}
+.how-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,80px);align-items:start}
+.how h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2rem,4vw,3.1rem);line-height:1.14;margin:16px 0 34px}
+.how h2 em{font-style:italic;color:var(--plum2)}
+.step{display:flex;gap:20px;padding:24px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step b.num{flex:0 0 auto;width:54px;height:54px;border-radius:50%;background:var(--plum);color:var(--cream);display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.4rem;font-weight:500}
+.step h3{font-size:1.08rem;margin-bottom:6px}
+.step p{color:var(--muted)}
+.docs{background:var(--cream);border:1.5px dashed rgba(201,138,125,.7);border-radius:28px;padding:clamp(26px,3.4vw,38px)}
+.docs h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.55rem;margin-bottom:8px}
+.docs>p{color:var(--muted);margin-bottom:20px}
+.docs li{list-style:none;display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-weight:600}
+.docs li::before{content:"✓";flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--rose-soft);display:grid;place-items:center;font-size:.85rem}
+.docs small{display:block;margin-top:18px;color:var(--muted);line-height:1.6}
+@media(max-width:880px){.how-grid{grid-template-columns:1fr}}
 
-footer{background:#2e1a27;color:rgba(250,243,232,.68);padding:58px 0 42px;font-size:.9rem}
-.foot-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+/* contato */
+.contact-card{background:var(--plum);color:var(--cream);border-radius:36px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,64px);align-items:center}
+.contact-card h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.12;margin:16px 0 18px}
+.contact-card h2 em{font-style:italic;color:var(--rose-soft)}
+.contact-card p{color:rgba(250,243,232,.82);max-width:48ch;margin-bottom:30px;font-size:1.05rem}
+.btn-wa{display:inline-flex;align-items:center;gap:12px;background:var(--green);color:#fff;text-decoration:none;font-weight:800;font-size:1.02rem;padding:20px 34px;border-radius:999px;min-height:64px}
+.btn-wa:hover{background:#178a45}
+.info{background:rgba(250,243,232,.07);border:1px solid rgba(250,243,232,.2);border-radius:26px;padding:10px 28px}
+.info div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid rgba(250,243,232,.16)}
+.info div:last-child{border-bottom:none}
+.info span{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-soft);padding-top:4px}
+.info b{text-align:right;font-weight:700}
+@media(max-width:860px){.contact-card{grid-template-columns:1fr}}
+
+footer{background:#2e1a27;color:rgba(250,243,232,.7);padding:52px 0 110px;font-size:.9rem}
+.foot-in{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
 footer .logo{color:var(--cream)}
 footer .logo span{color:rgba(250,243,232,.55)}
-.foot-note{max-width:440px}
-.foot-legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line-light);font-size:.8rem;line-height:1.7;max-width:860px}
-.foot-base{margin-top:26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.82rem}
+.foot-note{max-width:420px}
+.foot-legal{margin-top:36px;padding-top:22px;border-top:1px solid rgba(250,243,232,.18);font-size:.8rem;line-height:1.7;max-width:860px}
+.foot-base{margin-top:22px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.82rem}
 .foot-base a{color:var(--rose-soft);text-underline-offset:3px}
 
-.float{position:fixed;right:22px;bottom:22px;z-index:60;background:#1faa55;color:#fff;font-weight:700;font-size:.9rem;padding:15px 24px;border-radius:999px;text-decoration:none;box-shadow:0 16px 38px rgba(0,0,0,.3);display:inline-flex;gap:10px;align-items:center;transition:transform .3s ease}
-.float:hover{transform:translateY(-3px)}
-
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
+/* barra fixa inferior no celular */
+.mobile-bar{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:none;gap:10px}
+.mobile-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:60px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 16px 38px rgba(0,0,0,.28)}
+.mobile-bar .mb-wa{background:var(--green);color:#fff;flex:1.6}
+.mobile-bar .mb-faq{background:var(--paper);color:var(--plum);border:1.5px solid var(--line)}
+@media(max-width:760px){.mobile-bar{display:flex}footer{padding-bottom:120px}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.65,.2,1)}
 .reveal.in{opacity:1;transform:none}
-.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 
-<nav id="nav">
-  <div class="wrap nav-in">
+<header class="top">
+  <div class="wrap top-in">
     <a class="logo" href="#"><b>Élida Pontes <i>Advocacia</i></b><span>Previdenciário · Bancário</span></a>
-    <div class="nav-links">
-      <a href="#escritorio">O escritório</a>
-      <a href="#areas">Áreas de atuação</a>
-      <a href="#duvidas">Dúvidas frequentes</a>
-      <a class="nav-cta" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">Falar no WhatsApp</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow reveal in">Élida Pontes Advocacia · João Pessoa</p>
-      <h1>Seus direitos explicados <em>sem juridiquês</em>, com acolhimento.</h1>
-      <p class="lead">Direito previdenciário e bancário com equipe estruturada e linguagem clara: você entende o que pode ser feito no seu caso, quais documentos importam e quais são os próximos passos.</p>
-      <div class="hero-actions">
-        <a class="btn" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">Contar meu caso <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="#areas">Áreas de atuação</a>
-      </div>
-      <div class="hero-points">
-        <div><b>Previdenciário</b><span>Benefícios do INSS</span></div>
-        <div><b>Bancário</b><span>Contratos e cobranças</span></div>
-        <div><b>Expedicionários</b><span>Av. Epitácio Pessoa</span></div>
-      </div>
-    </div>
-    <figure class="hero-photo reveal in">
-      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1400&auto=format&fit=crop" alt="Profissional sorrindo em ambiente de escritório">
-      <div class="hero-card">
-        <b>Atendimento acolhedor</b>
-        <p>Equipe estruturada para acompanhar o seu caso e responder às suas dúvidas ao longo do caminho.</p>
-      </div>
-    </figure>
+    <a class="top-wa" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">WhatsApp · (83) 98769-8778</a>
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track" id="marquee">
-    <span>BPC/LOAS</span><span>Salário-maternidade</span><span>Aposentadoria</span><span>Direitos da pessoa com autismo</span><span>Direito bancário</span>
-  </div>
-</div>
-
-<section id="escritorio">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><p class="sec-num">01</p><p class="eyebrow" style="margin-top:10px">O escritório</p></div>
-      <h2>Quem procura um benefício está, quase sempre, <em>passando por um momento difícil</em>.</h2>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Expedicionários · João Pessoa/PB</p>
+      <h1>Seu benefício explicado <em>em palavras simples</em>.</h1>
+      <p class="lead">Sem juridiquês e sem pressa: você conta a sua situação, a equipe explica o que a lei prevê para o seu caso e quais são os próximos passos.</p>
+      <figure class="hero-photo"><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?q=80&w=1400&auto=format&fit=crop" alt="Mãos segurando outras mãos em gesto de apoio"></figure>
+      <div class="hero-facts">
+        <span>Equipe estruturada</span><span>Linguagem clara</span><span>Região da Av. Epitácio Pessoa</span>
+      </div>
     </div>
-    <div class="about-grid">
-      <figure class="about-photo reveal">
-        <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?q=80&w=1400&auto=format&fit=crop" alt="Mãos segurando outras mãos em gesto de apoio">
-        <figcaption>Acolhimento · clareza · acompanhamento</figcaption>
-      </figure>
-      <div class="about-txt">
-        <p class="reveal">É uma mãe que acabou de ter um filho, uma família cuidando de uma criança com autismo, um trabalhador que adoeceu, um idoso sem renda. Por isso, no escritório, o atendimento começa pela <strong>escuta</strong> — e continua com explicação em linguagem simples, sem termos que só afastam.</p>
-        <p class="reveal d1">Com equipe estruturada, cada caso é analisado individualmente: documentos conferidos, requisitos legais verificados e caminhos possíveis apresentados com transparência, inclusive quando o caminho é mais longo.</p>
-        <blockquote class="pull reveal d2">“Você tem o direito de entender, em palavras claras, tudo o que está acontecendo no seu caso.”</blockquote>
-        <p class="reveal d2">Atendimento nos Expedicionários, na região da Av. Epitácio Pessoa, em João Pessoa — o primeiro contato pode ser pelo WhatsApp.</p>
+
+    <div class="picker" id="beneficios">
+      <p class="eyebrow">Comece por aqui</p>
+      <h2>Qual é a sua situação?</h2>
+      <p>Toque na opção mais parecida com o seu caso. Você cai direto no WhatsApp do escritório, já com a mensagem pronta.</p>
+      <div class="benefits">
+        <a class="benefit" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20BPC%2FLOAS.">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.2 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg></span>
+          <b>BPC/LOAS</b><small>Tenho 65 anos ou mais, ou uma deficiência, e a renda da família é baixa.</small>
+          <span class="go">Pedir informações →</span>
+        </a>
+        <a class="benefit" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20sal%C3%A1rio-maternidade.">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.4-3.4 4-5 7-5s5.6 1.6 7 5"/></svg></span>
+          <b>Salário-maternidade</b><small>Tive um bebê, adotei ou vou adotar e quero saber do benefício.</small>
+          <span class="go">Pedir informações →</span>
+        </a>
+        <a class="benefit" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20direitos%20da%20pessoa%20com%20autismo.">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 4a3 3 0 0 0-3 3c-1.7.4-3 1.9-3 3.7 0 1.2.6 2.3 1.5 3A4.5 4.5 0 0 0 9 20.5V4Z"/><path d="M15 4a3 3 0 0 1 3 3c1.7.4 3 1.9 3 3.7 0 1.2-.6 2.3-1.5 3A4.5 4.5 0 0 1 15 20.5V4Z"/></svg></span>
+          <b>Autismo na família</b><small>Meu filho ou familiar tem autismo. Quais direitos podem existir?</small>
+          <span class="go">Pedir informações →</span>
+        </a>
+        <a class="benefit" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20aposentadoria.">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <b>Aposentadoria</b><small>Trabalhei muitos anos e quero saber quando e como me aposentar.</small>
+          <span class="go">Pedir informações →</span>
+        </a>
+        <a class="benefit" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Meu%20benef%C3%ADcio%20foi%20negado%20pelo%20INSS%20e%20gostaria%20de%20informa%C3%A7%C3%B5es.">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h9l4 4v14H6Z"/><path d="M14.5 3v4.5H19M9.5 13l5 5M14.5 13l-5 5"/></svg></span>
+          <b>O INSS negou meu pedido</b><small>Recebi a negativa e quero entender se ainda há caminho.</small>
+          <span class="go">Pedir informações →</span>
+        </a>
+        <a class="benefit" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20uma%20quest%C3%A3o%20banc%C3%A1ria.">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3.5 20.5h17"/></svg></span>
+          <b>Problema com o banco</b><small>Desconto que não reconheço, cobrança ou contrato bancário.</small>
+          <span class="go">Pedir informações →</span>
+        </a>
       </div>
     </div>
   </div>
-</section>
+</div>
 
-<section class="areas" id="areas">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><p class="sec-num">02</p><p class="eyebrow" style="margin-top:10px">Áreas de atuação</p></div>
-      <h2>Previdenciário e bancário, <em>caso a caso</em>.</h2>
+<div class="warm">
+  <div class="wrap warm-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="color:var(--rose-soft)">O escritório</p>
+      <h2>Quem procura um benefício está, quase sempre, <em>num momento difícil</em>.</h2>
+      <p>É uma mãe que acabou de ter um filho, uma família cuidando de uma criança com autismo, um trabalhador que adoeceu, um idoso sem renda. Por isso o atendimento começa pela escuta.</p>
+      <p>Com equipe estruturada nos Expedicionários, na região da Av. Epitácio Pessoa, cada caso é analisado individualmente: documentos conferidos, requisitos da lei verificados e caminhos apresentados com transparência — inclusive quando o caminho é mais longo.</p>
     </div>
-    <div class="area-grid">
-      <article class="area reveal">
-        <p class="tag">Previdenciário</p>
-        <h3>BPC/LOAS</h3>
-        <p>Benefício assistencial para idosos e pessoas com deficiência em situação de vulnerabilidade, conforme os requisitos de renda e avaliação previstos em lei.</p>
-        <a class="ask" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20BPC%2FLOAS.">Pedir informações →</a>
-      </article>
-      <article class="area reveal d1">
-        <p class="tag">Previdenciário</p>
-        <h3>Salário-maternidade</h3>
-        <p>Orientação sobre o benefício no nascimento, adoção ou guarda para fins de adoção, incluindo a análise da qualidade de segurada e dos prazos.</p>
-        <a class="ask" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20sal%C3%A1rio-maternidade.">Pedir informações →</a>
-      </article>
-      <article class="area reveal d2">
-        <p class="tag">Previdenciário</p>
-        <h3>Direitos da pessoa com autismo</h3>
-        <p>Análise dos benefícios e direitos que podem envolver pessoas com transtorno do espectro autista e suas famílias, sempre conforme os requisitos legais de cada caso.</p>
-        <a class="ask" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20direitos%20da%20pessoa%20com%20autismo.">Pedir informações →</a>
-      </article>
-      <article class="area reveal">
-        <p class="tag">Previdenciário</p>
-        <h3>Aposentadoria</h3>
-        <p>Estudo do tempo de contribuição e das regras de transição, para planejar o pedido no momento adequado e com a documentação completa.</p>
-        <a class="ask" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20aposentadoria.">Pedir informações →</a>
-      </article>
-      <article class="area reveal d1">
-        <p class="tag">Previdenciário</p>
-        <h3>Benefício negado pelo INSS</h3>
-        <p>Quando o pedido é indeferido, é possível analisar os motivos da negativa e os caminhos previstos: recurso administrativo ou ação judicial, conforme o caso.</p>
-        <a class="ask" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Meu%20benef%C3%ADcio%20foi%20negado%20pelo%20INSS%20e%20gostaria%20de%20informa%C3%A7%C3%B5es.">Pedir informações →</a>
-      </article>
-      <article class="area reveal d2">
-        <p class="tag">Bancário</p>
-        <h3>Contratos e cobranças bancárias</h3>
-        <p>Análise de contratos, cobranças e descontos em conta ou benefício, e orientação sobre os direitos do consumidor diante de instituições financeiras.</p>
-        <a class="ask" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20uma%20quest%C3%A3o%20banc%C3%A1ria.">Pedir informações →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="como-funciona">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><p class="sec-num">03</p><p class="eyebrow" style="margin-top:10px">Como funciona</p></div>
-      <h2>Um passo de cada vez, <em>você sabendo onde está</em>.</h2>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><b>1</b><h3>Primeiro contato</h3><p>Você conta a sua situação pelo WhatsApp, com as suas palavras. Sem formulário complicado.</p></div>
-      <div class="step reveal d1"><b>2</b><h3>Análise do caso</h3><p>A equipe confere documentos e requisitos e explica, em linguagem clara, os caminhos possíveis.</p></div>
-      <div class="step reveal d2"><b>3</b><h3>Protocolo e acompanhamento</h3><p>O pedido é preparado e protocolado, e você é informado sobre cada movimentação relevante.</p></div>
-      <div class="step reveal d3"><b>4</b><h3>Desfecho e orientação</h3><p>Com a decisão, você recebe a explicação do resultado e, se for o caso, das alternativas seguintes.</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="band">
-  <div class="band-img">
-    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1600&auto=format&fit=crop" alt="Família caminhando junta ao ar livre">
-  </div>
-  <div class="band-txt reveal">
-    <p class="eyebrow">Para a família inteira</p>
-    <h2>Benefício previdenciário é, no fundo, <em>segurança para a família</em>.</h2>
-    <p>Por trás de cada processo há uma casa que precisa se sustentar, um tratamento que não pode parar, uma criança que precisa de cuidado. É com essa realidade em mente que cada caso é conduzido.</p>
-    <div><a class="btn" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">Falar com o escritório <span class="arr">→</span></a></div>
+    <img class="reveal" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1400&auto=format&fit=crop" alt="Família caminhando junta ao ar livre">
   </div>
 </div>
 
 <section id="duvidas">
-  <div class="wrap faq-grid">
-    <div class="reveal">
-      <p class="sec-num">04</p>
-      <p class="eyebrow" style="margin:10px 0 20px">Dúvidas frequentes</p>
-      <h2>Perguntas que <em>ouvimos todos os dias</em>.</h2>
-      <p style="color:var(--muted);margin-top:24px;max-width:42ch">Respostas gerais, apenas informativas. A situação de cada pessoa precisa ser analisada individualmente.</p>
+  <div class="wrap">
+    <div class="faq-head reveal">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2>As perguntas que <em>ouvimos todos os dias</em></h2>
+      <p>Respostas gerais e informativas, em linguagem simples. A sua situação precisa ser analisada caso a caso.</p>
     </div>
-    <div class="reveal d1">
-      <details>
-        <summary>Meu benefício foi negado pelo INSS. E agora?</summary>
-        <p>A negativa não é necessariamente o fim do caminho. É importante entender o motivo do indeferimento — documento faltante, requisito não comprovado, divergência de dados — porque dele depende a estratégia: recurso administrativo, novo pedido com documentação completa ou ação judicial.</p>
-      </details>
-      <details>
-        <summary>Quais documentos devo separar para a primeira análise?</summary>
-        <p>Depende do benefício. Em geral, documentos pessoais, carteira de trabalho e o extrato do CNIS ajudam a começar. Para BPC/LOAS e casos envolvendo deficiência ou autismo, laudos e relatórios médicos são importantes. A equipe indica a lista do seu caso no primeiro contato.</p>
-      </details>
-      <details>
-        <summary>Quem tem direito ao BPC/LOAS?</summary>
-        <p>O benefício de prestação continuada é destinado a idosos a partir de 65 anos e a pessoas com deficiência, desde que comprovada a situação de vulnerabilidade econômica da família, nos critérios previstos em lei e avaliados pelo INSS.</p>
-      </details>
-      <details>
-        <summary>Preciso ir ao escritório pessoalmente?</summary>
-        <p>O primeiro contato pode ser feito pelo WhatsApp, contando a sua situação. A partir daí, a equipe orienta se o atendimento seguirá de forma remota ou presencial, conforme a necessidade do caso.</p>
-      </details>
-      <details>
-        <summary>Apareceu um desconto que não reconheço no meu benefício. O que fazer?</summary>
-        <p>Descontos de empréstimos ou serviços não contratados devem ser analisados com o extrato do benefício e os contratos envolvidos. Guarde os comprovantes e busque orientação antes de assinar qualquer novo documento.</p>
-      </details>
+    <div class="faq">
+      <details class="reveal"><summary>Meu benefício foi negado pelo INSS. Acabou?<span class="plus">+</span></summary><p class="ans">Não necessariamente. Primeiro é preciso entender o motivo da negativa: documento que faltou, requisito não comprovado ou dado divergente. Conforme o motivo, os caminhos podem ser recurso administrativo, novo pedido com a documentação completa ou ação judicial.</p></details>
+      <details class="reveal"><summary>Quem pode receber o BPC/LOAS?<span class="plus">+</span></summary><p class="ans">O benefício de prestação continuada é para idosos a partir de 65 anos e para pessoas com deficiência, quando a renda da família é baixa, nos critérios previstos em lei. O INSS avalia a renda e, nos casos de deficiência, também a condição da pessoa.</p></details>
+      <details class="reveal"><summary>Estou grávida ou tive bebê. Tenho direito ao salário-maternidade?<span class="plus">+</span></summary><p class="ans">Depende da sua situação com o INSS: se você contribuía, estava empregada ou dentro do período de cobertura. O benefício também pode valer em caso de adoção ou guarda para adoção. Os prazos importam, então vale perguntar cedo.</p></details>
+      <details class="reveal"><summary>Meu filho tem autismo. Quais direitos a família pode ter?<span class="plus">+</span></summary><p class="ans">Dependendo da renda familiar e da avaliação do caso, pode existir direito ao BPC/LOAS, além de outros direitos previstos para pessoas com transtorno do espectro autista. Laudos e relatórios de acompanhamento ajudam muito na análise.</p></details>
+      <details class="reveal"><summary>Apareceu um desconto estranho no meu benefício. O que eu faço?<span class="plus">+</span></summary><p class="ans">Guarde o extrato do benefício e não assine nada novo antes de entender a origem do desconto. Empréstimos e serviços não contratados podem ser questionados, e a análise dos documentos mostra o caminho.</p></details>
+      <details class="reveal"><summary>Preciso ir ao escritório ou posso resolver pelo celular?<span class="plus">+</span></summary><p class="ans">O primeiro contato é pelo WhatsApp mesmo: você conta a situação com as suas palavras. A equipe orienta se o atendimento segue de forma remota ou se vale ir pessoalmente aos Expedicionários.</p></details>
     </div>
+    <p class="faq-cta">Sua dúvida não está aqui? <a href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20meu%20caso.">Pergunte pelo WhatsApp</a></p>
   </div>
 </section>
 
-<section class="contact" id="contato">
-  <div class="wrap contact-grid">
+<section class="how">
+  <div class="wrap how-grid">
     <div class="reveal">
-      <p class="eyebrow" style="margin-bottom:22px;color:var(--rose-soft)">Contato</p>
-      <h2>Conte o seu caso. <em>A gente escuta</em> primeiro.</h2>
-      <p style="color:rgba(250,243,232,.78);margin:26px 0 38px;max-width:48ch;font-size:1.08rem">Envie uma mensagem pelo WhatsApp contando a sua situação. A equipe responde com as orientações iniciais e os documentos que ajudam na análise.</p>
-      <a class="btn btn-cream" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">Falar no WhatsApp <span class="arr">→</span></a>
+      <p class="eyebrow">Como funciona</p>
+      <h2>Três passos, <em>sem complicação</em></h2>
+      <div class="step"><b class="num">1</b><div><h3>Você conta o seu caso</h3><p>Pelo WhatsApp, com as suas palavras. Sem formulário complicado e sem precisar saber o nome jurídico do problema.</p></div></div>
+      <div class="step"><b class="num">2</b><div><h3>A equipe analisa e explica</h3><p>Documentos e requisitos são conferidos, e você recebe a explicação clara dos caminhos possíveis.</p></div></div>
+      <div class="step"><b class="num">3</b><div><h3>Pedido e acompanhamento</h3><p>O pedido é preparado e protocolado, e você é avisado de cada movimentação importante até a decisão.</p></div></div>
     </div>
-    <div class="reveal d1">
-      <div class="info-row"><span>Escritório</span><b>Élida Pontes Advocacia</b></div>
-      <div class="info-row"><span>Localização</span><b>Expedicionários · Av. Epitácio Pessoa<br>João Pessoa/PB</b></div>
-      <div class="info-row"><span>WhatsApp</span><b>(83) 98769-8778</b></div>
-      <div class="info-row"><span>Áreas</span><b>Previdenciário e bancário</b></div>
+    <aside class="docs reveal">
+      <h3>Separe, se tiver</h3>
+      <p>Não precisa ter tudo para o primeiro contato. Mas estes documentos agilizam a análise:</p>
+      <ul>
+        <li>Documento de identidade e CPF</li>
+        <li>Carteira de trabalho</li>
+        <li>Carta de negativa do INSS, se houver</li>
+        <li>Laudos e relatórios médicos, se houver</li>
+        <li>Extrato do benefício ou da conta, em caso bancário</li>
+      </ul>
+      <small>A lista certa depende do seu caso — a equipe indica no primeiro contato.</small>
+    </aside>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div>
+        <p class="eyebrow" style="color:var(--rose-soft)">Contato</p>
+        <h2>Conte o seu caso. <em>A gente escuta</em> primeiro.</h2>
+        <p>Envie uma mensagem contando a sua situação. A resposta vem com as orientações iniciais e os documentos que ajudam na análise.</p>
+        <a class="btn-wa" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">Falar no WhatsApp →</a>
+      </div>
+      <div class="info">
+        <div><span>Escritório</span><b>Élida Pontes Advocacia</b></div>
+        <div><span>Localização</span><b>Expedicionários · Av. Epitácio Pessoa<br>João Pessoa/PB</b></div>
+        <div><span>WhatsApp</span><b>(83) 98769-8778</b></div>
+        <div><span>Áreas</span><b>Previdenciário e bancário</b></div>
+      </div>
     </div>
   </div>
 </section>
@@ -359,7 +270,7 @@ footer .logo span{color:rgba(250,243,232,.55)}
   <div class="wrap">
     <div class="foot-in">
       <a class="logo" href="#"><b>Élida Pontes <i>Advocacia</i></b><span>Previdenciário · Bancário</span></a>
-      <p class="foot-note">Direito previdenciário e bancário nos Expedicionários, na região da Av. Epitácio Pessoa, João Pessoa/PB — linguagem clara e atendimento acolhedor.</p>
+      <p class="foot-note">Benefícios do INSS e direito bancário nos Expedicionários, na região da Av. Epitácio Pessoa, João Pessoa/PB — linguagem clara e atendimento acolhedor.</p>
     </div>
     <p class="foot-legal">Conteúdo meramente informativo, em conformidade com o Provimento 205/2021 da OAB. As informações desta página não constituem promessa de resultado nem substituem a análise individual de cada caso.</p>
     <div class="foot-base">
@@ -369,15 +280,13 @@ footer .logo span{color:rgba(250,243,232,.55)}
   </div>
 </footer>
 
-<a class="float" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">WhatsApp · Contar meu caso</a>
+<nav class="mobile-bar" aria-label="Ações rápidas">
+  <a class="mb-faq" href="#duvidas">Dúvidas</a>
+  <a class="mb-wa" href="https://wa.me/5583987698778?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20meu%20caso.">Contar meu caso no WhatsApp</a>
+</nav>
 
 <script>
-const nav=document.getElementById('nav');
-const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>40);
-addEventListener('scroll',onScroll,{passive:true});onScroll();
-const track=document.getElementById('marquee');
-track.innerHTML+=track.innerHTML;
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
