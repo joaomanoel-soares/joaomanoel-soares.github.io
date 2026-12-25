@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "João Manoel",
-  "description": "Criação de sites e landing pages em João Pessoa para clínicas, consultórios e negócios locais, com agendamento direto no WhatsApp e Google otimizado.",
+  "description": "Criação de sites e landing pages em João Pessoa para clínicas, consultórios e negócios locais, com agendamento direto no WhatsApp e estrutura pronta para ser encontrado nas buscas do Google.",
   "url": "https://joaomanoel-soares.github.io/",
   "email": "joaomms1208@gmail.com",
   "telephone": "+55 83 99800-8263",
@@ -179,6 +179,15 @@ section{padding:clamp(72px,10vw,124px) 0}
 .ex-open{font-weight:800;color:var(--blue);font-size:.93rem;display:inline-flex;gap:8px;align-items:center}
 .ex-card:hover .ex-open{gap:13px}
 .ex-open{transition:gap .25s}
+.ex-badge{position:absolute;top:16px;right:16px;font-family:'JetBrains Mono',monospace;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(7,22,51,.88);color:var(--lime);border-radius:999px;padding:5px 11px}
+.ex-card{position:relative}
+.bcard .seg-cta{display:inline-flex;gap:8px;margin-top:22px;font-weight:800;color:var(--blue);text-decoration:none;font-size:.93rem}
+.bcard .seg-cta:hover{text-decoration:underline}
+.about-card{margin-top:28px;display:flex;gap:26px;align-items:center;background:var(--navy);color:#fff;border:2px solid #000;border-radius:var(--radius);padding:32px;flex-wrap:wrap}
+.about-card .avatar{flex:none;width:84px;height:84px;border-radius:22px;background:var(--lime);color:var(--navy);display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.9rem;border:2px solid #000}
+.about-card h3{font-size:1.5rem;font-weight:700;margin-bottom:6px}
+.about-card p{color:#c3d2f5;max-width:68ch}
+.about-card p b{color:#fff}
 .identity-note{margin-top:26px;display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(157,180,232,.3);border-radius:18px;padding:24px 26px}
 .identity-note b{color:var(--lime)}
 .identity-note p{color:#c3d2f5}
@@ -316,7 +325,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
     <div>
       <p class="tag">João Pessoa · PB — criação de sites</p>
       <h1>Seu cliente pesquisa no Google. <span class="hl">Quem aparece?</span></h1>
-      <p class="lead">Crio sites e páginas profissionais para clínicas e negócios locais em João Pessoa — <strong>cada cliente com a própria identidade</strong>, agendamento direto no WhatsApp e Google otimizado. E você vê o modelo pronto, com a sua cara, <strong>antes de pagar qualquer coisa</strong>. Se não gostar do modelo, não paga nada.</p>
+      <p class="lead">Quando alguém pesquisa seu serviço no Google, quem aparece leva o cliente — mesmo que seu trabalho seja melhor. Eu crio a página profissional que coloca <strong>seu negócio nessa busca</strong>, com a sua identidade e contato direto no WhatsApp. E você vê o modelo pronto, com a sua cara, <strong>antes de pagar qualquer coisa</strong>. Se não gostar, não paga nada.</p>
       <div class="hero-actions">
         <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Pedir meu modelo grátis <span class="arr">→</span></a>
         <a class="btn btn-ghost" href="#exemplos">Ver exemplos</a>
@@ -364,6 +373,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
           <li>Copy dentro das regras do conselho</li>
           <li>Agendamento em um toque</li>
         </ul>
+        <a class="seg-cta" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Tenho%20uma%20cl%C3%ADnica%2Fconsult%C3%B3rio%20e%20quero%20um%20modelo%20de%20p%C3%A1gina.">Pedir modelo pra minha clínica →</a>
       </article>
       <article class="bcard reveal">
         <div class="icon" aria-hidden="true">🏋️</div>
@@ -375,6 +385,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
           <li>Unidades e localização no mapa</li>
           <li>Matrícula sem depender do Direct</li>
         </ul>
+        <a class="seg-cta" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Tenho%20uma%20academia%2Fstudio%20e%20quero%20um%20modelo%20de%20p%C3%A1gina.">Pedir modelo pra minha academia →</a>
       </article>
       <article class="bcard reveal">
         <div class="icon" aria-hidden="true">🛍️</div>
@@ -383,9 +394,10 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
         <ul>
           <li>Catálogo e preços organizados</li>
           <li>Pedido e orçamento no WhatsApp</li>
-          <li>Google e mapa do bairro otimizados</li>
+          <li>Presença no Google e no mapa do bairro</li>
           <li>Identidade visual do seu negócio</li>
         </ul>
+        <a class="seg-cta" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Tenho%20um%20com%C3%A9rcio%2Fservi%C3%A7o%20e%20quero%20um%20modelo%20de%20p%C3%A1gina.">Pedir modelo pro meu negócio →</a>
       </article>
     </div>
   </div>
@@ -396,10 +408,11 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
     <div class="sec-head reveal">
       <p class="tag">Exemplos · cada cliente, uma identidade</p>
       <h2>Nenhum igual ao outro. <span style="color:var(--lime)">O seu também não vai ser.</span></h2>
-      <p class="sec-lead">Repara: cada exemplo abaixo tem cor, tipografia e clima próprios — porque cada negócio tem os seus. O seu modelo é montado com suas cores, seu slogan e seus serviços, e você aprova vendo, não imaginando.</p>
+      <p class="sec-lead">São <b style="color:#fff">exemplos conceituais</b>, criados pra mostrar o nível e a variedade do trabalho — não são clientes reais. Repara: cada um tem cor, tipografia e clima próprios. O seu modelo nasce das suas cores, do seu slogan e dos seus serviços, e você aprova vendo, não imaginando.</p>
     </div>
     <div class="ex-grid">
       <a class="ex-card clinica reveal" href="exemplos/clinica-odontologia.html">
+        <span class="ex-badge">Exemplo conceitual</span>
         <div class="ex-top">
           <span class="ex-style">Identidade · clínica / saúde</span>
           <p class="ex-brand">Lume Odontologia</p>
@@ -412,6 +425,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
         </div>
       </a>
       <a class="ex-card academia reveal" href="exemplos/academia.html">
+        <span class="ex-badge">Exemplo conceitual</span>
         <div class="ex-top">
           <span class="ex-style">Identidade · academia / studio</span>
           <p class="ex-brand">Forja <em>Academia</em></p>
@@ -424,6 +438,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
         </div>
       </a>
       <a class="ex-card comercio reveal" href="exemplos/restaurante.html">
+        <span class="ex-badge">Exemplo conceitual</span>
         <div class="ex-top">
           <span class="ex-style">Identidade · comércio local</span>
           <p class="ex-brand">Casa Brasa</p>
@@ -437,7 +452,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
       </a>
     </div>
     <div class="identity-note reveal">
-      <p><b>Personalização de verdade:</b> nada de template trocando só o logo. Cor, fonte, foto e texto nascem da identidade do seu negócio — é por isso que o modelo vem antes do pagamento: pra você conferir a sua cara na página.</p>
+      <p><b>Transparência:</b> os exemplos acima são conceituais. <b>Personalização de verdade:</b> nada de template trocando só o logo. Cor, fonte, foto e texto nascem da identidade do seu negócio — é por isso que o modelo vem antes do pagamento: pra você conferir a sua cara na página.</p>
     </div>
     <div class="cta-strip reveal">
       <p>Gostou do nível? O seu modelo sai com a sua marca — e é grátis pra ver.</p>
@@ -458,23 +473,31 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
         <div class="step reveal">
           <p class="n">1</p>
           <div>
-            <h3>Peça o modelo</h3>
-            <p>Me chama no WhatsApp, me conta do seu negócio e eu monto um modelo rápido já com a sua identidade visual: cores, slogan, serviços e botão de agendamento.</p>
+            <h3>Você pede o modelo</h3>
+            <p>Me chama no WhatsApp e me conta do seu negócio: o que você vende, pra quem e em que bairro. Não precisa ter logo, texto pronto nem foto profissional — se tiver, ótimo; se não tiver, eu proponho a partir do que você já usa no Instagram.</p>
             <span class="free">Grátis · sem compromisso</span>
           </div>
         </div>
         <div class="step reveal">
           <p class="n">2</p>
           <div>
-            <h3>Aprovou? A gente fecha</h3>
-            <p>Você pede os ajustes que quiser no modelo. Com o visual aprovado, são 50% de entrada via Pix e eu construo a versão completa, com seus textos e fotos reais.</p>
+            <h3>Eu apresento a sua página</h3>
+            <p>Você recebe um modelo navegável já com a sua identidade: cores, slogan, serviços e botão de WhatsApp. É pra ver no celular, mostrar pra equipe e imaginar o cliente chegando por ali.</p>
+            <span class="free">Você ainda não pagou nada</span>
           </div>
         </div>
         <div class="step reveal">
           <p class="n">3</p>
           <div>
-            <h3>No ar em 3–7 dias</h3>
-            <p>Página publicada, perfil do Google criado ou otimizado e botão de WhatsApp funcionando. Os outros 50% só quando estiver tudo no ar — e sem mensalidade pra manter.</p>
+            <h3>Ajustes até ficar com a sua cara</h3>
+            <p>Cor, foto, texto, ordem das seções — você pede e eu ajusto o modelo. Se no fim não for pra você, a gente para por aqui: sem custo, sem constrangimento e sem letra miúda.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <p class="n">4</p>
+          <div>
+            <h3>Contratação e página no ar</h3>
+            <p>Com o modelo aprovado, são 50% de entrada via Pix e eu construo a versão completa com seus textos e fotos reais. Em 3–7 dias a página está publicada, com perfil do Google criado ou otimizado — e os outros 50% só então.</p>
           </div>
         </div>
       </div>
@@ -505,10 +528,17 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
     <div class="inc-grid">
       <article class="inc reveal"><p class="num">/01</p><h3>Design com a sua identidade</h3><p>Cores, tipografia e tom do seu negócio — não um template igual ao do concorrente. Rápida e perfeita no celular, onde o cliente pesquisa.</p></article>
       <article class="inc reveal"><p class="num">/02</p><h3>Botão de WhatsApp</h3><p>Agendamento, matrícula ou orçamento em um toque, com a mensagem já preenchida pra facilitar a vida de quem chama.</p></article>
-      <article class="inc reveal"><p class="num">/03</p><h3>Google otimizado</h3><p>Perfil da empresa criado ou ajustado pra você aparecer na busca e no mapa quando alguém procurar pelo seu serviço no bairro.</p></article>
+      <article class="inc reveal"><p class="num">/03</p><h3>Pronto pra ser encontrado</h3><p>Estrutura, títulos e perfil da empresa no Google organizados pra sua página ser encontrada na busca e no mapa. Ninguém pode garantir posição no Google — o que eu garanto é a base técnica e local feita do jeito certo.</p></article>
       <article class="inc reveal"><p class="num">/04</p><h3>Textos que vendem</h3><p>Copy escrita pra transformar visitante em conversa — clara, direta e, na saúde, dentro das regras de publicidade dos conselhos.</p></article>
       <article class="inc reveal"><p class="num">/05</p><h3>Sem mensalidade</h3><p>A página é sua. Nada de aluguel mensal pra manter no ar comigo, nada de refém de plataforma.</p></article>
       <article class="inc reveal"><p class="num">/06</p><h3>Suporte direto comigo</h3><p>Você fala com o programador que fez a página — sem robô, sem ticket, sem enrolação. João Pessoa, atendimento local.</p></article>
+    </div>
+    <div class="about-card reveal">
+      <div class="avatar" aria-hidden="true">JM</div>
+      <div>
+        <h3>Quem faz é o João — direto, sem agência no meio</h3>
+        <p>Sou programador formado em <b>Ciência da Computação pela UFPB</b>, moro em João Pessoa e atendo poucos projetos por vez. Você fala comigo do primeiro modelo à página no ar — sem robô, sem ticket e sem ser empurrado de setor em setor. É também por isso que consigo mostrar o modelo antes: <b>quem constrói é quem vende</b>.</p>
+      </div>
     </div>
     <div class="trust-strip reveal">
       <span>🎓 Programador formado em <b>Ciência da Computação (UFPB)</b></span>
@@ -539,7 +569,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
           <li>Endereço e mapa</li>
           <li>Sem mensalidade</li>
         </ul>
-        <a class="btn btn-ghost" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20saber%20do%20plano%20Essencial%20de%20p%C3%A1gina.">Quero o Essencial <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20saber%20do%20plano%20Essencial%20de%20p%C3%A1gina.">Pedir modelo grátis <span class="arr">→</span></a>
         <p class="micro">Grátis pra ver · sem compromisso</p>
       </article>
       <article class="plan featured reveal">
@@ -610,6 +640,18 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
       <details>
         <summary>Funciona pra minha área da saúde?<span class="plus">+</span></summary>
         <p class="a">Sim — e com cuidado redobrado. A copy segue as regras de publicidade dos conselhos (CFM, CRO, CFP, CFN): <b>nada de antes/depois, promessa de resultado ou sensacionalismo</b>. A página vende credencial, estrutura, localização e facilidade de agendar — que é o que o paciente particular realmente procura.</p>
+      </details>
+      <details>
+        <summary>Preciso já ter logo, textos e fotos?<span class="plus">+</span></summary>
+        <p class="a"><b>Não.</b> Se você já tem identidade visual, uso ela. Se não tem, proponho cores e tipografia a partir do seu Instagram e do clima do seu negócio — e você aprova no modelo. Textos eu escrevo com você a partir de uma conversa rápida, e fotos podem ser as suas, do celular mesmo, ou de banco gratuito enquanto você não faz as profissionais.</p>
+      </details>
+      <details>
+        <summary>E o domínio e a hospedagem, quanto custam?<span class="plus">+</span></summary>
+        <p class="a">A <b>hospedagem é gratuita</b> e a página fica no ar sem mensalidade. O domínio próprio (ex.: seunegocio.com.br) é opcional e recomendado: é um registro anual pago direto no seu nome, e eu configuro pra você na entrega. Sem domínio próprio, a página funciona do mesmo jeito num endereço gratuito.</p>
+      </details>
+      <details>
+        <summary>Você garante que vou aparecer em primeiro no Google?<span class="plus">+</span></summary>
+        <p class="a"><b>Não — e desconfie de quem garante.</b> Posição no Google depende de concorrência, avaliações, tempo e dezenas de fatores que ninguém controla sozinho. O que a página faz é te dar a base que hoje você não tem: presença profissional na busca, perfil da empresa organizado, informações claras e contato em um toque. Sem isso, nem a chance de aparecer você tem.</p>
       </details>
     </div>
   </div>
