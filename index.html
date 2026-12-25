@@ -303,6 +303,35 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.6,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* mobile-first: alvos de toque e respiro */
+.btn{min-height:52px}
+.nav-cta{display:inline-flex;align-items:center;min-height:44px}
+.bcard .seg-cta{padding:10px 0;min-height:44px;align-items:center}
+.faq summary{min-height:56px}
+.foot-col a{display:inline-block;padding:6px 0}
+@media(max-width:860px){
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .sticky-cta{bottom:calc(12px + env(safe-area-inset-bottom))}
+  .sticky-cta a{min-height:52px;display:flex;align-items:center;justify-content:center}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  section{padding:64px 0}
+  .plan,.bcard,.inc{padding:26px 22px}
+  .step{grid-template-columns:48px 1fr;padding:24px 20px;gap:16px}
+  .step .n{width:48px;height:48px;font-size:1.25rem;border-radius:14px}
+  .terminal pre{font-size:.78rem;padding:20px}
+  .about-card{padding:26px 22px}
+  .cta-strip{padding:24px 22px}
+  .cta-strip .btn{width:100%;justify-content:center}
+  .ex-brand{font-size:1.6rem}
+  .hero p.lead{font-size:1.05rem}
+  .segments span{font-size:.85rem;padding:7px 13px}
+}
+@media(max-width:400px){
+  .hero-stats{gap:9px}
+  .stat span{font-size:.72rem}
+  h1{font-size:2.35rem}
+}
 </style>
 </head>
 <body>
@@ -360,13 +389,13 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
     <div class="sec-head reveal">
       <p class="tag">Para quem</p>
       <h2>Feito pra quem vive de <span class="blue">cliente que pesquisa</span> antes de chamar.</h2>
-      <p class="sec-lead">Instagram é vitrine pra quem já te conhece. O Google é onde chega quem ainda não conhece — e está pronto pra agendar, matricular ou comprar. É esse cliente que a página captura. Sem ela, ele não some: <b>agenda com o concorrente que apareceu</b> — e você nem fica sabendo que ele existiu.</p>
+      <p class="sec-lead">Se o seu negócio em João Pessoa <b>ainda não tem site</b>, tem uma presença digital pouco profissional ou <b>depende só de Instagram e WhatsApp</b> pra receber cliente novo, esta página foi feita pra você. Instagram é vitrine pra quem já te conhece. O Google é onde chega quem ainda não conhece — e está pronto pra agendar, matricular ou comprar. É esse cliente que a página captura. Sem ela, ele não some: <b>agenda com o concorrente que apareceu</b> — e você nem fica sabendo que ele existiu.</p>
     </div>
     <div class="bento">
       <article class="bcard reveal">
         <div class="icon" aria-hidden="true">🩺</div>
         <h3>Clínicas e consultórios</h3>
-        <p>Paciente particular não escolhe pelo post bonito — escolhe por credencial, estrutura e facilidade de agendar.</p>
+        <p>Se sua clínica vive de indicação e Instagram, o paciente novo que pesquisa no Google não te encontra. Paciente particular não escolhe pelo post bonito — escolhe por credencial, estrutura e facilidade de agendar.</p>
         <ul>
           <li>Tratamentos e especialidades</li>
           <li>Credenciais CRM · CRO · CRP</li>
@@ -378,7 +407,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
       <article class="bcard reveal">
         <div class="icon" aria-hidden="true">🏋️</div>
         <h3>Academias e studios</h3>
-        <p>Plano e horário presos em post que some do feed não matriculam ninguém. Página própria, sim.</p>
+        <p>Plano e horário presos em post que some do feed — e matrícula dependendo de Direct respondido — não matriculam ninguém. Página própria, com contato em um toque, sim.</p>
         <ul>
           <li>Planos e horários sempre visíveis</li>
           <li>Aula experimental pelo WhatsApp</li>
@@ -390,7 +419,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
       <article class="bcard reveal">
         <div class="icon" aria-hidden="true">🛍️</div>
         <h3>Comércio e serviços</h3>
-        <p>Quem pesquisa preço, catálogo e endereço antes de sair de casa decide em segundos — a favor de quem aparece.</p>
+        <p>Se hoje seu catálogo vive em destaque do Instagram e o orçamento depende de conversa solta no WhatsApp, você perde quem pesquisa antes de sair de casa: essa pessoa decide em segundos — a favor de quem aparece com informação organizada.</p>
         <ul>
           <li>Catálogo e preços organizados</li>
           <li>Pedido e orçamento no WhatsApp</li>
@@ -523,7 +552,8 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="tag">Incluído</p>
-      <h2>Tudo que a página precisa pra <span class="blue">virar conversa</span>.</h2>
+      <h2>Não é só uma página bonita: é <span class="blue">presença estruturada</span> pra virar conversa.</h2>
+      <p class="sec-lead">Você recebe apresentação profissional do negócio, informações organizadas (serviços, preços/horários, endereço), contato fácil em um toque, layout pensado primeiro pro celular e preparo técnico básico pra mecanismos de busca. Benefícios concretos de presença e clareza — sem promessa de venda garantida nem de posição no Google.</p>
     </div>
     <div class="inc-grid">
       <article class="inc reveal"><p class="num">/01</p><h3>Design com a sua identidade</h3><p>Cores, tipografia e tom do seu negócio — não um template igual ao do concorrente. Rápida e perfeita no celular, onde o cliente pesquisa.</p></article>
@@ -613,6 +643,22 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
   </div>
 </section>
 
+
+<section id="manutencao" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="tag">Depois da entrega · opcional</p>
+      <h2>Manutenção <span class="blue">só se você quiser</span>. A página continua sua.</h2>
+      <p class="sec-lead">Nenhum plano exige mensalidade pra página ficar no ar. Se um dia você quiser alguém cuidando dos ajustes por você, existe a <b>manutenção opcional</b> — contratada à parte, pelo tempo que fizer sentido, e cancelável sem a página sair do ar.</p>
+    </div>
+    <div class="inc-grid">
+      <article class="inc reveal"><p class="num">/01</p><h3>O que pode incluir</h3><p>Pequenas alterações de textos e informações, atualização de horários e contatos, substituição de imagens, correção de pequenos problemas, suporte técnico básico e verificação periódica de que a página está funcionando.</p></article>
+      <article class="inc reveal"><p class="num">/02</p><h3>Sem preço de tabela</h3><p>O valor é <b>combinado conforme a sua necessidade</b> — tem negócio que muda horário toda semana e negócio que não muda nada por meses. Você pede uma proposta e decide; sem fidelidade e sem obrigação de contratar.</p></article>
+      <article class="inc reveal"><p class="num">/03</p><h3>Três coisas diferentes</h3><p><b>Hospedagem</b> é onde a página fica no ar (incluída, sem custo recorrente meu). <b>Domínio</b> é o endereço próprio, opcional e anual, no seu nome. <b>Manutenção</b> é o meu trabalho de atualizar a página por você — opcional. Uma não depende da outra.</p></article>
+    </div>
+  </div>
+</section>
+
 <section id="faq" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -642,7 +688,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
       </details>
       <details>
         <summary>Tem custo mensal de manutenção?<span class="plus">+</span></summary>
-        <p class="a">Comigo, <b>não</b>: nenhuma mensalidade pelo meu serviço e a hospedagem da página está incluída. O único custo externo possível é o <b>domínio próprio</b>, se você optar por um (opcional, anual, no seu nome — ver pergunta abaixo). Atualizações futuras de texto/foto são ajustes pontuais combinados na hora, sem contrato de fidelidade.</p>
+        <p class="a">Comigo, <b>não</b>: nenhuma mensalidade pelo meu serviço e a hospedagem da página está incluída. O único custo externo possível é o <b>domínio próprio</b>, se você optar por um (opcional, anual, no seu nome — ver pergunta abaixo). Se quiser, existe uma <b>manutenção opcional</b> (ajustes de texto, horários, imagens e suporte básico), com valor combinado conforme a necessidade e sem fidelidade — mas ela é uma escolha, não uma condição: sem manutenção, a página continua no ar do mesmo jeito. Ajustes avulsos também podem ser combinados pontualmente.</p>
       </details>
       <details>
         <summary>Funciona pra minha área da saúde?<span class="plus">+</span></summary>
@@ -655,6 +701,10 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
       <details>
         <summary>E o domínio e a hospedagem, quanto custam?<span class="plus">+</span></summary>
         <p class="a">Vamos por partes, sem letra miúda. <b>Hospedagem: incluída.</b> Sua página é estática e fica no ar sem custo recorrente meu — você não me paga mensalidade pra ela existir. <b>Domínio próprio (ex.: seunegocio.com.br): não está incluído no preço</b>, porque ele tem que ser seu. É opcional e recomendado: custa cerca de <b>R$ 40 por ano</b> no Registro.br, pago por você direto no seu nome/CNPJ, e a renovação anual também é sua (eu te lembro e configuro tudo na entrega, sem custo). Sem domínio próprio, a página funciona do mesmo jeito num endereço gratuito — só fica menos profissional no cartão e no Instagram.</p>
+      </details>
+      <details>
+        <summary>Dá pra medir visitas e cliques no WhatsApp?<span class="plus">+</span></summary>
+        <p class="a">Dá, com ferramentas gratuitas do Google — e eu explico antes de instalar qualquer coisa. O <b>Search Console</b> mostra como sua página aparece nas buscas (consultas, cliques, páginas mais acessadas) sem rastrear o visitante. O <b>Google Analytics</b> mede visitas e pode registrar cliques no botão de WhatsApp, mas envolve dados de navegação e pede cuidado com privacidade/consentimento (LGPD). Nenhum dos dois vem instalado por padrão nem tem custo de ferramenta; se você quiser, configuro nas <b>suas</b> contas do Google, pra os dados serem seus.</p>
       </details>
       <details>
         <summary>Você garante que vou aparecer em primeiro no Google?<span class="plus">+</span></summary>
@@ -670,7 +720,7 @@ footer{background:#050f27;color:#8fa5d6;padding:60px 0 42px;font-size:.94rem}
     <h2>Quer ver como ficaria <span class="hl">a sua?</span></h2>
     <p>Me chama no WhatsApp, me conta do seu negócio e eu monto o modelo com a sua identidade. Se não gostar, não paga nada.</p>
     <a class="btn" href="https://wa.me/5583998008263?text=Oi%2C%20Jo%C3%A3o!%20Quero%20um%20modelo%20de%20p%C3%A1gina%20pro%20meu%20neg%C3%B3cio.">Chamar no WhatsApp <span class="arr">→</span></a>
-    <p class="capacity">Atendo poucos projetos por vez, direto comigo — sem intermediário. Se a agenda estiver cheia, te aviso na hora e combinamos o melhor momento.</p>
+    <p class="capacity">Conhece um negócio em João Pessoa que ainda não tem página? Indicação é muito bem-vinda — é assim que negócio local cresce. E atendo poucos projetos por vez, direto comigo — sem intermediário. Se a agenda estiver cheia, te aviso na hora e combinamos o melhor momento.</p>
   </div>
 </section>
 
