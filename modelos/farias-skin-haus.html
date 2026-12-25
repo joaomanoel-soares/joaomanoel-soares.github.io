@@ -1,29 +1,318 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Farias Skin Haus — Manaíra · João Pessoa (modelo)</title>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farias Skin Haus — Estética Premium · Manaíra, João Pessoa</title>
+<meta name="description" content="Clínica de estética premium em Manaíra, João Pessoa. Bioestimuladores, preenchimento e toxina botulínica com avaliação individual. Cuidando da pele, além da pele.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1c1a16;--muted:#7a7264;--accent:#b69b4c;--bg:#fbf9f4;--card:#ffffff;--line:#e8dfc9}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
-.wrap{max-width:980px;margin:auto;padding:0 20px}header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-weight:800;font-size:1.3rem;letter-spacing:1px}.logo span{color:var(--accent)}
-.btn{background:var(--accent);color:#fff;font-weight:700;padding:13px 24px;border-radius:12px;text-decoration:none;display:inline-block;font-family:system-ui,sans-serif}
-.hero{padding:56px 0 40px}.badge{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.85rem;color:var(--muted);font-family:system-ui,sans-serif}
-h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin:16px 0}h1 em{color:var(--accent);font-style:italic}
-.sub{color:var(--muted);max-width:620px;font-size:1.12rem;margin-bottom:26px}
-section{padding:38px 0}h2{font-size:1.6rem;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.card p{color:var(--muted)}
-.cta{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
-footer{padding:28px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
-.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#06280f;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;font-family:system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-</style></head><body><div class="wrap">
-<header><div class="logo">FARIAS <span>SKIN HAUS</span></div><a class="btn" href="#">Avaliação gratuita</a></header>
-<div class="hero"><span class="badge">Manaíra · João Pessoa</span>
-<h1>Cuidando da pele, <em>além da pele</em>.</h1><p class="sub">Estética avançada em Manaíra: tecnologia, protocolos personalizados e uma experiência pensada nos detalhes.</p>
-<a class="btn" href="#">Avaliação gratuita no WhatsApp</a></div>
-<section><h2>Protocolos</h2><div class="grid"><div class="card"><h3>Bioestimuladores</h3><p>Estímulo de colágeno com avaliação individual e planejamento por sessões.</p></div><div class="card"><h3>Preenchimento</h3><p>Harmonização com naturalidade, respeitando os traços de cada rosto.</p></div><div class="card"><h3>Toxina botulínica</h3><p>Aplicação precisa para suavizar linhas de expressão com resultado natural.</p></div></div></section>
-<section><div class="cta"><h2>Sua pele merece esse cuidado.</h2>
-<p style="color:var(--muted);margin:10px 0 22px">Agende sua avaliação gratuita e conheça o protocolo ideal pra você.</p>
-<a class="btn" href="#">Avaliação gratuita</a></div></section>
-<footer>Farias Skin Haus · Manaíra · João Pessoa · Modelo demonstrativo criado por João Manoel — página final com fotos, textos e informações oficiais do negócio.</footer>
-</div><a class="float" href="#">WhatsApp</a></body></html>
+:root{
+  --ink:#221d14;
+  --gold:#b69b4c;
+  --gold-deep:#96792f;
+  --ivory:#fbf8f1;
+  --cream:#f3ecdc;
+  --muted:#7d7461;
+  --line:rgba(182,155,76,.35);
+  --line-soft:rgba(34,29,20,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.eyebrow{font-size:.72rem;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--gold-deep)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,box-shadow .4s}
+nav.scrolled{background:rgba(251,248,241,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line-soft)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{text-decoration:none;line-height:1.1}
+.logo b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.5rem;letter-spacing:.34em}
+.logo span{font-size:.62rem;letter-spacing:.52em;text-transform:uppercase;color:var(--gold-deep)}
+.nav-links{display:flex;gap:40px;align-items:center;font-size:.8rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.8;transition:opacity .25s}
+.nav-links a:hover{opacity:1;color:var(--gold-deep)}
+.nav-cta{border:1px solid var(--gold);padding:11px 24px;border-radius:999px;transition:background .3s,color .3s}
+.nav-cta:hover{background:var(--gold);color:#fff!important;opacity:1}
+@media(max-width:860px){.nav-links a:not(.nav-cta){display:none}}
+
+/* hero — split editorial, light */
+.hero{padding:clamp(130px,16vh,180px) 0 clamp(70px,9vw,110px);overflow:hidden;position:relative}
+.hero::before{content:"HAUS";position:absolute;right:-.08em;top:.28em;font-family:'Cormorant Garamond',serif;font-size:clamp(10rem,26vw,24rem);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(182,155,76,.22);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:center;position:relative}
+.hero .eyebrow{display:flex;align-items:center;gap:18px}
+.hero .eyebrow::before{content:"";width:56px;height:1px;background:var(--gold)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(3.2rem,7vw,6.4rem);line-height:1.02;margin:30px 0 30px}
+h1 em{font-style:italic;color:var(--gold-deep)}
+.hero p.lead{max-width:480px;font-size:1.16rem;color:var(--muted);margin-bottom:42px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#fff;text-decoration:none;font-weight:500;font-size:.88rem;letter-spacing:.14em;text-transform:uppercase;padding:18px 34px;border-radius:999px;transition:transform .3s,background .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);background:var(--gold-deep);box-shadow:0 16px 36px rgba(182,155,76,.38)}
+.btn .arr{transition:transform .3s}.btn:hover .arr{transform:translateX(4px)}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{background:rgba(182,155,76,.1);box-shadow:none}
+.hero-meta{margin-top:58px;padding-top:26px;border-top:1px solid var(--line-soft);display:flex;gap:clamp(26px,5vw,64px);flex-wrap:wrap}
+.hero-meta b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.55rem;line-height:1.2}
+.hero-meta span{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.hero-photo{position:relative;justify-self:end;width:min(480px,100%)}
+.hero-photo img{width:100%;height:min(640px,78vh);object-fit:cover;border-radius:999px 999px 18px 18px;filter:saturate(.88)}
+.hero-photo::after{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--gold);border-radius:999px 999px 18px 18px;z-index:-1}
+.hero-badge{position:absolute;left:-58px;bottom:52px;background:rgba(251,248,241,.94);backdrop-filter:blur(8px);border:1px solid var(--line);padding:20px 26px;border-radius:14px;box-shadow:0 24px 50px rgba(34,29,20,.14);max-width:250px}
+.hero-badge b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:1.3rem;line-height:1.25;display:block}
+.hero-badge span{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep)}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr}.hero-photo{justify-self:start}.hero-badge{left:16px}}
+
+/* marquee */
+.marquee{background:var(--ink);color:#e9dfc6;overflow:hidden;padding:18px 0}
+.marquee-track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.25rem;padding:0 30px;white-space:nowrap}
+.marquee span::after{content:"✦";font-style:normal;font-size:.8rem;margin-left:60px;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(84px,11vw,150px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,80px);margin-bottom:clamp(48px,6vw,80px);align-items:start}
+.sec-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.4rem,5vw,4rem);line-height:1.1}
+.sec-head h2 em{font-style:italic;color:var(--gold-deep)}
+.sec-num{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--gold-deep);letter-spacing:.24em}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr}}
+
+/* filosofia */
+.phil-grid{display:grid;grid-template-columns:6fr 5fr;gap:clamp(36px,6vw,96px);align-items:center}
+.phil-txt p{font-size:1.16rem;color:#4c4636;margin-bottom:24px;max-width:56ch}
+.phil-txt p strong{color:var(--ink);font-weight:500}
+.pull{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.3;border-left:1px solid var(--gold);padding-left:30px;margin:42px 0}
+.phil-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.phil-photos img{width:100%;height:420px;object-fit:cover;filter:saturate(.88)}
+.phil-photos img:first-child{border-radius:16px;margin-top:56px}
+.phil-photos img:last-child{border-radius:999px 999px 16px 16px}
+@media(max-width:880px){.phil-grid{grid-template-columns:1fr}.phil-photos img{height:320px}}
+
+/* protocolos — editorial lines on cream */
+.protocols{background:var(--cream)}
+.proto-row{display:grid;grid-template-columns:120px 1fr 1.25fr 64px;gap:clamp(20px,4vw,56px);align-items:center;padding:48px 0;border-top:1px solid var(--line);transition:background .35s,padding .35s}
+.proto-row:last-of-type{border-bottom:1px solid var(--line)}
+.proto-row:hover{background:rgba(255,255,255,.45);padding-left:18px}
+.proto-num{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,4.4vw,3.9rem);line-height:1;color:transparent;-webkit-text-stroke:1px var(--gold-deep)}
+.proto-row h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.7rem,2.8vw,2.3rem);line-height:1.15}
+.proto-row h3 small{display:block;font-family:'Jost',sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:8px}
+.proto-row p{color:var(--muted);max-width:52ch;font-size:1.04rem}
+.proto-arrow{width:56px;height:56px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none;transition:background .3s,color .3s,transform .3s}
+.proto-row:hover .proto-arrow{background:var(--gold);color:#fff;transform:rotate(-38deg)}
+.proto-note{margin-top:34px;color:var(--muted);font-size:.95rem;max-width:70ch}
+@media(max-width:880px){.proto-row{grid-template-columns:64px 1fr}.proto-row p{grid-column:2}.proto-arrow{display:none}}
+
+/* experiência / process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-soft)}
+.step{padding:42px 30px 8px;border-right:1px solid var(--line-soft)}
+.step:first-child{padding-left:0}.step:last-child{border-right:none}
+.step b{font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;font-size:3.2rem;color:var(--gold);line-height:1;display:block;margin-bottom:20px}
+.step h3{font-size:.92rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+.step p{color:var(--muted)}
+@media(max-width:920px){.steps{grid-template-columns:1fr 1fr}.step{border-right:none;padding-left:0}}
+@media(max-width:540px){.steps{grid-template-columns:1fr}}
+
+/* band */
+.band{display:grid;grid-template-columns:1fr 1.1fr;min-height:580px;background:var(--ink);color:#f3ecdc}
+.band-txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(52px,7vw,100px)}
+.band-txt h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.3rem,4.2vw,3.6rem);line-height:1.12;margin:22px 0 24px}
+.band-txt h2 em{font-style:italic;color:var(--gold)}
+.band-txt p{color:rgba(243,236,220,.75);max-width:48ch;margin-bottom:38px;font-size:1.08rem}
+.band-img{position:relative;overflow:hidden}
+.band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+@media(max-width:880px){.band{grid-template-columns:1fr}.band-img{min-height:360px;order:-1}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,96px)}
+.contact-grid h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.7rem,5.4vw,4.6rem);line-height:1.06}
+.contact-grid h2 em{font-style:italic;color:var(--gold-deep)}
+.info-row{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line-soft)}
+.info-row span{font-size:.74rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);padding-top:5px}
+.info-row b{font-weight:500;text-align:right}
+@media(max-width:880px){.contact-grid{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:rgba(243,236,220,.65);padding:60px 0 42px}
+.foot-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer .logo b{color:#f3ecdc}
+.foot-note{max-width:420px}
+.foot-base{margin-top:46px;padding-top:24px;border-top:1px solid rgba(243,236,220,.16);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem}
+
+.float{position:fixed;right:22px;bottom:22px;z-index:60;background:#1faa55;color:#fff;font-weight:500;font-size:.9rem;letter-spacing:.04em;padding:15px 24px;border-radius:999px;text-decoration:none;box-shadow:0 16px 38px rgba(0,0,0,.26);display:inline-flex;gap:10px;align-items:center;transition:transform .3s}
+.float:hover{transform:translateY(-3px)}
+.float svg{width:19px;height:19px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#"><b>FARIAS</b><span>Skin Haus</span></a>
+    <div class="nav-links">
+      <a href="#filosofia">Filosofia</a>
+      <a href="#protocolos">Protocolos</a>
+      <a href="#experiencia">Experiência</a>
+      <a class="nav-cta" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita%20na%20Farias%20Skin%20Haus.">Avaliação gratuita</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow reveal in">Estética premium · Manaíra, João Pessoa</p>
+      <h1>Cuidando da pele, <em>além da pele</em>.</h1>
+      <p class="lead">Estética avançada em Manaíra: tecnologia, protocolos personalizados e uma experiência pensada nos detalhes — do primeiro atendimento ao acompanhamento.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita%20na%20Farias%20Skin%20Haus.">Avaliação gratuita <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#protocolos">Conhecer protocolos</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>Individual</b><span>Avaliação e plano</span></div>
+        <div><b>Naturalidade</b><span>Respeito aos traços</span></div>
+        <div><b>Manaíra</b><span>João Pessoa · PB</span></div>
+      </div>
+    </div>
+    <figure class="hero-photo reveal in">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1400&auto=format&fit=crop" alt="Tratamento facial em clínica de estética">
+      <figcaption class="hero-badge"><span>Avaliação gratuita</span><b>Seu protocolo começa por uma conversa.</b></figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Bioestimuladores</span><span>Preenchimento</span><span>Toxina botulínica</span><span>Protocolos personalizados</span><span>Avaliação gratuita</span>
+  </div>
+</div>
+
+<section id="filosofia">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">01</p><p class="eyebrow" style="margin-top:10px">Filosofia</p></div>
+      <h2>Beleza com critério, <em>sem exagero</em> e sem pressa.</h2>
+    </div>
+    <div class="phil-grid">
+      <div class="phil-txt">
+        <p class="reveal">Na Farias Skin Haus, nenhum protocolo começa pela seringa: começa pela <strong>avaliação individual</strong> da sua pele, dos seus traços e do que você espera do tratamento.</p>
+        <p class="reveal d1">A partir daí, o plano é desenhado por etapas, com tecnologia e técnica a serviço de um resultado que respeita a sua identidade — a sua melhor versão, não outra pessoa.</p>
+        <blockquote class="pull reveal d2">“Cuidando da pele, além da pele.”</blockquote>
+        <p class="reveal d2">É o cuidado que continua depois da sessão: orientação, acompanhamento e revisão do plano a cada retorno.</p>
+      </div>
+      <div class="phil-photos reveal d1">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1100&auto=format&fit=crop" alt="Momento de cuidado e relaxamento em ambiente de estética">
+        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?q=80&w=1100&auto=format&fit=crop" alt="Retrato de pele saudável e natural">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="protocols" id="protocolos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">02</p><p class="eyebrow" style="margin-top:10px">Protocolos</p></div>
+      <h2>Três frentes de cuidado, <em>um plano</em> feito para a sua pele.</h2>
+    </div>
+
+    <div class="proto-row reveal">
+      <div class="proto-num">01</div>
+      <h3><small>Colágeno</small>Bioestimuladores</h3>
+      <p>Estímulo de colágeno com avaliação individual e planejamento por sessões, respeitando o tempo de resposta da sua pele.</p>
+      <a class="proto-arrow" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20bioestimuladores%20na%20Farias%20Skin%20Haus." aria-label="Perguntar sobre bioestimuladores no WhatsApp">→</a>
+    </div>
+    <div class="proto-row reveal d1">
+      <div class="proto-num">02</div>
+      <h3><small>Harmonização</small>Preenchimento</h3>
+      <p>Harmonização com naturalidade, respeitando os traços de cada rosto e as proporções que já são suas.</p>
+      <a class="proto-arrow" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20preenchimento%20na%20Farias%20Skin%20Haus." aria-label="Perguntar sobre preenchimento no WhatsApp">→</a>
+    </div>
+    <div class="proto-row reveal d2">
+      <div class="proto-num">03</div>
+      <h3><small>Expressão</small>Toxina botulínica</h3>
+      <p>Aplicação precisa para suavizar linhas de expressão, com planejamento de pontos e revisão programada.</p>
+      <a class="proto-arrow" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20toxina%20botul%C3%ADnica%20na%20Farias%20Skin%20Haus." aria-label="Perguntar sobre toxina botulínica no WhatsApp">→</a>
+    </div>
+    <p class="proto-note reveal">A indicação de cada protocolo depende de avaliação individual. Resultados variam de pessoa para pessoa e nenhum procedimento é indicado sem análise prévia do seu caso.</p>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">03</p><p class="eyebrow" style="margin-top:10px">A experiência</p></div>
+      <h2>Da avaliação gratuita ao <em>acompanhamento</em>, em quatro tempos.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>i.</b><h3>Avaliação gratuita</h3><p>Conversa e análise da pele para entender o seu caso e as suas expectativas.</p></div>
+      <div class="step reveal d1"><b>ii.</b><h3>Plano personalizado</h3><p>Protocolo desenhado por etapas, explicado com clareza antes de qualquer decisão.</p></div>
+      <div class="step reveal d2"><b>iii.</b><h3>Sessões</h3><p>Procedimentos com técnica precisa, conforto e atenção a cada detalhe.</p></div>
+      <div class="step reveal d3"><b>iv.</b><h3>Acompanhamento</h3><p>Retornos programados para revisar a evolução e ajustar o plano, se preciso.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="band-txt reveal">
+    <p class="eyebrow">Sua pele merece esse cuidado</p>
+    <h2>Comece pela avaliação — <em>sem custo</em>, sem compromisso.</h2>
+    <p>Agende sua avaliação gratuita, conheça o espaço em Manaíra e entenda qual protocolo faz sentido para você, com informação e sem pressão.</p>
+    <div><a class="btn" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita%20na%20Farias%20Skin%20Haus.">Agendar no WhatsApp <span class="arr">→</span></a></div>
+  </div>
+  <div class="band-img">
+    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1600&auto=format&fit=crop" alt="Sérum facial em composição minimalista">
+  </div>
+</div>
+
+<section id="contato">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:22px">Agende sua avaliação</p>
+      <h2>Sua pele, <em>além da pele</em>.</h2>
+      <p style="color:var(--muted);margin:26px 0 38px;max-width:48ch;font-size:1.1rem">Chame no WhatsApp e agende a avaliação gratuita na Farias Skin Haus, em Manaíra.</p>
+      <a class="btn" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita%20na%20Farias%20Skin%20Haus.">Avaliação gratuita <span class="arr">→</span></a>
+    </div>
+    <div class="reveal d1">
+      <div class="info-row"><span>Clínica</span><b>Farias Skin Haus</b></div>
+      <div class="info-row"><span>Bairro</span><b>Manaíra · João Pessoa/PB</b></div>
+      <div class="info-row"><span>WhatsApp</span><b>+55 83 92155-7121</b></div>
+      <div class="info-row"><span>Atendimento</span><b>Com agendamento</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="logo" href="#"><b>FARIAS</b><span>Skin Haus</span></a>
+      <p class="foot-note">Estética premium em Manaíra, João Pessoa — protocolos personalizados, avaliação individual e cuidado além da pele.</p>
+    </div>
+    <div class="foot-base">
+      <span>Farias Skin Haus · Manaíra · João Pessoa/PB</span>
+      <span>Modelo demonstrativo criado por João Manoel</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5583921557121?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita%20na%20Farias%20Skin%20Haus."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>WhatsApp · Avaliação gratuita</a>
+
+<script>
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const track=document.getElementById('marquee');
+track.innerHTML+=track.innerHTML;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

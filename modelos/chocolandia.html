@@ -1,29 +1,305 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chocolândia JP — Centro · João Pessoa (modelo)</title>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chocolândia JP — Chocolates e artigos de festa · Centro, João Pessoa</title>
+<meta name="description" content="Há mais de 20 anos no Centro de João Pessoa: chocolates, doces, embalagens e artigos de festa num lugar só.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#33204d;--muted:#6d5a8a;--accent:#6a4b97;--bg:#faf6ff;--card:#ffffff;--line:#e3d6f5}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-.wrap{max-width:980px;margin:auto;padding:0 20px}header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-weight:800;font-size:1.3rem;letter-spacing:0}.logo span{color:var(--accent)}
-.btn{background:var(--accent);color:#fff;font-weight:700;padding:13px 24px;border-radius:12px;text-decoration:none;display:inline-block;font-family:system-ui,sans-serif}
-.hero{padding:56px 0 40px}.badge{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.85rem;color:var(--muted);font-family:system-ui,sans-serif}
-h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin:16px 0}h1 em{color:var(--accent);font-style:normal}
-.sub{color:var(--muted);max-width:620px;font-size:1.12rem;margin-bottom:26px}
-section{padding:38px 0}h2{font-size:1.6rem;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.card p{color:var(--muted)}
-.cta{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
-footer{padding:28px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
-.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#06280f;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;font-family:system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-</style></head><body><div class="wrap">
-<header><div class="logo">Chocolândia<span>JP</span></div><a class="btn" href="#">Pedir no WhatsApp</a></header>
-<div class="hero"><span class="badge">Centro · João Pessoa</span>
-<h1>Tudo pra sua festa, <em>num lugar só</em>.</h1><p class="sub">Mais de 20 anos de tradição e qualidade: chocolates, doces, embalagens e artigos de festa com preço que cabe no bolso.</p>
-<a class="btn" href="#">Pedir no WhatsApp no WhatsApp</a></div>
-<section><h2>Na loja você encontra</h2><div class="grid"><div class="card"><h3>Chocolates e doces</h3><p>Variedade pra festa, revenda e aquele agrado de última hora.</p></div><div class="card"><h3>Artigos de festa</h3><p>Balões, descartáveis, lembrancinhas e decoração temática.</p></div><div class="card"><h3>Embalagens</h3><p>Caixas, sacolas e papelaria pra montar seu kit completo.</p></div></div></section>
-<section><div class="cta"><h2>+20 anos de tradição e qualidade</h2>
-<p style="color:var(--muted);margin:10px 0 22px">Chama no WhatsApp, confere preço e disponibilidade e retira sem fila.</p>
-<a class="btn" href="#">Pedir no WhatsApp</a></div></section>
-<footer>Chocolândia JP · Centro · João Pessoa · Modelo demonstrativo criado por João Manoel — página final com fotos, textos e informações oficiais do negócio.</footer>
-</div><a class="float" href="#">WhatsApp</a></body></html>
+:root{
+  --plum:#33204d;
+  --purple:#6a4b97;
+  --purple-deep:#4c3373;
+  --lilac:#e9def7;
+  --cream:#fbf6ee;
+  --gold:#c9a227;
+  --gold-soft:#e7c65a;
+  --muted:#6d5a8a;
+  --line:rgba(51,32,77,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',system-ui,sans-serif;background:var(--cream);color:var(--plum);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--purple)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+
+/* ---------- nav ---------- */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s ease,box-shadow .4s ease}
+nav.scrolled{background:rgba(251,246,238,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font-family:'DM Serif Display',serif;font-size:1.55rem;text-decoration:none;letter-spacing:.01em}
+.logo span{color:var(--purple)}
+.logo i{font-style:normal;color:var(--gold)}
+.nav-links{display:flex;gap:36px;align-items:center;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.85;transition:opacity .25s}
+.nav-links a:hover{opacity:1}
+.nav-cta{background:var(--purple);color:#fff!important;padding:11px 22px;border-radius:999px;opacity:1!important;transition:background .3s,transform .3s}
+.nav-cta:hover{background:var(--purple-deep);transform:translateY(-1px)}
+@media(max-width:820px){.nav-links a:not(.nav-cta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:158px 0 0;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(201,162,39,.18),transparent 340px),
+    radial-gradient(circle at 6% 88%,rgba(106,75,151,.16),transparent 420px),
+    var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(106,75,151,.22) 1.6px,transparent 1.7px);
+  background-size:34px 34px;opacity:.35;
+  -webkit-mask-image:linear-gradient(to bottom,black,transparent 62%);mask-image:linear-gradient(to bottom,black,transparent 62%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(36px,6vw,88px);align-items:center}
+.hero .eyebrow{display:flex;align-items:center;gap:16px}
+.hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--gold)}
+h1{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(3rem,7vw,6rem);line-height:1.02;letter-spacing:-.01em;margin:26px 0 28px}
+h1 em{font-style:italic;color:var(--purple)}
+h1 .gold{color:var(--gold)}
+.hero p.lead{max-width:520px;font-size:1.14rem;color:var(--muted);margin-bottom:40px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--purple);color:#fff;text-decoration:none;font-weight:700;font-size:.94rem;letter-spacing:.04em;padding:17px 32px;border-radius:999px;transition:transform .3s ease,background .3s ease,box-shadow .3s ease}
+.btn:hover{transform:translateY(-2px);background:var(--purple-deep);box-shadow:0 16px 36px rgba(106,75,151,.35)}
+.btn .arr{transition:transform .3s ease}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-ghost{background:transparent;border:1px solid rgba(51,32,77,.35);color:var(--plum)}
+.btn-ghost:hover{background:rgba(106,75,151,.08);box-shadow:none}
+.hero-meta{margin-top:60px;padding:26px 0 64px;border-top:1px solid var(--line);display:flex;gap:clamp(28px,5vw,72px);flex-wrap:wrap}
+.hero-meta div b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:1.65rem;color:var(--purple)}
+.hero-meta div span{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hero-photo{position:relative;padding-bottom:64px}
+.hero-photo .arch{border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 80px rgba(51,32,77,.28)}
+.hero-photo img{width:100%;height:640px;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:26px -26px 38px 26px;border:1px solid var(--gold);border-radius:999px 999px 24px 24px;pointer-events:none}
+.sticker{position:absolute;left:-34px;bottom:110px;width:132px;height:132px;border-radius:50%;background:var(--gold);color:var(--plum);
+  display:grid;place-items:center;text-align:center;transform:rotate(-10deg);box-shadow:0 18px 40px rgba(51,32,77,.25);z-index:2}
+.sticker b{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.7rem;line-height:1;display:block}
+.sticker span{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.35;display:block;margin-top:4px}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo img{height:460px}
+  .sticker{left:8px;bottom:96px;width:112px;height:112px}
+}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--purple);color:var(--cream);overflow:hidden;padding:20px 0;transform:rotate(-1.1deg) scale(1.02);box-shadow:0 18px 44px rgba(76,51,115,.3)}
+.marquee-track{display:flex;width:max-content;animation:slide 34s linear infinite}
+.marquee span{font-family:'DM Serif Display',serif;font-style:italic;font-size:1.2rem;padding:0 28px;white-space:nowrap}
+.marquee span::after{content:"✦";margin-left:56px;font-size:.85rem;color:var(--gold-soft);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(84px,11vw,148px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,80px);margin-bottom:clamp(48px,6vw,76px);align-items:start}
+.sec-head h2{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(2.2rem,4.6vw,3.7rem);line-height:1.1}
+.sec-head h2 em{font-style:italic;color:var(--purple)}
+.sec-num{font-family:'DM Serif Display',serif;font-size:1rem;color:var(--gold);letter-spacing:.2em}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr}}
+
+/* categories */
+.cat-row{display:grid;grid-template-columns:96px 1fr 1.1fr 210px;gap:clamp(20px,4vw,52px);align-items:center;padding:40px 0;border-top:1px solid var(--line);transition:padding .35s ease}
+.cat-row:last-child{border-bottom:1px solid var(--line)}
+.cat-row:hover{padding-left:16px}
+.cat-num{font-family:'DM Serif Display',serif;font-size:clamp(2.4rem,4vw,3.6rem);color:transparent;-webkit-text-stroke:1.2px var(--purple);line-height:1}
+.cat-row h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(1.6rem,2.8vw,2.2rem);line-height:1.15}
+.cat-row p{color:var(--muted);max-width:46ch;font-size:1.03rem}
+.cat-thumb{border-radius:18px;overflow:hidden;height:150px}
+.cat-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.cat-row:hover .cat-thumb img{transform:scale(1.07)}
+@media(max-width:900px){.cat-row{grid-template-columns:60px 1fr}.cat-row p{grid-column:2}.cat-thumb{grid-column:2;height:190px}}
+
+/* band */
+.band{display:grid;grid-template-columns:1fr 1.1fr;min-height:560px}
+.band-txt{background:var(--purple);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,7vw,96px);position:relative;overflow:hidden}
+.band-txt::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(251,246,238,.2) 1.6px,transparent 1.7px);background-size:30px 30px;opacity:.4}
+.band-txt>*{position:relative}
+.band-txt .eyebrow{color:var(--gold-soft)}
+.band-txt h2{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(2.1rem,3.9vw,3.3rem);line-height:1.14;margin:20px 0 24px}
+.band-txt h2 em{font-style:italic;color:var(--gold-soft)}
+.band-txt p{color:rgba(251,246,238,.85);max-width:48ch;margin-bottom:36px;font-size:1.07rem}
+.btn-gold{background:var(--gold);color:var(--plum)}
+.btn-gold:hover{background:var(--gold-soft);box-shadow:0 16px 36px rgba(201,162,39,.4)}
+.band-img{position:relative;overflow:hidden;min-height:420px}
+.band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.band{grid-template-columns:1fr}.band-img{min-height:320px}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px)}
+.step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px 34px;transition:transform .35s ease,box-shadow .35s ease}
+.step:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(51,32,77,.12)}
+.step b{font-family:'DM Serif Display',serif;font-weight:400;font-size:3.2rem;color:var(--lilac);-webkit-text-stroke:1.2px var(--purple);line-height:1;display:block;margin-bottom:22px}
+.step h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.45rem;margin-bottom:12px}
+.step p{color:var(--muted)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,96px)}
+.contact-grid h2{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(2.5rem,5vw,4.3rem);line-height:1.08}
+.contact-grid h2 em{font-style:italic;color:var(--purple)}
+.info-row{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.info-row span{font-size:.76rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.info-row b{font-weight:600;text-align:right}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+footer{background:var(--plum);color:rgba(251,246,238,.68);padding:60px 0 42px;font-size:.92rem}
+.foot-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer .logo{color:var(--cream)}
+footer .logo span{color:var(--lilac)}
+.foot-note{max-width:430px}
+.foot-base{margin-top:46px;padding-top:24px;border-top:1px solid rgba(251,246,238,.18);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.84rem}
+
+.float{position:fixed;right:22px;bottom:22px;z-index:60;background:#1faa55;color:#fff;font-weight:700;font-size:.9rem;padding:15px 24px;border-radius:999px;text-decoration:none;box-shadow:0 16px 38px rgba(0,0,0,.28);display:inline-flex;gap:10px;align-items:center;transition:transform .3s ease}
+.float:hover{transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="https://wa.me/5583996500054">Chocolândia <span>JP</span><i>.</i></a>
+    <div class="nav-links">
+      <a href="#loja">Na loja</a>
+      <a href="#como-pedir">Como pedir</a>
+      <a href="#contato">Onde fica</a>
+      <a class="nav-cta" href="https://wa.me/5583996500054" aria-label="Pedir no WhatsApp">Pedir no WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow reveal in">Chocolândia JP · Centro, João Pessoa</p>
+      <h1>Tudo pra sua festa, <em>num lugar</em> <span class="gold">só</span>.</h1>
+      <p class="lead">Mais de 20 anos de tradição e qualidade: chocolates, doces, embalagens e artigos de festa com preço que cabe no bolso — pra festa, pra revenda e pro agrado de última hora.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5583996500054" aria-label="Pedir no WhatsApp">Pedir no WhatsApp <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#loja">Ver o que tem na loja</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>+20 anos</b><span>Tradição e qualidade</span></div>
+        <div><b>~39 mil</b><span>Seguidores</span></div>
+        <div><b>Centro</b><span>João Pessoa/PB</span></div>
+      </div>
+    </div>
+    <figure class="hero-photo reveal in">
+      <div class="arch"><img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?q=80&w=1400&auto=format&fit=crop" alt="Pedaços de chocolate"></div>
+      <div class="sticker"><div><b>+20</b><span>anos de<br>tradição</span></div></div>
+    </figure>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Chocolates e doces</span><span>Balões e decoração</span><span>Lembrancinhas</span><span>Embalagens</span><span>Descartáveis</span><span>Preço que cabe no bolso</span>
+  </div>
+</div>
+
+<section id="loja">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">01</p><p class="eyebrow" style="margin-top:10px">Na loja</p></div>
+      <h2>Você entra com a lista, <em>sai com a festa pronta</em>.</h2>
+    </div>
+
+    <div class="cat-row reveal">
+      <div class="cat-num">01</div>
+      <h3>Chocolates<br>e doces</h3>
+      <p>Variedade pra festa, pra revenda e pra aquele agrado de última hora — do clássico que todo mundo ama ao doce que salva o dia.</p>
+      <div class="cat-thumb"><img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?q=80&w=900&auto=format&fit=crop" alt="Trufas de chocolate"></div>
+    </div>
+    <div class="cat-row reveal d1">
+      <div class="cat-num">02</div>
+      <h3>Artigos<br>de festa</h3>
+      <p>Balões, descartáveis, lembrancinhas e decoração temática pra montar o cenário completo, sem rodar a cidade inteira.</p>
+      <div class="cat-thumb"><img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?q=80&w=900&auto=format&fit=crop" alt="Bolo de aniversário com velas acesas"></div>
+    </div>
+    <div class="cat-row reveal d2">
+      <div class="cat-num">03</div>
+      <h3>Embalagens</h3>
+      <p>Caixas, sacolas e papelaria pra montar seu kit completo e entregar tudo bonito, do jeitinho que a ocasião pede.</p>
+      <div class="cat-thumb"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=900&auto=format&fit=crop" alt="Confetes coloridos em celebração"></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="band-txt reveal">
+    <p class="eyebrow">Tradição no Centro</p>
+    <h2>+20 anos adoçando <em>as festas</em> de João Pessoa.</h2>
+    <p>Tradição e qualidade com preço que cabe no bolso: é por isso que quem conhece a Chocolândia volta — e indica. Seja pra uma festa grande, pra revenda ou pra um agrado de última hora, aqui você resolve tudo num lugar só.</p>
+    <div><a class="btn btn-gold" href="https://wa.me/5583996500054" aria-label="Pedir no WhatsApp">Chamar no WhatsApp <span class="arr">→</span></a></div>
+  </div>
+  <div class="band-img">
+    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=1600&auto=format&fit=crop" alt="Mesa de festa decorada com balões e confetes">
+  </div>
+</div>
+
+<section id="como-pedir">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">02</p><p class="eyebrow" style="margin-top:10px">Como pedir</p></div>
+      <h2>Sem fila, <em>sem correria</em>: resolve pelo WhatsApp.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>1</b><h3>Chama no WhatsApp</h3><p>Conta o que você precisa pra festa, pra revenda ou pro agrado — a equipe te atende por lá.</p></div>
+      <div class="step reveal d1"><b>2</b><h3>Confere preço e disponibilidade</h3><p>Você confirma valores e o que tem em loja antes de sair de casa, sem surpresa.</p></div>
+      <div class="step reveal d2"><b>3</b><h3>Retira sem fila</h3><p>Passa na loja no Centro e retira seu pedido prontinho, direto pra festa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:22px">Passe na loja</p>
+      <h2>Sua próxima festa <em>começa aqui</em>.</h2>
+      <p style="color:var(--muted);margin:26px 0 38px;max-width:48ch;font-size:1.08rem">Chama no WhatsApp, confere preço e disponibilidade e retira sem fila no Centro de João Pessoa.</p>
+      <a class="btn" href="https://wa.me/5583996500054" aria-label="Pedir no WhatsApp">Pedir no WhatsApp <span class="arr">→</span></a>
+    </div>
+    <div class="reveal d1">
+      <div class="info-row"><span>Loja</span><b>Chocolândia JP</b></div>
+      <div class="info-row"><span>Bairro</span><b>Centro · João Pessoa/PB</b></div>
+      <div class="info-row"><span>Na loja</span><b>Chocolates, doces, embalagens e festa</b></div>
+      <div class="info-row"><span>Tradição</span><b>Mais de 20 anos</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="logo" href="https://wa.me/5583996500054">Chocolândia <span>JP</span><i>.</i></a>
+      <p class="foot-note">Chocolates, doces, embalagens e artigos de festa no Centro de João Pessoa — mais de 20 anos de tradição e qualidade, com preço que cabe no bolso.</p>
+    </div>
+    <div class="foot-base">
+      <span>Chocolândia JP · Centro · João Pessoa/PB</span>
+      <span>Modelo demonstrativo criado por João Manoel</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5583996500054" aria-label="Pedir no WhatsApp">WhatsApp · Pedir agora</a>
+
+<script>
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const track=document.getElementById('marquee');
+track.innerHTML+=track.innerHTML;
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
