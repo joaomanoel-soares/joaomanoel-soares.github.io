@@ -1,40 +1,283 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lume Odontologia Estética — Tambaú, João Pessoa (conceito)</title>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lume Odontologia Estética — Tambaú, João Pessoa (conceito demonstrativo)</title>
+<meta name="description" content="Conceito demonstrativo: odontologia estética e reabilitadora em Tambaú, João Pessoa, com planejamento digital e atendimento individual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#17323b;--muted:#5b7280;--accent:#0e9f8a;--bg:#f6fbfa;--card:#fff;--line:#dcebe8}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-.wrap{max-width:980px;margin:auto;padding:0 20px}header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-weight:800;font-size:1.25rem}.logo span{color:var(--accent)}
-.btn{background:var(--accent);color:#fff;font-weight:700;padding:13px 24px;border-radius:12px;text-decoration:none;display:inline-block}
-.hero{padding:56px 0 40px}.badge{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;font-size:.85rem;color:var(--muted)}
-h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:16px 0}h1 em{color:var(--accent);font-style:normal}
-.sub{color:var(--muted);max-width:620px;font-size:1.1rem;margin-bottom:26px}
-section{padding:38px 0}h2{font-size:1.6rem;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.card p{color:var(--muted)}
-.cta{background:#e7f6f2;border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
-footer{padding:28px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#06280f;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-</style></head><body><div class="wrap">
-<header><div class="logo">lume<span>.</span>odonto</div><a class="btn" href="#">Agendar avaliação</a></header>
-<div class="hero"><span class="badge">Tambaú · João Pessoa</span>
-<h1>Seu sorriso, planejado com <em>calma e precisão</em>.</h1>
-<p class="sub">Odontologia estética e reabilitadora com planejamento digital, atendimento individual e explicação clara de cada etapa — sem pressa e sem surpresa.</p>
-<a class="btn" href="#">Agendar pelo WhatsApp</a></div>
-<section><h2>Tratamentos</h2><div class="grid">
-<div class="card"><h3>Facetas e lentes</h3><p>Planejamento digital do sorriso e prova antes da versão final, pra você aprovar o resultado com segurança.</p></div>
-<div class="card"><h3>Implantes</h3><p>Reabilitação com cirurgia guiada e acompanhamento em todas as fases do tratamento.</p></div>
-<div class="card"><h3>Clareamento</h3><p>Protocolos de consultório e caseiro supervisionado, com avaliação prévia da saúde do esmalte.</p></div>
-<div class="card"><h3>Harmonização orofacial</h3><p>Procedimentos realizados por profissional habilitado, com avaliação individual e consentimento informado.</p></div>
+:root{
+  --ivory:#faf6ef; --ivory-2:#f3ecdf; --teal:#0d3b3a; --teal-2:#14524e;
+  --gold:#b9975b; --gold-soft:#d8c39a; --ink:#21302e; --muted:#66766f;
+  --line:rgba(13,59,58,.16); --line-light:rgba(250,246,239,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:1220px;margin:0 auto;padding:0 clamp(20px,5vw,60px)}
+.eyebrow{font-size:.7rem;font-weight:500;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:var(--ivory);text-decoration:none;
+  padding:16px 34px;border-radius:999px;font-size:.82rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  transition:background .35s,transform .35s;min-height:52px}
+.btn:hover{background:var(--teal-2);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.gold:hover{background:#a8874c}
+.btn.ghost{background:transparent;border:1px solid var(--line-light);color:var(--ivory)}
+.btn.ghost:hover{background:rgba(250,246,239,.12)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;color:var(--ivory);transition:background .4s,color .4s,box-shadow .4s}
+nav.scrolled{background:rgba(250,246,239,.94);backdrop-filter:blur(14px);color:var(--teal);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:500;letter-spacing:.3em;text-decoration:none}
+.logo i{font-style:normal;color:var(--gold)}
+.logo small{display:block;font-family:'Jost',sans-serif;font-size:.55rem;letter-spacing:.42em;text-transform:uppercase;opacity:.75;margin-top:-4px}
+.nav-links{display:flex;gap:36px;align-items:center;font-size:.78rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.88;transition:opacity .25s}
+.nav-links a:hover{opacity:1}
+.nav-cta{border:1px solid currentColor;padding:11px 24px;border-radius:999px}
+@media(max-width:840px){.nav-links a:not(.nav-cta){display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);overflow:hidden;background:var(--teal)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:saturate(.8)}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(95deg,rgba(9,42,41,.93) 0%,rgba(9,42,41,.72) 45%,rgba(9,42,41,.15) 80%),
+  linear-gradient(to top,rgba(9,42,41,.88),transparent 48%)}
+.hero-in{position:relative;z-index:2;width:100%;padding:160px 0 84px}
+.hero .eyebrow{display:flex;align-items:center;gap:16px;color:var(--gold-soft)}
+.hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--gold)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(3rem,7.4vw,6.4rem);line-height:1.02;margin:28px 0 26px;max-width:12ch}
+h1 em{font-style:italic;color:var(--gold-soft)}
+.hero p.lead{max-width:520px;font-size:1.12rem;color:rgba(250,246,239,.88);margin-bottom:38px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+.hero-meta{margin-top:56px;padding-top:26px;border-top:1px solid var(--line-light);display:flex;gap:clamp(24px,5vw,64px);flex-wrap:wrap;font-size:.85rem;letter-spacing:.08em}
+.hero-meta b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;letter-spacing:0;color:var(--gold-soft)}
+
+/* marquee */
+.marquee{background:var(--teal);color:var(--gold-soft);overflow:hidden;padding:18px 0;border-top:1px solid var(--line-light)}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:scroll 30s linear infinite;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-style:italic;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(72px,10vw,120px) 0}
+.sec-head{max-width:680px;margin-bottom:56px}
+.sec-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0 16px;color:var(--teal)}
+.sec-head h2 em{font-style:italic;color:var(--gold)}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,84px);align-items:center}
+.sobre-img{position:relative}
+.sobre-img img{border-radius:200px 200px 24px 24px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.sobre-img::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold-soft);border-radius:200px 200px 24px 24px;z-index:-1}
+.sobre-txt p{color:var(--muted);margin-bottom:18px;font-size:1.05rem}
+.sobre-txt .assinatura{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.6rem;color:var(--teal);margin-top:26px}
+.sobre-txt .cargo{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+@media(max-width:840px){.sobre-grid{grid-template-columns:1fr}.sobre-img{max-width:440px}}
+
+/* tratamentos */
+.trat{background:var(--ivory-2)}
+.trat-list{border-top:1px solid var(--line)}
+.trat-item{display:grid;grid-template-columns:72px 1fr 1.2fr auto;gap:28px;align-items:center;padding:34px 8px;border-bottom:1px solid var(--line);transition:background .3s,padding .3s}
+.trat-item:hover{background:rgba(255,255,255,.55);padding-left:20px}
+.trat-item .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:var(--gold)}
+.trat-item h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.9rem;color:var(--teal)}
+.trat-item p{color:var(--muted)}
+.trat-item .seta{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--teal);text-decoration:none;transition:background .3s,color .3s}
+.trat-item .seta:hover{background:var(--teal);color:var(--ivory)}
+@media(max-width:840px){.trat-item{grid-template-columns:44px 1fr auto}.trat-item p{grid-column:2/4}}
+
+/* diferenciais */
+.dif-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.dif{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px 30px;transition:transform .35s,box-shadow .35s}
+.dif:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(13,59,58,.1)}
+.dif .icone{width:54px;height:54px;border-radius:50%;background:var(--ivory-2);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold);margin-bottom:22px}
+.dif h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.55rem;color:var(--teal);margin-bottom:10px}
+.dif p{color:var(--muted);font-size:.98rem}
+
+/* visita */
+.visita{background:var(--teal);color:var(--ivory)}
+.visita-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,84px);align-items:center}
+.visita h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0 16px}
+.visita h2 em{font-style:italic;color:var(--gold-soft)}
+.visita p{color:rgba(250,246,239,.82);margin-bottom:30px;max-width:480px}
+.info-linha{display:flex;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--line-light);font-size:.98rem}
+.info-linha span:first-child{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:var(--gold-soft);padding-top:4px}
+.info-linha span:last-child{text-align:right}
+.visita img{border-radius:24px;aspect-ratio:4/4.6;object-fit:cover;width:100%}
+@media(max-width:840px){.visita-grid{grid-template-columns:1fr}.visita img{aspect-ratio:16/10}}
+
+/* faq */
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:26px 4px;font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;color:var(--teal);min-height:56px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .plus{color:var(--gold);font-size:1.6rem;transition:transform .3s;flex:none}
+.faq-item[open] summary .plus{transform:rotate(45deg)}
+.faq-item .a{color:var(--muted);padding:0 4px 28px;max-width:760px}
+
+/* cta final */
+.cta-final{text-align:center;background:radial-gradient(ellipse at center,var(--ivory-2),var(--ivory) 70%)}
+.cta-final h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.08;color:var(--teal);max-width:16ch;margin:20px auto 18px}
+.cta-final h2 em{font-style:italic;color:var(--gold)}
+.cta-final p{color:var(--muted);max-width:520px;margin:0 auto 36px}
+
+footer{background:var(--teal);color:rgba(250,246,239,.75);padding:56px 0 40px;font-size:.9rem}
+.foot-grid{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid var(--line-light)}
+footer .logo{color:var(--ivory)}
+.foot-legal{padding-top:28px;font-size:.8rem;line-height:1.8;color:rgba(250,246,239,.55)}
+.foot-legal a{color:var(--gold-soft)}
+
+.float{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#06301a;font-weight:600;
+  padding:15px 26px;border-radius:999px;text-decoration:none;box-shadow:0 12px 32px rgba(0,0,0,.22);min-height:52px;display:inline-flex;align-items:center}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap nav-in">
+  <a class="logo" href="#">LUME<i>.</i><small>Odontologia Estética</small></a>
+  <div class="nav-links">
+    <a href="#sobre">A clínica</a><a href="#tratamentos">Tratamentos</a><a href="#visita">Visite</a>
+    <a class="nav-cta" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</div></nav>
+
+<header class="hero">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1800&auto=format&fit=crop" alt="Atendimento odontológico cuidadoso em clínica moderna">
+  <div class="wrap hero-in">
+    <p class="eyebrow">Tambaú · João Pessoa</p>
+    <h1>Seu sorriso, planejado com <em>calma e precisão</em>.</h1>
+    <p class="lead">Odontologia estética e reabilitadora com planejamento digital, atendimento individual e cada etapa explicada antes de começar — sem pressa, sem surpresa.</p>
+    <div class="hero-ctas">
+      <a class="btn gold" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Agendar avaliação</a>
+      <a class="btn ghost" href="#tratamentos">Ver tratamentos</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>Digital</b>planejamento do sorriso</div>
+      <div><b>Individual</b>um paciente por vez</div>
+      <div><b>Transparente</b>plano por escrito</div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee">
+  <span>facetas &amp; lentes</span><span>·</span><span>implantes</span><span>·</span><span>clareamento</span><span>·</span>
+  <span>harmonização orofacial</span><span>·</span><span>reabilitação oral</span><span>·</span><span>odontologia preventiva</span><span>·</span>
+</div></div>
+
+<section id="sobre"><div class="wrap sobre-grid">
+  <div class="sobre-img reveal"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=1000&auto=format&fit=crop" alt="Retrato de profissional de saúde sorrindo" loading="lazy"></div>
+  <div class="sobre-txt reveal">
+    <p class="eyebrow">A clínica</p>
+    <h2 class="serif" style="font-weight:500;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.1;color:var(--teal);margin:18px 0 20px">Odontologia de <em style="color:var(--gold)">autor</em>, no seu ritmo.</h2>
+    <p>Na Lume, cada tratamento começa por uma conversa longa e um planejamento digital do sorriso: você vê a proposta, entende prazos e investimento, e só então decide. Nada é feito no escuro.</p>
+    <p>O consultório foi pensado para desacelerar — luz natural, agenda espaçada e uma equipe pequena que conhece você pelo nome, do primeiro exame ao acompanhamento final.</p>
+    <p class="assinatura">Dra. Nome Exemplo</p>
+    <p class="cargo">CRO-PB 0000 · Dentística Restauradora</p>
+  </div>
 </div></section>
-<section><h2>Quem atende você</h2><div class="grid">
-<div class="card"><h3>Dra. Nome Exemplo</h3><p>CRO-PB 0000 · Especialista em Dentística Restauradora. Mais de 10 anos dedicados à odontologia estética.</p></div>
-<div class="card"><h3>Estrutura</h3><p>Consultório em Tambaú, com estacionamento próximo e horário estendido duas vezes por semana.</p></div>
-<div class="card"><h3>Primeira consulta</h3><p>Avaliação completa, fotos e plano de tratamento explicado por escrito, sem compromisso.</p></div>
+
+<section class="trat" id="tratamentos"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Tratamentos</p>
+    <h2>Cuidado completo, <em>do preventivo ao estético</em></h2>
+    <p>Indicação sempre individual: o que serve para o seu caso é definido depois da avaliação clínica e dos exames.</p>
+  </div>
+  <div class="trat-list">
+    <article class="trat-item reveal"><span class="num">01</span><h3>Facetas e lentes</h3>
+      <p>Planejamento digital e prova do sorriso antes da versão final, para você aprovar forma e cor com segurança.</p>
+      <a class="seta" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20saber%20sobre%20facetas%20e%20lentes." target="_blank" rel="noopener" aria-label="Perguntar sobre facetas e lentes">→</a></article>
+    <article class="trat-item reveal"><span class="num">02</span><h3>Implantes</h3>
+      <p>Reabilitação planejada por imagem, com acompanhamento próximo em todas as fases do tratamento.</p>
+      <a class="seta" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20saber%20sobre%20implantes." target="_blank" rel="noopener" aria-label="Perguntar sobre implantes">→</a></article>
+    <article class="trat-item reveal"><span class="num">03</span><h3>Clareamento</h3>
+      <p>Protocolos de consultório e caseiro supervisionado, sempre após avaliação da saúde do esmalte.</p>
+      <a class="seta" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20saber%20sobre%20clareamento." target="_blank" rel="noopener" aria-label="Perguntar sobre clareamento">→</a></article>
+    <article class="trat-item reveal"><span class="num">04</span><h3>Harmonização orofacial</h3>
+      <p>Procedimentos com profissional habilitado, avaliação individual e consentimento informado.</p>
+      <a class="seta" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20saber%20sobre%20harmoniza%C3%A7%C3%A3o%20orofacial." target="_blank" rel="noopener" aria-label="Perguntar sobre harmonização orofacial">→</a></article>
+    <article class="trat-item reveal"><span class="num">05</span><h3>Prevenção e limpeza</h3>
+      <p>Revisões periódicas, profilaxia e orientação de higiene para manter o sorriso saudável o ano todo.</p>
+      <a class="seta" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20agendar%20uma%20limpeza." target="_blank" rel="noopener" aria-label="Agendar limpeza">→</a></article>
+  </div>
 </div></section>
-<section><div class="cta"><h2>Pronto pra conversar sobre o seu sorriso?</h2>
-<p style="color:var(--muted);margin:10px 0 22px">Chama no WhatsApp e agende sua avaliação.</p>
-<a class="btn" href="#">Agendar avaliação</a></div></section>
-<footer>Lume Odontologia Estética (conceito demonstrativo — marca, dados, preços e horários fictícios, só para demonstração) · Tambaú, João Pessoa/PB · Responsável técnico: Dra. Nome Exemplo, CRO-PB 0000</footer>
-</div><a class="float" href="#">WhatsApp</a></body></html>
+
+<section><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Como cuidamos de você</p>
+    <h2>Detalhes que fazem <em>diferença</em></h2>
+  </div>
+  <div class="dif-grid">
+    <article class="dif reveal"><div class="icone">◐</div><h3>Plano por escrito</h3><p>Etapas, prazos e investimento registrados antes de começar. Você decide com todas as informações na mão.</p></article>
+    <article class="dif reveal"><div class="icone">◎</div><h3>Agenda espaçada</h3><p>Atendimento individual, sem sala de espera cheia e sem consulta apressada.</p></article>
+    <article class="dif reveal"><div class="icone">✦</div><h3>Tecnologia a favor</h3><p>Escaneamento e planejamento digital para tratamentos mais previsíveis e confortáveis.</p></article>
+    <article class="dif reveal"><div class="icone">❦</div><h3>Acompanhamento real</h3><p>Retornos programados e canal direto com a equipe durante todo o tratamento.</p></article>
+  </div>
+</div></section>
+
+<section class="visita" id="visita"><div class="wrap visita-grid">
+  <div class="reveal">
+    <p class="eyebrow" style="color:var(--gold-soft)">Visite a Lume</p>
+    <h2>Em Tambaú, <em>a poucos passos do mar</em></h2>
+    <p>Agende sua avaliação pelo WhatsApp e receba as orientações de chegada, estacionamento e preparo para a primeira consulta.</p>
+    <div class="info-linha"><span>Endereço</span><span>Av. Exemplo, 000 — Tambaú, João Pessoa/PB</span></div>
+    <div class="info-linha"><span>Horários</span><span>Seg a sex · 8h às 18h<br>Sábado · 8h às 12h</span></div>
+    <div class="info-linha"><span>Contato</span><span>(83) 99800-8263</span></div>
+    <p style="margin-top:34px"><a class="btn gold" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
+  </div>
+  <img class="reveal" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1100&auto=format&fit=crop" alt="Interior claro e acolhedor de consultório odontológico" loading="lazy">
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Perguntas frequentes</p>
+    <h2>Antes da <em>primeira consulta</em></h2>
+  </div>
+  <details class="faq-item reveal"><summary>Como funciona a primeira avaliação?<span class="plus">+</span></summary>
+    <p class="a">Conversamos sobre o que te incomoda, examinamos sua saúde bucal e, se necessário, solicitamos exames de imagem. Você sai com um plano de tratamento explicado por escrito, sem compromisso de fechar na hora.</p></details>
+  <details class="faq-item reveal"><summary>Vocês atendem convênios?<span class="plus">+</span></summary>
+    <p class="a">O atendimento é particular, com condições de pagamento combinadas no plano de tratamento. Emitimos a documentação para você solicitar reembolso ao seu convênio, quando aplicável.</p></details>
+  <details class="faq-item reveal"><summary>O tratamento dói?<span class="plus">+</span></summary>
+    <p class="a">Trabalhamos com anestesia cuidadosa e técnicas minimamente invasivas sempre que o caso permite. Qualquer desconforto esperado é explicado antes, junto com os cuidados pós-procedimento.</p></details>
+  <details class="faq-item reveal"><summary>Quanto custa um tratamento estético?<span class="plus">+</span></summary>
+    <p class="a">Depende do planejamento individual — número de dentes, material e etapas envolvidas. Por isso o investimento é apresentado depois da avaliação, com opções e prazos claros.</p></details>
+</div></section>
+
+<section class="cta-final"><div class="wrap reveal">
+  <p class="eyebrow">Agende sua avaliação</p>
+  <h2>Pronto para conversar sobre o <em>seu sorriso</em>?</h2>
+  <p>Chama no WhatsApp, conta o que você procura e a gente encontra o melhor horário para a primeira conversa.</p>
+  <a class="btn" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <a class="logo" href="#">LUME<i>.</i><small>Odontologia Estética</small></a>
+    <div>Tambaú · João Pessoa/PB<br>(83) 99800-8263</div>
+    <div>Seg a sex · 8h às 18h<br>Sábado · 8h às 12h</div>
+  </div>
+  <p class="foot-legal">Lume Odontologia Estética (conceito demonstrativo — marca, dados, preços e horários fictícios, só para demonstração) · Responsável técnico: Dra. Nome Exemplo, CRO-PB 0000.<br>
+  Modelo demonstrativo criado por <a href="https://joaomanoel-soares.github.io/">João Manoel</a>.</p>
+</div></footer>
+
+<a class="float" href="https://wa.me/5583998008263?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+const track=document.getElementById('marquee');track.innerHTML+=track.innerHTML;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
