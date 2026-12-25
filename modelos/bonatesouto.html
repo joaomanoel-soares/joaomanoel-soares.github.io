@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BonateSouto — Advocacia e Assessoria Jurídica · Miramar, João Pessoa</title>
+<meta name="description" content="BonateSouto Advocacia e Assessoria Jurídica, no Miramar, em João Pessoa. Áreas de atuação: trabalhista patronal, empresarial, tributário, previdenciário, família e sucessões.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0d1a2c;--navy-2:#13263f;--bronze:#b08a4f;--bronze-2:#c9a76a;
+  --paper:#f4efe5;--paper-2:#ece3d2;--ink:#1a2432;--muted:#5d6878;
+  --line:rgba(26,36,50,.15);--line-light:rgba(244,239,229,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--bronze)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;color:var(--paper);transition:background .4s ease,color .4s ease,box-shadow .4s ease}
+nav.scrolled{background:rgba(244,239,229,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--navy);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:600;letter-spacing:.06em;text-decoration:none;line-height:1}
+.logo small{display:block;font-family:'Manrope',sans-serif;font-size:.58rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--bronze);margin-top:5px}
+.nav-links{display:flex;gap:36px;align-items:center;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.88;transition:opacity .25s}
+.nav-links a:hover{opacity:1}
+.nav-cta{border:1px solid currentColor;padding:10px 20px;border-radius:999px;transition:background .3s,color .3s,border-color .3s}
+.nav-cta:hover{background:var(--bronze);border-color:var(--bronze);color:#fff;opacity:1}
+@media(max-width:840px){.nav-links a:not(.nav-cta){display:none}}
+
+/* hero — split editorial */
+.hero{background:var(--navy);color:var(--paper);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:100svh}
+.hero-txt{display:flex;flex-direction:column;justify-content:center;padding:150px clamp(20px,5vw,72px) 80px max(clamp(20px,5vw,64px),calc((100vw - 1240px)/2 + 64px))}
+.hero .eyebrow{display:flex;align-items:center;gap:16px}
+.hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--bronze)}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(3rem,6.4vw,5.6rem);line-height:1.02;letter-spacing:-.01em;margin:28px 0}
+h1 em{font-style:italic;color:var(--bronze-2)}
+.hero p.lead{max-width:520px;font-size:1.12rem;color:rgba(244,239,229,.8);margin-bottom:42px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--bronze);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;letter-spacing:.05em;padding:17px 32px;border-radius:999px;transition:transform .3s ease,background .3s ease,box-shadow .3s ease}
+.btn:hover{transform:translateY(-2px);background:#9a7640;box-shadow:0 14px 34px rgba(176,138,79,.35)}
+.btn .arr{transition:transform .3s ease}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-ghost{background:transparent;border:1px solid rgba(244,239,229,.4);color:var(--paper)}
+.btn-ghost:hover{background:rgba(244,239,229,.1);box-shadow:none}
+.hero-areas{margin-top:64px;padding-top:26px;border-top:1px solid var(--line-light);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(244,239,229,.62);line-height:2}
+.hero-areas b{color:var(--bronze-2);font-weight:700}
+.hero-img{position:relative;min-height:520px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72) contrast(1.05)}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,var(--navy) 0%,transparent 26%),linear-gradient(to top,rgba(13,26,44,.55),transparent 45%)}
+.hero-img figcaption{position:absolute;left:36px;bottom:30px;z-index:2;font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(244,239,229,.85)}
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-txt{padding:140px 24px 64px}
+  .hero-img{min-height:380px}
+  .hero-img::after{background:linear-gradient(to top,rgba(13,26,44,.55),transparent 45%)}
+}
+
+/* marquee */
+.marquee{background:var(--navy-2);color:rgba(244,239,229,.78);overflow:hidden;padding:20px 0;border-top:1px solid var(--line-light)}
+.marquee-track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;padding:0 28px;white-space:nowrap}
+.marquee span::after{content:"·";margin-left:56px;color:var(--bronze)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(84px,11vw,150px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,5vw,80px);margin-bottom:clamp(48px,6vw,80px);align-items:start}
+.sec-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.3rem,4.8vw,3.9rem);line-height:1.1}
+.sec-head h2 em{font-style:italic;color:var(--bronze)}
+.sec-num{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--bronze);letter-spacing:.2em}
+@media(max-width:760px){.sec-head{grid-template-columns:1fr}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,96px);align-items:center}
+.about-photo{position:relative}
+.about-photo img{width:100%;height:600px;object-fit:cover;filter:saturate(.78)}
+.about-photo::before{content:"";position:absolute;inset:-22px auto auto -22px;width:120px;height:120px;border-top:1px solid var(--bronze);border-left:1px solid var(--bronze)}
+.about-photo figcaption{margin-top:16px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.about-txt p{font-size:1.13rem;color:#39445a;margin-bottom:24px;max-width:56ch}
+.about-txt p strong{color:var(--navy)}
+.pull{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.7rem,2.8vw,2.3rem);line-height:1.3;color:var(--navy);border-left:2px solid var(--bronze);padding-left:28px;margin:40px 0}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.about-photo img{height:430px}}
+
+/* areas */
+.areas{background:var(--navy);color:var(--paper)}
+.area-row{display:grid;grid-template-columns:100px 1fr 1.25fr 60px;gap:clamp(18px,4vw,52px);align-items:center;padding:42px 0;border-top:1px solid var(--line-light);transition:background .35s ease,padding .35s ease}
+.area-row:last-child{border-bottom:1px solid var(--line-light)}
+.area-row:hover{background:rgba(244,239,229,.03);padding-left:18px}
+.area-num{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,4vw,3.6rem);color:transparent;-webkit-text-stroke:1px var(--bronze);line-height:1}
+.area-row h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.18}
+.area-row p{color:rgba(244,239,229,.72);max-width:54ch}
+.area-arrow{width:52px;height:52px;border:1px solid var(--line-light);border-radius:50%;display:grid;place-items:center;text-decoration:none;transition:background .3s,color .3s,transform .3s}
+.area-row:hover .area-arrow{background:var(--bronze);color:#fff;transform:rotate(-38deg)}
+@media(max-width:860px){.area-row{grid-template-columns:58px 1fr}.area-row p{grid-column:2}.area-arrow{display:none}}
+
+/* sócios */
+.partners{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px)}
+.partner{border:1px solid var(--line);padding:clamp(36px,5vw,60px);background:rgba(255,255,255,.35);position:relative;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
+.partner:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(13,26,44,.1)}
+.partner .initials{font-family:'Cormorant Garamond',serif;font-size:5.4rem;line-height:1;color:var(--paper-2);position:absolute;right:26px;top:14px;user-select:none}
+.partner .role{font-size:.74rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--bronze);margin-bottom:18px;position:relative}
+.partner h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.15;color:var(--navy);position:relative;max-width:12ch}
+.partner .rule{width:56px;height:1px;background:var(--bronze);margin:28px 0;position:relative}
+.partner p{color:var(--muted);max-width:44ch;position:relative}
+@media(max-width:760px){.partners{grid-template-columns:1fr}}
+
+/* como trabalhamos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.step{padding:42px 34px 8px 0;border-right:1px solid var(--line);padding-left:34px}
+.step:first-child{padding-left:0}
+.step:last-child{border-right:none}
+.step b{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:3.6rem;color:var(--bronze);line-height:1;display:block;margin-bottom:22px}
+.step h3{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;color:var(--navy)}
+.step p{color:var(--muted);font-size:.99rem}
+@media(max-width:860px){.steps{grid-template-columns:1fr}.step{border-right:none;padding-left:0;padding-bottom:30px}}
+
+/* band */
+.band{display:grid;grid-template-columns:1fr 1.1fr;min-height:540px}
+.band-txt{background:var(--paper-2);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,7vw,96px)}
+.band-txt h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.1rem,3.8vw,3.2rem);line-height:1.14;margin:20px 0 24px;color:var(--navy)}
+.band-txt h2 em{font-style:italic;color:var(--bronze)}
+.band-txt p{color:#4a5468;max-width:48ch;margin-bottom:34px;font-size:1.06rem}
+.btn-dark{background:var(--navy)}
+.btn-dark:hover{background:var(--navy-2);box-shadow:0 14px 34px rgba(13,26,44,.3)}
+.band-img{position:relative;overflow:hidden;min-height:340px}
+.band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.78)}
+@media(max-width:860px){.band{grid-template-columns:1fr}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,96px)}
+.contact-grid h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.6rem,5vw,4.3rem);line-height:1.08;color:var(--navy)}
+.contact-grid h2 em{font-style:italic;color:var(--bronze)}
+.info-row{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.info-row span{font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding-top:4px;white-space:nowrap}
+.info-row b{font-weight:600;text-align:right;color:var(--navy)}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+footer{background:var(--navy);color:rgba(244,239,229,.65);padding:60px 0 40px;font-size:.9rem}
+.foot-in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer .logo{color:var(--paper)}
+.foot-note{max-width:440px}
+.foot-legal{margin-top:36px;font-size:.8rem;color:rgba(244,239,229,.45);max-width:760px}
+.foot-base{margin-top:30px;padding-top:24px;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.82rem}
+
+.float{position:fixed;right:22px;bottom:22px;z-index:60;background:#1faa55;color:#fff;font-weight:700;font-size:.9rem;padding:15px 24px;border-radius:999px;text-decoration:none;box-shadow:0 16px 38px rgba(0,0,0,.28);display:inline-flex;gap:10px;align-items:center;transition:transform .3s ease}
+.float:hover{transform:translateY(-3px)}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">BonateSouto<small>Advocacia e Assessoria Jurídica</small></a>
+    <div class="nav-links">
+      <a href="#escritorio">O escritório</a>
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#socios">Sócios</a>
+      <a class="nav-cta" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20entrar%20em%20contato%20com%20a%20BonateSouto%20Advocacia.">Entrar em contato</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-txt">
+      <p class="eyebrow">BonateSouto · Miramar, João Pessoa</p>
+      <h1>Um novo conceito de <em>advocacia</em> e assessoria jurídica.</h1>
+      <p class="lead">Atuação consultiva e contenciosa para empresas e pessoas físicas, com linguagem clara, análise técnica de cada caso e acompanhamento próximo em todas as etapas.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20entrar%20em%20contato%20com%20a%20BonateSouto%20Advocacia.">Falar com o escritório <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#areas">Áreas de atuação</a>
+      </div>
+      <p class="hero-areas"><b>Atuação</b> &nbsp;Trabalhista patronal · Empresarial · Tributário · Previdenciário · Família e sucessões</p>
+    </div>
+    <figure class="hero-img">
+      <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1800&auto=format&fit=crop" alt="Colunas de um edifício jurídico clássico">
+      <figcaption>Trade Office Center · Miramar</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Trabalhista patronal</span><span>Direito empresarial</span><span>Direito tributário</span><span>Direito previdenciário</span><span>Família e sucessões</span><span>Assessoria jurídica</span>
+  </div>
+</div>
+
+<section id="escritorio">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">01</p><p class="eyebrow" style="margin-top:10px">O escritório</p></div>
+      <h2>Tradição jurídica, <em>olhar inovador</em> sobre cada demanda.</h2>
+    </div>
+    <div class="about-grid">
+      <figure class="about-photo reveal">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1400&auto=format&fit=crop" alt="Reunião de trabalho em escritório">
+        <figcaption>Atendimento consultivo e contencioso</figcaption>
+      </figure>
+      <div class="about-txt">
+        <p class="reveal">A BonateSouto nasceu com a proposta de um <strong>novo conceito de advocacia</strong>: unir o rigor técnico da prática jurídica a uma forma de atendimento mais próxima, transparente e orientada à prevenção de conflitos.</p>
+        <p class="reveal d1">O escritório atua tanto na <strong>assessoria preventiva</strong> — contratos, rotinas trabalhistas, planejamento tributário e societário — quanto na <strong>condução de demandas</strong> administrativas e judiciais, sempre com análise individual das circunstâncias de cada caso.</p>
+        <blockquote class="pull reveal d2">“Informação clara antes de qualquer decisão.”</blockquote>
+        <p class="reveal d2">Cada cliente recebe a explicação dos caminhos possíveis, dos prazos envolvidos e dos riscos de cada alternativa, para decidir com segurança e sem juridiquês desnecessário.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">02</p><p class="eyebrow" style="margin-top:10px">Áreas de atuação</p></div>
+      <h2>Cinco frentes de trabalho, <em>uma só equipe</em> dedicada ao seu caso.</h2>
+    </div>
+
+    <div class="area-row reveal">
+      <div class="area-num">01</div>
+      <h3>Trabalhista patronal</h3>
+      <p>Assessoria a empresas nas relações de trabalho: contratos, rotinas internas, prevenção de passivos e defesa em reclamações trabalhistas.</p>
+      <a class="area-arrow" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20atua%C3%A7%C3%A3o%20trabalhista%20patronal%20da%20BonateSouto." aria-label="Pedir informações sobre direito trabalhista patronal">→</a>
+    </div>
+    <div class="area-row reveal d1">
+      <div class="area-num">02</div>
+      <h3>Empresarial</h3>
+      <p>Constituição e organização de sociedades, contratos comerciais e assessoria jurídica contínua à rotina da empresa.</p>
+      <a class="area-arrow" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20atua%C3%A7%C3%A3o%20empresarial%20da%20BonateSouto." aria-label="Pedir informações sobre direito empresarial">→</a>
+    </div>
+    <div class="area-row reveal d1">
+      <div class="area-num">03</div>
+      <h3>Tributário</h3>
+      <p>Orientação sobre obrigações fiscais, análise de autuações e acompanhamento de procedimentos administrativos e judiciais em matéria tributária.</p>
+      <a class="area-arrow" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20atua%C3%A7%C3%A3o%20tribut%C3%A1ria%20da%20BonateSouto." aria-label="Pedir informações sobre direito tributário">→</a>
+    </div>
+    <div class="area-row reveal d2">
+      <div class="area-num">04</div>
+      <h3>Previdenciário</h3>
+      <p>Análise de benefícios do INSS e de regimes próprios, com estudo documental e orientação sobre os caminhos administrativos e judiciais cabíveis.</p>
+      <a class="area-arrow" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20atua%C3%A7%C3%A3o%20previdenci%C3%A1ria%20da%20BonateSouto." aria-label="Pedir informações sobre direito previdenciário">→</a>
+    </div>
+    <div class="area-row reveal d2">
+      <div class="area-num">05</div>
+      <h3>Família e sucessões</h3>
+      <p>Questões familiares e patrimoniais conduzidas com discrição: inventários, partilhas, divórcios e planejamento sucessório.</p>
+      <a class="area-arrow" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20atua%C3%A7%C3%A3o%20em%20fam%C3%ADlia%20e%20sucess%C3%B5es%20da%20BonateSouto." aria-label="Pedir informações sobre família e sucessões">→</a>
+    </div>
+  </div>
+</section>
+
+<section id="socios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">03</p><p class="eyebrow" style="margin-top:10px">Sócios</p></div>
+      <h2>Condução direta de quem <em>assina</em> pelo escritório.</h2>
+    </div>
+    <div class="partners">
+      <article class="partner reveal">
+        <span class="initials" aria-hidden="true">PS</span>
+        <p class="role">Sócio</p>
+        <h3>Paulo Vitor Souto</h3>
+        <div class="rule"></div>
+        <p>Sócio da BonateSouto Advocacia e Assessoria Jurídica, participa da condução dos casos do escritório e do atendimento direto aos clientes, do primeiro contato ao encerramento de cada demanda.</p>
+      </article>
+      <article class="partner reveal d1">
+        <span class="initials" aria-hidden="true">LB</span>
+        <p class="role">Sócia</p>
+        <h3>Larissa Bonates Souto</h3>
+        <div class="rule"></div>
+        <p>Sócia da BonateSouto Advocacia e Assessoria Jurídica, atua na análise técnica das demandas e no acompanhamento próximo de empresas e pessoas físicas atendidas pelo escritório.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="sec-num">04</p><p class="eyebrow" style="margin-top:10px">Como trabalhamos</p></div>
+      <h2>Do primeiro contato ao <em>acompanhamento</em>, com método.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>1</b><h3>Escuta e análise</h3><p>Conversa inicial e estudo dos documentos para compreender os fatos e o contexto de cada caso.</p></div>
+      <div class="step reveal d1"><b>2</b><h3>Caminhos possíveis</h3><p>Apresentação das alternativas cabíveis, com prazos e riscos de cada uma, em linguagem clara.</p></div>
+      <div class="step reveal d2"><b>3</b><h3>Condução e retorno</h3><p>Execução da estratégia definida com o cliente e atualizações periódicas sobre o andamento da demanda.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="band-txt reveal">
+    <p class="eyebrow">Assessoria preventiva</p>
+    <h2>Prevenir conflitos custa menos do que <em>litigar</em>.</h2>
+    <p>Para empresas, a assessoria jurídica contínua ajuda a organizar contratos, rotinas trabalhistas e obrigações fiscais antes que se tornem problemas. É a frente consultiva do escritório, pensada para a rotina de quem empreende.</p>
+    <div><a class="btn btn-dark" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20assessoria%20jur%C3%ADdica%20para%20empresas.">Pedir informações <span class="arr">→</span></a></div>
+  </div>
+  <div class="band-img">
+    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1600&auto=format&fit=crop" alt="Sala de reunião de escritório">
+  </div>
+</div>
+
+<section id="contato">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:22px">Contato</p>
+      <h2>Converse com o <em>escritório</em>.</h2>
+      <p style="color:var(--muted);margin:26px 0 38px;max-width:48ch;font-size:1.08rem">Envie uma mensagem pelo WhatsApp contando, de forma breve, a sua dúvida. O escritório retorna com as orientações sobre os próximos passos e, se for o caso, o agendamento de uma reunião.</p>
+      <a class="btn" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20entrar%20em%20contato%20com%20a%20BonateSouto%20Advocacia.">Chamar no WhatsApp <span class="arr">→</span></a>
+    </div>
+    <div class="reveal d1">
+      <div class="info-row"><span>Escritório</span><b>BonateSouto Advocacia e Assessoria Jurídica</b></div>
+      <div class="info-row"><span>Endereço</span><b>Av. Sen. Ruy Carneiro, 300<br>Trade Office Center, sala 601<br>Miramar · João Pessoa/PB</b></div>
+      <div class="info-row"><span>WhatsApp</span><b>(83) 99981-5100</b></div>
+      <div class="info-row"><span>Atendimento</span><b>Com agendamento</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="logo" href="#">BonateSouto<small>Advocacia e Assessoria Jurídica</small></a>
+      <p class="foot-note">Trabalhista patronal, empresarial, tributário, previdenciário, família e sucessões — no Miramar, em João Pessoa.</p>
+    </div>
+    <p class="foot-legal">Conteúdo meramente informativo, nos termos do Provimento nº 205/2021 do Conselho Federal da OAB. As informações desta página não constituem aconselhamento jurídico nem promessa de resultado; cada caso depende de análise individual.</p>
+    <div class="foot-base">
+      <span>BonateSouto Advocacia e Assessoria Jurídica · Miramar · João Pessoa/PB</span>
+      <span>Modelo demonstrativo criado por <a href="https://joaomanoel-soares.github.io/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">João Manoel</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5583999815100?text=Ol%C3%A1!%20Gostaria%20de%20entrar%20em%20contato%20com%20a%20BonateSouto%20Advocacia.">WhatsApp · (83) 99981-5100</a>
+
+<script>
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>window.innerHeight*.62);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const track=document.getElementById('marquee');
+track.innerHTML+=track.innerHTML;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
