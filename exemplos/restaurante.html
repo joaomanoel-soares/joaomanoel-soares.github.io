@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Casa Brasa Restaurante — Centro, João Pessoa (conceito demonstrativo)</title>
 <meta name="description" content="Casa Brasa Restaurante no Centro de João Pessoa: cozinha de brasa, ingredientes locais e salão para grupos e eventos. Conceito demonstrativo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -238,6 +238,18 @@ footer{border-top:1px solid var(--line);padding:56px 0 110px;background:var(--bg
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
   .marquee-track{animation:none;flex-wrap:wrap;width:auto}
   .reveal{opacity:1;transform:none}
+}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>

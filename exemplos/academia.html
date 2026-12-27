@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FORJA Academia — Valentina, João Pessoa | Aula experimental grátis</title>
 <meta name="description" content="FORJA Academia no Valentina de Figueiredo, João Pessoa: musculação, funcional e aulas coletivas. Agende sua aula experimental gratuita pelo WhatsApp.">
 <meta property="og:title" content="FORJA Academia — Valentina, João Pessoa">
@@ -263,6 +263,18 @@ footer{border-top:1px solid var(--line);background:#080809;padding:56px 0 40px}
   .marquee-track{animation:none}
   .reveal{opacity:1;transform:none}
   .wa-float::after{display:none}
+}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>
