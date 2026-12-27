@@ -37,7 +37,7 @@ a{color:inherit}
 /* nav — glass over dark hero */
 nav{position:fixed;inset:0 0 auto 0;z-index:50;color:var(--paper);transition:background .4s,color .4s,box-shadow .4s}
 nav.scrolled{background:rgba(247,245,239,.93);backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
 .logo{text-decoration:none;line-height:1.15}
 .logo b{display:block;font-family:'Marcellus',serif;font-weight:400;font-size:1.32rem;letter-spacing:.3em}
 .logo span{font-size:.6rem;font-weight:600;letter-spacing:.5em;text-transform:uppercase;color:var(--gold)}
@@ -54,7 +54,7 @@ nav.scrolled{background:rgba(247,245,239,.93);backdrop-filter:blur(14px);color:v
 .hero::after{content:"";position:absolute;inset:0;background:
   linear-gradient(90deg,var(--emerald-deep) 0%,rgba(18,51,43,.96) 34%,rgba(18,51,43,.55) 58%,rgba(18,51,43,.08) 82%),
   linear-gradient(to top,rgba(18,51,43,.85),transparent 42%)}
-.hero-in{position:relative;z-index:2;width:100%;padding:150px 0 90px}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:150px;padding-bottom:90px}
 .hero .eyebrow{display:flex;align-items:center;gap:16px}
 .hero .eyebrow::before{content:"";width:52px;height:1px;background:var(--gold)}
 h1{font-family:'Marcellus',serif;font-weight:400;font-size:clamp(2.7rem,6.4vw,5.6rem);line-height:1.08;margin:28px 0 28px;max-width:12ch}

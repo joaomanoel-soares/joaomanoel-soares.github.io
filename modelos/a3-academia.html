@@ -37,7 +37,7 @@ a{color:inherit}
 /* ---------- nav ---------- */
 nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s ease,box-shadow .4s ease}
 nav.scrolled{background:rgba(12,12,14,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
 .logo{font-family:'Anton',sans-serif;font-size:1.7rem;letter-spacing:.04em;text-decoration:none;line-height:1}
 .logo span{color:var(--red)}
 .logo small{display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:.58rem;letter-spacing:.52em;color:var(--muted);margin-top:3px}
@@ -55,7 +55,7 @@ nav.scrolled{background:rgba(12,12,14,.88);backdrop-filter:blur(14px);box-shadow
   linear-gradient(92deg,rgba(12,12,14,.96) 0%,rgba(12,12,14,.72) 46%,rgba(12,12,14,.12) 82%),
   linear-gradient(to top,rgba(12,12,14,.96),transparent 48%)}
 .hero-ghost{position:absolute;right:-2%;top:9%;z-index:1;font-family:'Anton',sans-serif;font-size:clamp(10rem,30vw,27rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(247,247,249,.16);pointer-events:none;user-select:none}
-.hero-in{position:relative;z-index:2;width:100%;padding:170px 0 0}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:170px}
 .hero .eyebrow{display:flex;align-items:center;gap:16px;color:#fff}
 .hero .eyebrow::before{content:"";width:52px;height:3px;background:var(--red);transform:skewX(-24deg)}
 h1{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,10.5vw,9.2rem);line-height:.92;letter-spacing:.005em;margin:26px 0 30px}
@@ -154,7 +154,7 @@ section{padding:clamp(84px,11vw,140px) 0}
 .band-img{position:absolute;inset:0}
 .band-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.7) contrast(1.1) brightness(.55)}
 .band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(165,3,22,.88),rgba(12,12,14,.55) 70%)}
-.band-in{position:relative;z-index:2;padding:clamp(90px,12vw,150px) 0}
+.band-in{position:relative;z-index:2;padding-top:clamp(90px,12vw,150px);padding-bottom:clamp(90px,12vw,150px)}
 .band .eyebrow{color:rgba(255,255,255,.85)}
 .band h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2.8rem,7vw,6rem);line-height:.95;margin:22px 0 26px;max-width:12ch}
 .band p{color:rgba(255,255,255,.88);max-width:50ch;margin-bottom:40px;font-size:1.08rem}
