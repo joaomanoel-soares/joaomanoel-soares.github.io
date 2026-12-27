@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BonateSouto — Advocacia e Assessoria Jurídica · Miramar, João Pessoa</title>
 <meta name="description" content="BonateSouto Advocacia e Assessoria Jurídica, no Miramar, em João Pessoa. Sócios Paulo Vitor Souto e Larissa Bonates Souto. Atuação trabalhista patronal, empresarial, tributária, previdenciária, família e sucessões.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -261,6 +261,16 @@ footer{background:var(--navy);color:rgba(243,238,227,.66);padding:54px 0 38px;fo
   .open-meta div+div{padding-left:0}
   .office-stat{grid-template-columns:1fr 1fr}
   .partner .ghost{font-size:8rem}
+}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>

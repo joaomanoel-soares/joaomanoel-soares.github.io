@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gympump — Nova academia no Valentina · João Pessoa</title>
 <meta name="description" content="A Gympump chegou ao Valentina, em João Pessoa: musculação completa, energia de academia nova e planos para todos os ritmos. Consulte no WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -177,6 +177,18 @@ footer .logo{color:#fff}
 .reveal.in{opacity:1;transform:none}
 .reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
 </style>
 </head>
 <body>

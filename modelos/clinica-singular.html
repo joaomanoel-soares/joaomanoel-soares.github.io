@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clínica Singular — Neurologia Interdisciplinar · Jardim Oceania, João Pessoa</title><meta name="description" content="Neurologia interdisciplinar no Jardim Oceania, João Pessoa, com equipe multidisciplinar, discussão de caso em equipe e plano único de cuidado.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
@@ -94,6 +94,18 @@ footer{background:var(--ink);color:rgba(255,255,255,.66);padding:56px 0 40px;fon
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
 .reveal.in{opacity:1;transform:none}.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
 </style></head><body>
 <nav id="nav"><div class="wrap nav-in"><a class="logo" href="#">Singular<i>.</i></a>
 <div class="nav-links"><a href="#sobre">A clínica</a><a href="#tratamentos">Como cuidamos</a><a href="#processo">Como funciona</a><a class="nav-cta" href="mailto:singularneurointerdisciplinar@gmail.com?subject=Agendamento%20%E2%80%94%20Cl%C3%ADnica%20Singular">Agendar atendimento</a></div></div></nav>

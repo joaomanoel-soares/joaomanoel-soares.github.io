@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gadelha &amp; Miranda Advocacia · Miramar/Tambauzinho, João Pessoa</title>
 <meta name="description" content="Gadelha & Miranda Advocacia, em João Pessoa. Equipe formada por mulheres, com atuação em direito médico, administrativo, cível, tributário, empresarial e trabalhista, com foco no atendimento a empresas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -218,6 +218,18 @@ footer{background:var(--wine);color:rgba(247,240,225,.68);padding:56px 0 38px;fo
   .feature-facts{grid-template-columns:1fr}
   .cover-photo img{height:380px}
   .float{right:16px;bottom:16px;padding:13px 20px}
+}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>

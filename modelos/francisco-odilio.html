@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dr. Francisco Odílio — Cirurgia Plástica · Miramar, João Pessoa</title><meta name="description" content="Cirurgia plástica no Eco Medical, Miramar, João Pessoa. Sem promessas: avaliação individual e busca por resultados naturais. CRM 5702 · RQE 3944.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
@@ -95,6 +95,18 @@ footer .logo{color:#fff}.foot-note{max-width:440px}
 .reveal.in{opacity:1;transform:none}.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
 .logo{font-size:1.05rem;letter-spacing:.22em}h1{max-width:13ch}.hero-img{filter:grayscale(.35) saturate(.75) contrast(1.05)}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
 </style></head><body>
 <nav id="nav"><div class="wrap nav-in"><a class="logo" href="#">FRANCISCO ODÍLIO<small>CIRURGIA PLÁSTICA</small></a>
 <div class="nav-links"><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#processo">Como funciona</a><a href="#contato">Localização</a><a class="nav-cta" href="mailto:franciscoodilio@gmail.com?subject=Agendamento%20%E2%80%94%20Dr.%20Francisco%20Od%C3%ADlio">Agendar por e-mail</a></div></div></nav>

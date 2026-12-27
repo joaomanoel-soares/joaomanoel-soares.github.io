@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dr. Igor Luna — Cirurgia Plástica · Jardim Oceania, João Pessoa</title><meta name="description" content="Cirurgia plástica no Jardim Oceania, João Pessoa. Mestrado pela UFPE (2025) e 10 anos de atuação no HC-UFPE.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
@@ -94,6 +94,18 @@ footer{background:var(--ink);color:rgba(255,255,255,.66);padding:56px 0 40px;fon
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.65,.2,1)}
 .reveal.in{opacity:1;transform:none}.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+
+/* correções mobile-first */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img,video{max-width:100%}
+@media(max-width:640px){
+  h1{font-size:clamp(2.35rem,10.5vw,3.1rem);overflow-wrap:break-word}
+  .btn,.nav-cta{min-height:48px}
+  .float,.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:52px}
+  .mobile-bar{bottom:calc(14px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
 </style></head><body>
 <nav id="nav"><div class="wrap nav-in"><a class="logo" href="#">Igor Luna<i>.</i></a>
 <div class="nav-links"><a href="#sobre">O médico</a><a href="#tratamentos">Áreas de atuação</a><a href="#processo">Como funciona</a><a class="nav-cta" href="mailto:igorluna_med@hotmail.com?subject=Agendamento%20de%20consulta%20%E2%80%94%20Dr.%20Igor%20Luna">Agendar consulta</a></div></div></nav>
