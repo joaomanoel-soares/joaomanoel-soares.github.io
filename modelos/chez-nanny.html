@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Chez Nanny — Bistrô no Altiplano, João Pessoa</title>
+<meta name="description" content="Bistrô intimista no Altiplano, João Pessoa: cozinha mediterrânea e europeia contemporânea, jantar à luz de velas e reservas pelo WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235c1f24'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f3e7d3' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chez Nanny — Bistrô no Altiplano, João Pessoa">
+<meta property="og:description" content="O aconchego de receber, no Altiplano. Reserve sua mesa.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5c1f24;--wine2:#3d1216;--cream:#f7f0e3;--paper:#fbf7ee;--ink:#2c1d18;--muted:#7a655c;--gold:#b98a44;--line:#e4d7c3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{width:min(1040px,100% - 40px);margin-inline:auto}
+.hero{position:relative;color:#fff;min-height:92svh;display:flex;flex-direction:column}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,10,12,.45),rgba(30,10,12,.15) 40%,rgba(30,10,12,.82))}
+.hero-in{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;padding-top:28px;padding-bottom:56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;letter-spacing:.04em}
+.brand small{display:block;font-family:Jost,sans-serif;font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:#ecdcc0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 30px;border-radius:999px;font-weight:500;letter-spacing:.06em;text-decoration:none;text-align:center}
+.btn-cream{background:var(--cream);color:var(--wine2)}
+.btn-wine{background:var(--wine);color:var(--cream)}
+.hero-copy{margin-top:auto;text-align:center}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.76rem;color:#ecdcc0}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:1.05;font-size:clamp(2.4rem,7vw,4.6rem);margin:16px auto 14px;max-width:16ch}
+h1 em{font-style:italic;color:#f0d9ae}
+.lead{max-width:34rem;margin-inline:auto;color:#f3e7d3;font-weight:300;font-size:1.08rem}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+section{padding-top:84px;padding-bottom:84px}
+.center{text-align:center}
+h2{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.12;font-size:clamp(1.9rem,4.5vw,2.9rem);color:var(--wine2)}
+.rule{width:56px;height:1px;background:var(--gold);margin:22px auto}
+.manifesto p{max-width:40rem;margin-inline:auto;color:var(--muted);font-size:1.08rem;font-weight:300}
+.menu{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 64px;margin-top:44px}
+.dish{padding-top:16px;padding-bottom:16px}
+.dish{border-bottom:1px dotted #c9b48f}
+.dish h3{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:600;color:var(--wine2)}
+.dish p{color:var(--muted);font-weight:300;font-size:.98rem}
+.note{text-align:center;color:var(--muted);font-weight:300;margin-top:34px;font-size:.95rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.split img{border-radius:6px;width:100%;height:100%;min-height:340px;object-fit:cover}
+.split p{color:var(--muted);font-weight:300;margin-top:16px}
+.visit{background:var(--wine2);color:var(--cream);text-align:center}
+.visit h2{color:var(--cream)}
+.visit p{color:#e6d3b8;font-weight:300;margin-top:12px}
+.visit .ctas{margin-top:34px}
+footer{background:var(--wine2);color:#c9ab8d;border-top:1px solid rgba(247,240,227,.16);padding-top:30px;padding-bottom:calc(30px + env(safe-area-inset-bottom));text-align:center;font-size:.92rem}
+footer a{color:#f0d9ae}
+@media(max-width:820px){.split{grid-template-columns:1fr}.menu-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.ctas .btn{flex:1 1 100%}h1{font-size:clamp(2.2rem,11vw,3rem)}section{padding-top:60px;padding-bottom:60px}.top{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop" alt="Mesa de restaurante intimista à luz de velas">
+<div class="wrap hero-in">
+<div class="top"><div class="brand">Chez Nanny<small>Bistrô · Altiplano</small></div><a class="btn btn-cream" href="https://wa.me/5583988884441?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Chez%20Nanny.">Reservar mesa</a></div>
+<div class="hero-copy">
+<p class="eyebrow">João Pessoa · Altiplano Cabo Branco</p>
+<h1>O aconchego de receber, <em>à mesa.</em></h1>
+<p class="lead">Um bistrô intimista inspirado no prazer de receber bem — para criar memória afetiva, um jantar de cada vez.</p>
+<div class="ctas"><a class="btn btn-cream" href="https://wa.me/5583988884441?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Chez%20Nanny.">Reservar pelo WhatsApp</a><a class="btn" style="border:1px solid rgba(247,240,227,.7);color:#fff" href="#cardapio">Conhecer o cardápio</a></div>
+</div></div></div>
+
+<section class="manifesto center"><div class="wrap">
+<p class="eyebrow" style="color:var(--gold)">Nossa casa</p>
+<h2>Pequeno, romântico<br>e feito para demorar</h2>
+<div class="rule"></div>
+<p>Mesas à luz de velas, cozinha mediterrânea e europeia contemporânea e um salão que abraça. O Chez Nanny nasceu do aconchego de receber — ideal para um jantar a dois, uma comemoração ou simplesmente uma noite bem vivida no Altiplano.</p>
+</div></section>
+
+<section class="menu" id="cardapio"><div class="wrap">
+<div class="center"><p class="eyebrow" style="color:var(--gold)">Da nossa cozinha</p><h2>Pratos que contam a casa</h2><div class="rule"></div></div>
+<div class="menu-grid">
+<article class="dish"><h3>Rigatoni al ragù piemontese di gamberi</h3><p>Massa curta em ragù piemontês de camarões — um dos queridinhos do salão.</p></article>
+<article class="dish"><h3>Filetto con risotto ai funghi</h3><p>Filé acompanhado de risoto de cogumelos, clássico e reconfortante.</p></article>
+<article class="dish"><h3>Mezze mediterrâneo</h3><p>Para começar compartilhando, no espírito da mesa mediterrânea.</p></article>
+<article class="dish"><h3>Börek de carne</h3><p>Massa folhada recheada, dourada e crocante, de inspiração turca.</p></article>
+<article class="dish"><h3>Arroz negro</h3><p>Intenso e elegante, presença marcante entre os principais.</p></article>
+<article class="dish"><h3>Menu em tempos</h3><p>Entrada, prato principal e sobremesa em sequência — pergunte pela edição da semana ao reservar.</p></article>
+</div>
+<p class="note">Cardápio sujeito à sazonalidade. Valores e sugestões do dia, direto com a casa pelo WhatsApp.</p>
+</div></section>
+
+<section><div class="wrap split">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop" alt="Salão acolhedor de bistrô com mesas postas">
+<div><p class="eyebrow" style="color:var(--gold)">Reserve</p>
+<h2>Sua mesa, no seu ritmo</h2>
+<p>Como o salão é intimista, recomendamos reservar — principalmente nos fins de semana. Chame no WhatsApp, conte quantas pessoas vêm e a gente cuida do resto.</p>
+<p><strong style="color:var(--ink)">Funcionamento</strong><br>Segunda a sábado, das 18h às 23h</p>
+<p><strong style="color:var(--ink)">Endereço</strong><br>Rua Emílio de Araújo Chaves, 525 — Altiplano, João Pessoa/PB</p>
+<div class="ctas" style="justify-content:flex-start"><a class="btn btn-wine" href="https://wa.me/5583988884441?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Chez%20Nanny.">Reservar pelo WhatsApp</a></div>
+</div></div></section>
+
+<section class="visit"><div class="wrap">
+<h2>Esperamos você para jantar</h2>
+<p>Rua Emílio de Araújo Chaves, 525 · Altiplano, João Pessoa/PB<br>Segunda a sábado, 18h às 23h · (83) 98888-4441</p>
+<div class="ctas"><a class="btn btn-cream" href="https://wa.me/5583988884441?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Chez%20Nanny.">Fazer reserva</a><a class="btn" style="border:1px solid rgba(247,240,227,.7);color:#fff" href="https://www.google.com/maps/search/?api=1&query=Chez+Nanny+Rua+Em%C3%ADlio+de+Ara%C3%BAjo+Chaves+525+Altiplano+Jo%C3%A3o+Pessoa">Como chegar</a></div>
+</div></section>
+
+<footer><div class="wrap">Chez Nanny · Altiplano, João Pessoa/PB<br>Modelo demonstrativo criado por <a href="https://joaomanoel-soares.github.io/">João Manoel</a></div></footer>
+</body>
+</html>
